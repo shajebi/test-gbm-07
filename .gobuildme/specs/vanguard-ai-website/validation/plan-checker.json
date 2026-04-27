@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "stage": "plan",
+  "feature": "vanguard-ai-website",
+  "evidence": {
+    "plan_skill_receipts": "validation/plan-skills.json",
+    "plan_skill_selection": "validation/plan-skill-selection.json",
+    "research_summary": "research.md"
+  },
+  "checks": {
+    "spec_exists": "passed",
+    "plan_exists": "passed",
+    "research_exists": "passed",
+    "est_outcomes_covered": "passed",
+    "ac_task_mapping": "passed",
+    "scope_defined": "passed",
+    "skill_receipts_valid": "passed"
+  },
+  "checked_at": "2026-04-27T18:28:55Z"
+}

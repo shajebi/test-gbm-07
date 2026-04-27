@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "stage": "analyze",
+  "scope_type": "feature",
+  "feature": "vanguard-ai-website",
+  "mode": "full",
+  "owning_command": "/gbm.analyze",
+  "status": "pass_with_warnings",
+  "effective_persona": {
+    "driver": "fullstack_engineer",
+    "participants": [],
+    "enforcement": "enforced"
+  },
+  "provenance": {
+    "active_run_id": null,
+    "evidence_commit": null,
+    "generated_at": "2026-04-27T19:02:08.227489+00:00",
+    "source_artifacts": [
+      "spec.md",
+      "plan.md",
+      "tasks.md"
+    ]
+  },
+  "blocking_reasons": [],
+  "warnings": [
+    {
+      "code": "command_exit_nonzero_but_artifacts_valid",
+      "message": "/gbm.analyze exited non-successfully, but canonical artifact validation passed"
+    }
+  ],
+  "supporting_artifacts": [
+    "spec.md",
+    "plan.md",
+    "tasks.md"
+  ],
+  "next_actions": [],
+  "stage_payload": {
+    "request_present": true,
+    "spec_present": true,
+    "plan_present": true,
+    "tasks_present": true,
+    "target_map_present": true,
+    "effective_context_present": true,
+    "deployment_mode": "single",
+    "execution_target_count": 1,
+    "targeting_parity_ok": true,
+    "canonical_validation_status": "PASS",
+    "canonical_remediation_command": "/gbm.analyze"
+  }
+}

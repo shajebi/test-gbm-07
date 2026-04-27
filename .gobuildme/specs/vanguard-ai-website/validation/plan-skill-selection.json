@@ -1,0 +1,44 @@
+{
+  "stage": "plan",
+  "mode": "full",
+  "skills": [
+    {
+      "skill": "gbm-design-quality",
+      "classification": "always",
+      "selected": true,
+      "reason": "always-active at plan stage",
+      "selection_source": "signal"
+    },
+    {
+      "skill": "gbm-plan-review",
+      "classification": "always",
+      "selected": true,
+      "reason": "always-active at plan stage",
+      "selection_source": "signal"
+    },
+    {
+      "skill": "gbm-visual-ideation",
+      "classification": "conditional",
+      "selected": true,
+      "reason": "signal 'visual_ideation_work' fired",
+      "selection_source": "signal",
+      "signal": "visual_ideation_work"
+    },
+    {
+      "skill": "gbm-api-interface-design",
+      "classification": "conditional",
+      "selected": true,
+      "reason": "signal 'api_work' fired",
+      "selection_source": "signal",
+      "signal": "api_work"
+    },
+    {
+      "skill": "gbm-deprecation-migration",
+      "classification": "conditional",
+      "selected": true,
+      "reason": "signal 'migration_deprecation' fired",
+      "selection_source": "signal",
+      "signal": "migration_deprecation"
+    }
+  ]
+}

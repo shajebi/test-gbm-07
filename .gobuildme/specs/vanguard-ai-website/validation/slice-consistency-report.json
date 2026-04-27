@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-04-27T19:01:53Z",
+  "feature": "vanguard-ai-website",
+  "scope_precision": "refined",
+  "enforcement_mode": "warn",
+  "overall_status": "warn",
+  "violations": [
+    {
+      "type": "constitution",
+      "principle": "simplicity-first"
+    },
+    {
+      "type": "constitution",
+      "principle": "evidence-before-claims"
+    },
+    {
+      "type": "constitution",
+      "principle": "reuse-first"
+    },
+    {
+      "type": "constitution",
+      "principle": "pr-slicing-rules"
+    }
+  ],
+  "scope_check": {
+    "status": "pass",
+    "files_checked": 0,
+    "violations": []
+  },
+  "constitution_check": {
+    "status": "warn",
+    "principles_total": 4,
+    "principles_addressed": 0,
+    "unreferenced": [
+      "simplicity-first",
+      "evidence-before-claims",
+      "reuse-first",
+      "pr-slicing-rules"
+    ]
+  },
+  "cross_slice_check": {
+    "status": "skip",
+    "overlaps": []
+  }
+}

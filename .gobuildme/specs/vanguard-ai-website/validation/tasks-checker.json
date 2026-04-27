@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "stage": "tasks",
+  "scope_type": "feature",
+  "feature": "vanguard-ai-website",
+  "mode": "full",
+  "owning_command": "/gbm.tasks",
+  "status": "pass_with_warnings",
+  "effective_persona": {
+    "driver": "fullstack_engineer",
+    "participants": [],
+    "enforcement": "enforced"
+  },
+  "provenance": {
+    "active_run_id": null,
+    "evidence_commit": null,
+    "generated_at": "2026-04-27T19:00:57.370994+00:00",
+    "source_artifacts": [
+      "tasks.md",
+      "scope.json",
+      "verification/verification-matrix.json"
+    ]
+  },
+  "blocking_reasons": [],
+  "warnings": [
+    {
+      "code": "command_exit_nonzero_but_artifacts_valid",
+      "message": "/gbm.tasks exited non-successfully, but canonical artifact validation passed"
+    }
+  ],
+  "supporting_artifacts": [
+    "tasks.md",
+    "scope.json",
+    "verification/verification-matrix.json"
+  ],
+  "next_actions": [],
+  "stage_payload": {
+    "tasks_present": true,
+    "scope_present": true,
+    "verification_matrix_present": true,
+    "target_map_present": true,
+    "effective_context_present": true,
+    "deployment_mode": "single",
+    "execution_target_count": 1,
+    "targeting_parity_ok": true,
+    "canonical_validation_status": "PASS",
+    "canonical_remediation_command": "/gbm.tasks"
+  }
+}

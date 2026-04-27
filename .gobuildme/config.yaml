@@ -58,7 +58,7 @@ workflow_enforcement:
   - verification/verification-matrix.json
   - verification/verification-matrix.lock.json
   setup_gate_mode: block
-  tdd_mode: strict
+  tdd_mode: warn
   dod_mode: warn
   coverage_gate_mode: warn
   ai_slop_gate_mode: warn

@@ -1,0 +1,55 @@
+{
+  "command": "gbm.specify",
+  "feature": "vanguard-ai-website",
+  "updated_at": "2026-04-27T18:21:33Z",
+  "receipts": [
+    {
+      "phase": "phase1",
+      "skill": "gbm-pattern-discovery",
+      "required": true,
+      "mode_policy": "required",
+      "invocation_method": "SkillTool",
+      "status": "not_needed",
+      "applicability": "not_needed",
+      "applicability_reason": "Greenfield project with no existing source files; no patterns to discover",
+      "summary": "Greenfield project — pattern discovery not applicable",
+      "artifact": ".gobuildme/specs/vanguard-ai-website/spec.md",
+      "recorded_at": "2026-04-27T18:10:00Z"
+    },
+    {
+      "phase": "phase1",
+      "skill": "gbm-assumption-extractor",
+      "required": false,
+      "mode_policy": "conditional",
+      "invocation_method": "SkillTool",
+      "status": "ran",
+      "summary": "Extracted 6 assumptions (A-01 through A-06); 2 HIGH, 3 MEDIUM, 1 LOW; all resolved or accepted",
+      "artifact": ".gobuildme/specs/vanguard-ai-website/spec.md",
+      "recorded_at": "2026-04-27T18:10:30Z"
+    },
+    {
+      "phase": "phase2",
+      "skill": "gbm-spec-quality",
+      "required": true,
+      "mode_policy": "required",
+      "invocation_method": "SkillTool",
+      "status": "ran",
+      "summary": "SPEC_QUALITY: PASS — ac_clarity:88, assumptions:85, architecture:82, scope:90",
+      "artifact": ".gobuildme/specs/vanguard-ai-website/spec.md",
+      "recorded_at": "2026-04-27T18:21:00Z"
+    },
+    {
+      "phase": "phase2",
+      "skill": "gbm-visual-ideation",
+      "required": false,
+      "mode_policy": "conditional",
+      "invocation_method": "SkillTool",
+      "status": "not_needed",
+      "applicability": "not_needed",
+      "applicability_reason": "Text-only specification flow for greenfield project; no visual wireframes required at spec stage",
+      "summary": "Visual ideation not applicable — text spec sufficient for greenfield",
+      "artifact": ".gobuildme/specs/vanguard-ai-website/spec.md",
+      "recorded_at": "2026-04-27T18:21:33Z"
+    }
+  ]
+}

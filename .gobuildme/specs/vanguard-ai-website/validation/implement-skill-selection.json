@@ -1,0 +1,73 @@
+{
+  "stage": "implement",
+  "mode": "full",
+  "skills": [
+    {
+      "skill": "gbm-incremental-implementation",
+      "classification": "always",
+      "selected": true,
+      "reason": "always-active at implement stage",
+      "selection_source": "signal"
+    },
+    {
+      "skill": "gbm-tdd-cycle",
+      "classification": "always",
+      "selected": true,
+      "reason": "always-active at implement stage",
+      "selection_source": "signal"
+    },
+    {
+      "skill": "gbm-source-driven-development",
+      "classification": "always",
+      "selected": true,
+      "reason": "always-active at implement stage",
+      "selection_source": "signal"
+    },
+    {
+      "skill": "gbm-code-simplification",
+      "classification": "reference",
+      "selected": true,
+      "reason": "reference context available for implement stage; load explicitly if consulted",
+      "selection_source": "signal"
+    },
+    {
+      "skill": "gbm-git-workflow",
+      "classification": "reference",
+      "selected": true,
+      "reason": "reference context available for implement stage; load explicitly if consulted",
+      "selection_source": "signal"
+    },
+    {
+      "skill": "gbm-frontend-ui-engineering",
+      "classification": "conditional",
+      "selected": true,
+      "reason": "signal 'ui_files' fired",
+      "selection_source": "signal",
+      "signal": "ui_files"
+    },
+    {
+      "skill": "gbm-visual-design-review",
+      "classification": "conditional",
+      "selected": true,
+      "reason": "signal 'ui_files' fired",
+      "selection_source": "signal",
+      "signal": "ui_files"
+    },
+    {
+      "skill": "gbm-api-interface-design",
+      "classification": "conditional",
+      "selected": true,
+      "reason": "signal 'api_work' fired",
+      "selection_source": "signal",
+      "signal": "api_work"
+    },
+    {
+      "skill": "gbm-performance-optimization",
+      "classification": "conditional",
+      "selected": true,
+      "reason": "signal 'performance_requirements' fired",
+      "selection_source": "signal",
+      "signal": "performance_requirements"
+    }
+  ]
+}
