@@ -9,7 +9,12 @@ export default function PostBody({ body }: PostBodyProps) {
   return (
     <div className="bg-bg-invert px-8 py-12 font-sans text-text-invert-primary">
       <div className="prose prose-neutral mx-auto max-w-[65ch]">
-        <ReactMarkdown rehypePlugins={[rehypeSanitize]}>{body}</ReactMarkdown>
+        <ReactMarkdown
+          rehypePlugins={[rehypeSanitize]}
+          components={{ h1: ({ children }) => <h2>{children}</h2> }}
+        >
+          {body}
+        </ReactMarkdown>
       </div>
     </div>
   );

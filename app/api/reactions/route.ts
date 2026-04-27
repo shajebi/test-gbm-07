@@ -77,12 +77,24 @@ export async function POST(request: NextRequest) {
     await db.insert(reactions).values({ postId: pid, visitorId: vid, emoji: emojiStr });
   }
 
-  // Return updated counts for this post
-  const counts = await db
+  const rawCounts = await db
     .select({ emoji: reactions.emoji, count: sql<number>`count(*)::int` })
     .from(reactions)
     .where(eq(reactions.postId, pid))
     .groupBy(reactions.emoji);
+
+  const visitorRows = await db
+    .select({ emoji: reactions.emoji })
+    .from(reactions)
+    .where(and(eq(reactions.postId, pid), eq(reactions.visitorId, vid)));
+
+  const activeEmojis = new Set(visitorRows.map((r) => r.emoji));
+
+  const counts = ALLOWED_EMOJIS.map((emoji) => ({
+    emoji,
+    count: rawCounts.find((c) => c.emoji === emoji)?.count ?? 0,
+    active: activeEmojis.has(emoji),
+  }));
 
   return NextResponse.json({ success: true, toggled: !existing, counts });
 }

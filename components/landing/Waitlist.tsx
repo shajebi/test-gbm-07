@@ -56,7 +56,7 @@ export default function Waitlist() {
           >
             <div className="flex-1">
               <label htmlFor="waitlist-email" className="sr-only">
-                Email address
+                Waitlist signup
               </label>
               <input
                 id="waitlist-email"
