@@ -1,0 +1,41 @@
+{
+  "chat.promptFilesRecommendations": {
+    "gobuildme.constitution": true,
+    "gobuildme.specify": true,
+    "gobuildme.plan": true,
+    "gobuildme.tasks": true,
+    "gobuildme.implement": true
+  },
+  "chat.tools.terminal.autoApprove": {
+    ".gobuildme/scripts/bash/": true,
+    ".gobuildme/scripts/powershell/": true
+  },
+  "github.copilot.enable": {
+    "*": true,
+    "plaintext": true,
+    "markdown": true,
+    "yaml": true
+  },
+  "github.copilot.editor.enableAutoCompletions": true,
+  "github.copilot.advanced": {
+    "inlineSuggestEnable": true
+  },
+  "files.exclude": {
+    ".gobuildme/specs/archive/**": true,
+    ".gobuildme/specs/system/**": true,
+    ".gobuildme/specs/**/verification/**": true,
+    ".gobuildme/skills-index/**": true,
+    ".gobuildme/scripts/**": true,
+    ".gobuildme/gobuildme-docs/**": true
+  },
+  "search.exclude": {
+    ".gobuildme/specs/archive/**": true,
+    ".gobuildme/specs/system/**": true,
+    ".gobuildme/specs/**/verification/**": true,
+    ".gobuildme/specs/**/docs/**": true,
+    ".gobuildme/skills-index/**": true,
+    ".gobuildme/scripts/**": true,
+    ".gobuildme/gobuildme-docs/**": true,
+    ".gobuildme/templates/**": true
+  }
+}

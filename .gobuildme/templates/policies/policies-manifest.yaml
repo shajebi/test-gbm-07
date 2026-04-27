@@ -1,0 +1,78 @@
+# GoBuildMe Policies Manifest
+# Defines layer precedence, sources, remote sync, and merge policy.
+# Agents load only the effective constitution.md — not this file.
+
+version: 1
+
+# Project identity — used to resolve squad/tribe-specific policies from remote sources.
+# Set these to match your organization structure.
+identity:
+  org: ""          # Organization name (e.g., gofundme)
+  tribe: ""        # Tribe/division (e.g., platform, growth)
+  squad: ""        # Squad name (e.g., payments, search)
+  project: ""      # Project name (auto-detected from repo if empty)
+
+precedence:
+  - org       # highest authority — non-negotiable
+  - tribe     # optional — squad group conventions
+  - squad     # optional — squad-specific conventions
+  - project   # lowest authority — project-specific, user-editable
+
+layers:
+  org:
+    source: layers/org.md
+    locked: true
+    # Remote source — uncomment and configure to pull from central location.
+    # Supported types: git, http, mcp
+    # Path/URL templates support {org}, {tribe}, {squad}, {project} variables.
+    # Legacy {team} templates are still resolved from the squad value.
+    #
+    # remote:
+    #   type: git
+    #   url: git@github.com:your-org/engineering-policies.git
+    #   path: policies/org.md
+    #   ref: main
+    #
+    # remote:
+    #   type: http
+    #   url: https://policies.internal.company.com/{org}/org.md
+    #
+    # remote:
+    #   type: mcp
+    #   server: policies-server
+    #   tool: get_policy
+  tribe:
+    source: layers/tribe.md
+    locked: false
+    # remote:
+    #   type: git
+    #   url: git@github.com:your-org/engineering-policies.git
+    #   path: policies/tribes/{tribe}.md
+    #   ref: main
+  squad:
+    source: layers/squad.md
+    locked: false
+    # remote:
+    #   type: git
+    #   url: git@github.com:your-org/engineering-policies.git
+    #   path: policies/squads/{squad}.md
+    #   ref: main
+  project:
+    source: layers/project.md
+    locked: false
+    # Project layer is always local — never synced from remote.
+
+policy:
+  add_allowed: true
+  tighten_allowed: true
+  weaken_requires_waiver: true
+
+effective:
+  output: constitution.md
+  regenerate_on:
+    - gobuildme init
+    - /gbm.constitution
+    - gobuildme upgrade
+    - gobuildme policies merge
+    - gobuildme policies sync
+    - /gbm.setup

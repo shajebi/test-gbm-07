@@ -1,0 +1,78 @@
+# GoBuildMe project defaults
+# GoBuildMe writes a managed block into this file during `gobuildme init`
+# and refreshes that block when `gobuildme config enforcement --artifact-tracking-mode ...`
+# changes. The managed block controls which `.gobuildme/` artifacts are tracked
+# versus ignored.
+
+# Project-level agent skills should be committed so the team shares them
+!.claude/skills/
+!.augment/skills/
+
+# Common patterns (customize for your project)
+.DS_Store
+*.log
+.env
+.env.local
+.env.*
+!.env.example
+node_modules/
+.next/
+coverage/
+dist/
+build/
+playwright-report/
+test-results/
+.nyc_output/
+*.tsbuildinfo
+
+# >>> GoBuildMe managed block >>>
+# GoBuildMe tracked/ignored artifacts (managed by gobuildme init/config)
+.gobuildme/gobuildme-docs
+.gobuildme/skills-registry.json
+.gobuildme/skills-index
+.gobuildme/analysis
+.gobuildme/validation
+.gobuildme/metadata/runtime
+.gobuildme/config/setup.done
+.gobuildme/metadata/claude-hook-events.jsonl
+.gobuildme/session-state.md
+.gobuildme/review/**/history
+.gobuildme/review/**/history/**
+.gobuildme/specs/**/verification/task-results
+.gobuildme/specs/**/verification/sub-agent-results
+.gobuildme/specs/**/verification/gbm-progress.txt
+.gobuildme/specs/**/verification/resume-state.json
+.gobuildme/specs/**/verification/checkpoint.yaml
+.gobuildme/specs/**/verification/action-intercepts.jsonl
+.gobuildme/specs/**/verification/end-state-verification.json
+.gobuildme/specs/**/scope.json.tmp.*
+__pycache__/
+*.pyc
+.gobuildme/specs
+!.gobuildme/specs
+.gobuildme/specs/**
+!.gobuildme/specs/**/
+!.gobuildme/specs/system
+!.gobuildme/specs/system/**
+!.gobuildme/specs/archive
+!.gobuildme/specs/archive/**
+!.gobuildme/specs/**/validation
+!.gobuildme/specs/**/validation/**
+!.gobuildme/specs/**/request.md
+!.gobuildme/specs/**/spec.md
+!.gobuildme/specs/**/plan.md
+!.gobuildme/specs/**/tasks.md
+!.gobuildme/specs/**/decisions.md
+!.gobuildme/specs/**/research.md
+!.gobuildme/specs/**/research/**
+!.gobuildme/specs/**/scope.json
+!.gobuildme/specs/**/persona.yaml
+!.gobuildme/specs/**/docs/**
+!.gobuildme/specs/**/delta-specs/**
+!.gobuildme/specs/**/verification/verification-matrix.json
+!.gobuildme/specs/**/verification/verification-matrix.lock.json
+.gobuildme/specs/**/validation/history
+.gobuildme/specs/**/validation/history/**
+.claude/commands/gbm.*
+.claude/commands/help.md
+# <<< GoBuildMe managed block <<<

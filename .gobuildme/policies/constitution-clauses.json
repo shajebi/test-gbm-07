@@ -1,0 +1,111 @@
+{
+  "clause_count": 4,
+  "clauses": [
+    {
+      "applies_to": "all",
+      "area": "general",
+      "clause_id": "simplicity-first",
+      "enforcement": "warn",
+      "evidence_required": false,
+      "heading": "Simplicity First",
+      "layer": "project",
+      "principle_id": "simplicity-first",
+      "remediation_phase": "implement",
+      "source": {
+        "line": 10,
+        "path": "constitution.md"
+      },
+      "text": "Prefer the smallest coherent change that satisfies the requirement. Avoid speculative abstractions.",
+      "verification_mode": "deterministic",
+      "verifier_ref": "artifact:policy-validation"
+    },
+    {
+      "applies_to": "all",
+      "area": "general",
+      "clause_id": "evidence-before-claims",
+      "enforcement": "warn",
+      "evidence_required": false,
+      "heading": "Evidence Before Claims",
+      "layer": "project",
+      "principle_id": "evidence-before-claims",
+      "remediation_phase": "implement",
+      "source": {
+        "line": 19,
+        "path": "constitution.md"
+      },
+      "text": "Back behavioral claims with tests, verification evidence, or concrete runtime proof before declaring work complete.",
+      "verification_mode": "deterministic",
+      "verifier_ref": "artifact:policy-validation"
+    },
+    {
+      "applies_to": "all",
+      "area": "general",
+      "clause_id": "reuse-first",
+      "enforcement": "block",
+      "evidence_required": false,
+      "heading": "Reuse-First Principle (NON-NEGOTIABLE)",
+      "layer": "project",
+      "principle_id": "reuse-first",
+      "remediation_phase": "implement",
+      "source": {
+        "line": 28,
+        "path": "constitution.md"
+      },
+      "text": "Before creating new code, search the codebase for existing utilities, modules, and patterns that already solve most of the need.",
+      "verification_mode": "deterministic",
+      "verifier_ref": "artifact:policy-validation"
+    },
+    {
+      "applies_to": "full",
+      "area": "engineering",
+      "clause_id": "pr-slicing-rules",
+      "enforcement": "inform",
+      "evidence_required": false,
+      "heading": "PR Slicing (ADVISORY)",
+      "layer": "project",
+      "principle_id": "pr-slicing-rules",
+      "remediation_phase": "implement",
+      "source": {
+        "line": 42,
+        "path": "constitution.md"
+      },
+      "text": "- Each PR addresses one logical concern and is independently revertible\n- Large features should be sliced into multiple PRs when they would otherwise be difficult to review safely\n- Tests ship with the code and cross-PR dependencies are documented explicitly\n# test-gbm-07 Project Policies\n<!-- This file is user-editable. Customize for your project. -->\n<!-- Org/tribe/squad rules merge automatically above this project layer. -->",
+      "verification_mode": "deterministic",
+      "verifier_ref": "artifact:policy-validation"
+    }
+  ],
+  "constitution_sha256": "1e2991844c7ebfec5ae1c05e24885fce7c21de953378f363b6f1e59c154fdd81",
+  "generated_at": "2026-04-27T17:49:05Z",
+  "informational_sections": [
+    {
+      "heading": "General",
+      "path": "constitution.md"
+    },
+    {
+      "heading": "Engineering",
+      "path": "constitution.md"
+    },
+    {
+      "heading": "Core Principles",
+      "path": "constitution.md"
+    },
+    {
+      "heading": "Bootstrap Context",
+      "path": "constitution.md"
+    },
+    {
+      "heading": "Governance",
+      "path": "constitution.md"
+    }
+  ],
+  "layer_inputs": [
+    {
+      "name": "project",
+      "path": "layers/project.md",
+      "sha256": "be07f9abd89eac2f12ed036ab34767ea82cdd7fdf74372c22d720ab8fbe1250c"
+    }
+  ],
+  "merge_generated_at": "2026-04-27T17:49:05Z",
+  "principle_count": 4,
+  "schema_version": 1
+}

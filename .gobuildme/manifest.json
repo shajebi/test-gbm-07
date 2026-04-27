@@ -1,0 +1,5270 @@
+{
+  "version": "0.59.0",
+  "channel": "stable",
+  "min_cli_version": "0.59.0",
+  "files": [
+    {
+      "path": ".claude/commands/gbm.docs.md",
+      "sha256": "2d2a0c5dc7ffdcd1fa2ae253dd8f462ee9cfb3025d60119dc211462fe2008b16",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.ci-matrix.md",
+      "sha256": "c351a300eae3bedd7eccb0d6fbe9dbb692616628e38d07f15d15dbed02f89f0d",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.preflight.md",
+      "sha256": "b2c12f076b3ead1899a6991a246e54e18c4ac1668ff84a1cf808da89f3df52f7",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.telemetry-check.md",
+      "sha256": "1bcb07705fa3ff976aad5f0f280bc621dd8740aa443c0bd78f97cefbb0416f66",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.discover.md",
+      "sha256": "d7c758486ac52c6aaba92be688bbd39093f3304edfdf513a73844366ee2877bb",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.constitution.md",
+      "sha256": "f91f8038bb44589791be15f04a24e66eaadce2972c31990af87bb66c6f6ec996",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.verify.md",
+      "sha256": "dac21c3e152cf638612839857e1c3b11db33df7a6154b1e4d8044f982dea81ae",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.request.md",
+      "sha256": "72f91ea159733c0438ee8ea356111d12c7830a4cbdef7059eea822ec527b3aa8",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.specify.md",
+      "sha256": "4671051263e1fe1bcfa2c207d056522d276379eebd8403efd86437b1525f1c3f",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.architecture.md",
+      "sha256": "f4fd557b5cf4f4aad372fd60ced0ab7f78117c6599bee071dca68e04e5391691",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.lite.plan.md",
+      "sha256": "7d68837fae3a627c9d365fb048fc5194e4c4cdb89e8205e4d099e8a7f4055e44",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.design.pr.md",
+      "sha256": "c6459f8216ba169ea5849295a1c4db249e15a383be882e99cd86290242532d2a",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.quickfix.md",
+      "sha256": "3b82e0c2ff5d217c4770be0d58ef4b3771dbab99a1ae9d82e4477ae2bbfb2a8d",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.ready-to-push.md",
+      "sha256": "3e81b9e259c6e07585855f38913de574cad52b56400eda6ca1704b9ae5ebfc7f",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.pm.validate-problem.md",
+      "sha256": "0de9e883455a33f80a3ecd3a275912e46e57e6f29534e41e7ee4e3162ef77df7",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.persona.md",
+      "sha256": "6299b90d4b23ff18731034e7e9b188743492e786f4f67d21955d05926b747cef",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.implement.md",
+      "sha256": "53276f55cd4d9413100684e217784eee62310448609f132052195f47c9f10432",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.onboard.md",
+      "sha256": "ec048a29414058c4ae71720b341034d74c8fc972b9a7ada3854bb53aa73e2fdc",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.ci-setup.md",
+      "sha256": "48339c14e76ee17ec7e8598c4b5d41d901def6aa839d74481572bad87e1e6684",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.pm.stories.md",
+      "sha256": "df722b034cca2e782d9b29b38fdbb29804676a5722a1c446111f98dcb50ae251",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.security-setup.md",
+      "sha256": "f66edce85c7c463b6bfcf476752b482b44f8e37eb7889a89c3d8925806162bad",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm._concise-style.md",
+      "sha256": "4bd3fd24da92860e70a7152418f21389b44ea50533de00d224b2d75d5e557f0b",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.validate-conventions.md",
+      "sha256": "9bf284642b685c7a16af03ad59f20d320b27d82f278a99b60b984bc92ad58777",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.md",
+      "sha256": "c16cc4e03f153acedf4ba18a0d5d4c9e88b9960ee5e1dc6a54e54d686380cb78",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.tasks.md",
+      "sha256": "c60616884ef9b3d7b0e76ce28b6f0b3b823b75e0c75f691106a6eff0742d2b62",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.patterns.md",
+      "sha256": "88aa89cc8f7e3b53402e03b7d5b6dc7634645c7103a1f3da769b93caa7d3aacf",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.pm.align.md",
+      "sha256": "ce8deafd0ff28f5570bb1d1878b97c2e4bcaf2ecd8c4d12481b9770af8af167a",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.fact-check.md",
+      "sha256": "b024d014f9868e9bbd94a8e77e468a91a3674ff69de7cb6456bbd5662dcde89d",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.pm.handoff.md",
+      "sha256": "57ac5ce341039a030f6da85d0397a58028f157a23fbc9d6a74cd40fdbb12e805",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.qa.tasks.md",
+      "sha256": "83f1380e4c66dfa2d1916e67ad4912e32922da1c8c5d8e92602af36d52d18483",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.lessons.md",
+      "sha256": "0d739f92ad2f2c4bdad9f058c67eec3125238758b83f654d2ed9cc9bee7a3fbc",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.clarify.md",
+      "sha256": "4d89c4c20e97e2e6ff6f55a47ec4359835d3cb65003e8e0b3936a01ce85e42c2",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.iterate.md",
+      "sha256": "b9c24cb12752db0fb5f307767e0933dd022063dc36bbb65703283de308a2e894",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.branch-status.md",
+      "sha256": "2d81f8597a5e0b019602fbac10bbb46134e0eba7e7696bf2ef54d2271a236ca5",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.validate-architecture.md",
+      "sha256": "3a75bf58bf837f52b638021109147cdcfc56b0ad72ba5ec4e215ef1fd8d909f5",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.validate-policies.md",
+      "sha256": "d368f9bb835c848ade84781224a21cc67f3d89ca40433be5e117442855042485",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.plan.md",
+      "sha256": "14fddf6a44b84ffb2eee0ab9d0b3b71463e7c74b1591f32161ae9a0eeae66bad",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/help.md",
+      "sha256": "ae7864111245ebb7ed9ade3c3b8145af7ffdb5638b1dc3edc09f75ae8acbff89",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.validate-constitution.md",
+      "sha256": "239e4445365e9d8b0845231553e26f8b53458eea872d8aa0825bda9388b49886",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.qa.generate-fixtures.md",
+      "sha256": "4ba82e92e8c0d7ba5724ea838f45a9bde3c93d951f706a625b90853b6b023900",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.assumptions.md",
+      "sha256": "1a138eaf2caed594cf169ce6cecc4c50338d874f119856cb176e6b6e882230a7",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.lite.implement.md",
+      "sha256": "c30425267aee7f8eca033757a9f5cddca8431a0f96667b1caae3991cd076de68",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.pm.prd.md",
+      "sha256": "3fbba42db064308d0987b05f7bf31bc0ad76a8ba1957140ddb5f68a46ec35382",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.design.md",
+      "sha256": "2b42c8bc1fc12e1ac0f04f7abe30dc49787d62a22b0131ad9dd7a5d7105812dd",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.pm.interview.md",
+      "sha256": "f47a72c014e883cdd46329582c2acd9e8e8c2d18490564d7a3d6432c5f68ecf1",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.review.md",
+      "sha256": "1e596e285806e1a401cd4b43182f459d0aed73f0fd7fae8005ac550869638700",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.push.md",
+      "sha256": "12644bb09adeee5fe43a6149e19aee0f8de4a217b00a4fbc3287c6007758c264",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.lite.request.md",
+      "sha256": "a1e1f29e6611ed4ab377176f5d18930c787097af3deea0502e008fdab3ca6800",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.qa.review-tests.md",
+      "sha256": "5e59a3301c27b93751a2b5e49b9ce9645349ff18f61715a0ef8f5ad44452e0ee",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.tests.md",
+      "sha256": "9e9d7bfc28a8c4d5f2ef4268a011d43e4e40dab6f58ec76260f1acd44b3af5a2",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.pm.research.md",
+      "sha256": "a9527f048bb03f772b53a97a974bc38fdc4c5176e5761ad98e843d27568171b7",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.qa.implement.md",
+      "sha256": "a92bc754e10ba21044eddb06263c3fc28f816d1e7d9f3441b63101786eba22b8",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.upload-spec.md",
+      "sha256": "9f1173a05be3f4bfa69cb0ee05aeaf802726899c720ae354f69aaf1d959576ca",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.analyze.md",
+      "sha256": "ed44e219e19e290591a94415b78ecc7011c56c1ef2ead76a6a16a1d4d941149c",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.design.figma.audit.md",
+      "sha256": "e527df5a3182e609ef73373c7cacea525cfcf4a650e27ba59976cc6152c6da52",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.resume.md",
+      "sha256": "ff5010b998443e35159f7252b2144137d4be31023706104b2ab85192033f9b93",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.pm.discover.md",
+      "sha256": "15bcf168dbb70a614082ca73b2af5f1bb26b544d4ef040e2d829110d4e150716",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.lite.push.md",
+      "sha256": "09ae8247237ce083d70d7e09a9725c0b36f796f20c22fc2b5cf4a502a69ab960",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.qa.scaffold-tests.md",
+      "sha256": "1f214777970bec8eb7e552d65639622908b7bcab5f7dc31ff1a987d5a887edcb",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.document.md",
+      "sha256": "e20928c43c24ba497f36afa83337e16865775080f32087d1401069ef422f2cb7",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.design.figma.build.md",
+      "sha256": "c0cbab1f4d7900e591902b4185adf4dd8a91a2990f740a160b896f67daaf817d",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.qa.plan.md",
+      "sha256": "cb6295ff19f86c36c8ee4b85a25150b5df3bb951da2a54d2d6f8f4acaff4fad2",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.setup.md",
+      "sha256": "e95dad1df99851512ac586d581412ab6a3efe50ae68d990908fbf090ba8f8f77",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.design.datamap.md",
+      "sha256": "963d2426f147de653bfaa6335e75d70bc52901abad58fe3f2888a735dd5152be",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.validate.md",
+      "sha256": "78de54d316239c0fe078ea99b512cbfc6ce81f4275c12dfe853a6371d4b51df4",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/commands/gbm.checklist.md",
+      "sha256": "0bfceb7635130eb227a3063e137394ad9adb7e89d023bf1c150591351a79af4d",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-validate-architecture-docs/SKILL.md",
+      "sha256": "eb33572bd6eeb509be630abe1ac7df4b416adce67bcbd5921127738a230b1a76",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-architecture-discovery/references/adr-template.md",
+      "sha256": "9573a7e308a2958c38307f3da09cc643909ab872edb8a0405028be09af25e29f",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-architecture-discovery/SKILL.md",
+      "sha256": "ed3189773ff82757e8608a551dcf07c6a584edd539958c872ee407f1b2bc9d21",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-frontend-ui-engineering/references/accessibility-checklist.md",
+      "sha256": "ad9fe9912a30930c2c4f23351e793aba9339b8e01163dd7a0ba1ecb6438eeb4e",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-frontend-ui-engineering/SKILL.md",
+      "sha256": "bcf0ad9dd9078a048bb71ef2e583dc9afd4a5832084dd74ca719327be53b31d4",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-pattern-discovery/SKILL.md",
+      "sha256": "a549a4d3cf7148024e2a70d1e11cb7d43faf308ea2360f69ec0ba8a7871072ca",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-context-engineering/SKILL.md",
+      "sha256": "3df7f8989e56e5aec36a303c812aea66c9cda6257df88a0314bbdfda37833a07",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-design-quality/SKILL.md",
+      "sha256": "8ea5becb51d02bcd9c14e5bad362abb1cb3e2cd0b6cb4d3eefd7c2336cc8553c",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-assumption-extractor/SKILL.md",
+      "sha256": "10474b333ff25c3bb6bb11807206a6418ec0fea7a8bc765b77a136462e1561fe",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-deprecation-migration/SKILL.md",
+      "sha256": "345229889d407fba36a7bc63778290a8e6944d4f2fdc5793d3add229dd26dff7",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-connectors/references/jira.md",
+      "sha256": "2c0c0ae34ffc758223dbbc9ed092dc7899f155e133d5f9ac035a2f6aa2fdac08",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-connectors/references/slack.md",
+      "sha256": "1b3f4674678dc71a35fb3952eecc7ffc9b8d2c1260acde8dc8730d9e8544186c",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-connectors/references/clickup.md",
+      "sha256": "0f9c1ca4be8b500aac9784cff7b40cc4d71cf80cd0f296c7173de62c79c25568",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-connectors/references/google-workspace.md",
+      "sha256": "d60b218f9b7905bbd70fb08a2e34fc001c0fab6e7dce27267ac0c6e23a52cd5d",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-connectors/references/linear.md",
+      "sha256": "37bd38d2860cbb8aa8457d3e1adc28ee99decb593786460f8c01f1f75180702f",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-connectors/SKILL.md",
+      "sha256": "93917eb2c7d261c05de5b7c0426f153131942cafd54d90a53f2cebf718931004",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-workflow/SKILL.md",
+      "sha256": "4d38b1c1ea755ebfd9db3d747c08de64ed75fa414f6ff6502bec2ce8c32cb7f0",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-idea-refine/SKILL.md",
+      "sha256": "02cccfacfa83bcdf6273a341e5cef6af223502aa46625218623ed6e86e326da2",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/_template/SKILL.md",
+      "sha256": "9a539e628f81dac268c2f74679fc7b41a62d5fb74eee9c130a358662d8a4aa38",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-test-generator/SKILL.md",
+      "sha256": "564fdcce0985d90443c796b4bd234a533f221ae2cbce3c36fd705861e2dcd63d",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-shipping-launch/SKILL.md",
+      "sha256": "95845710ae0c4e386ecd0af52434db7f0044a98c7c9c827b6c99f6b55c7de99e",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-comprehensive-review/SKILL.md",
+      "sha256": "68159644ad9fadcd1ffe556dfff4af8421feec6e13fb1371e32bac024a63c4cf",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-clarification-questions/SKILL.md",
+      "sha256": "a6ce9f29ebc1b34f30c61ad479c082915221a5e99353567ab29d0bf03e049f01",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-runtime-troubleshooter/references/issue-report-template.md",
+      "sha256": "705ae59417d55f3201efd3704ce20e1ec7b4d727de49369c50a10072f0073b53",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-runtime-troubleshooter/SKILL.md",
+      "sha256": "a877164f9a8730cb46cfa6cb52533856756fd4d717e3a7727e8c893260e41624",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-validate-constitution/SKILL.md",
+      "sha256": "4bd690ddf65f1c10353f87351f290ad6342a46f571929f7c8a822d7e2a212b8b",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gobuildme-multi-repo/references/deployment-models.md",
+      "sha256": "c2b249386d115201861b6afe331da4acade59542e78b2f33da9b0b8992f4bf92",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gobuildme-multi-repo/references/path-resolution.md",
+      "sha256": "1dde6179bdc2b25a4c634f6c17da398bfed95303f5ef8adfc530c06ce92936fe",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gobuildme-multi-repo/scripts/detect-mode.sh",
+      "sha256": "4179e473786bf8b0f59f08d88d006f2882e7efdde47f9a9e2bec54dd4fd6ad03",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".claude/skills/gobuildme-multi-repo/scripts/detect-mode.ps1",
+      "sha256": "47d3026f21c5c7308e3b59871c0f6dbc2c4026e952c4da7dbac5c384cf4ea358",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gobuildme-multi-repo/scripts/resolve-paths.sh",
+      "sha256": "61a1d9ad1af232c34d75a2d1159d521501f867d32dfc683edb922f409965c606",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".claude/skills/gobuildme-multi-repo/SKILL.md",
+      "sha256": "ffc511e5be6f48b0e2ec5abb567e53ddd9cdb9f35fefceac4c334bfafafefe56",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-fact-check/SKILL.md",
+      "sha256": "08648c35fe7b9c85e9dd1097f8cf3c1cd00650f7586c596c0bea1746993437fe",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-design-document/SKILL.md",
+      "sha256": "d9952fab481084a84dfb7ca223c26c556db0ec2b3985ac8727f2064a314cf82c",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-research-codebase/SKILL.md",
+      "sha256": "e99ea34cdbf1c34a24ec8052c2bacdf2ee0173d683e4a35a8a1872c85a869f29",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-task-validator/SKILL.md",
+      "sha256": "a27d5e88a3c93eb54d561ac992f757ee79a4c7871b961a5a69c64dbc95c26f63",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-git-workflow/SKILL.md",
+      "sha256": "ad47b7ce6cae6e9bb7f85c4936d9b10624170221e515ac463146d4a577927d49",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-incremental-implementation/SKILL.md",
+      "sha256": "5e0fdae0c4ee085894246cc32471c8a93d27ec793fd9e384f2c2cae818803051",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-code-review/SKILL.md",
+      "sha256": "82eb42b4f82ef77f52b04b875cd435bb3e8e5fbfd69b82b6ecbe338df125beb9",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-api-interface-design/SKILL.md",
+      "sha256": "dfed745560cec14e2c212bb437077e62d2734edf893336ff23a398621c5eea33",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-ci-cd/SKILL.md",
+      "sha256": "c4f83ba67ca46eb54b842ccef2822bb41f2cdf553fbced78c3476632c4033d70",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-research/SKILL.md",
+      "sha256": "4b7110d2a1540297bbe0579a360cc4154ed44ef0c77571d97d0894fcb969a79d",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-visual-design-review/SKILL.md",
+      "sha256": "6e140796fe3428474c79660864870d780ebefa6da5b3623ef4c30413685d7b91",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-architecture-review/SKILL.md",
+      "sha256": "949b81b937d226b3cb43575de2ca51de67cc15ee098196adf81ea94455eff9eb",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gobuildme-lessons/references/lessons-format.md",
+      "sha256": "2fc7aff289f7a90297c86fa8962ef6ad7b53327336e7aaa2e0153b1d69bc92ed",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gobuildme-lessons/scripts/lessons-context.ps1",
+      "sha256": "f290b8fe73a1fa6b67b88fa55940d2e5a01e51325674a228030a5e1ef61717ad",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gobuildme-lessons/scripts/lessons-context.sh",
+      "sha256": "d73cd5aadab545ffa717cd5859fd59fec9baba5304bc50fff50fa8224c874b57",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".claude/skills/gobuildme-lessons/SKILL.md",
+      "sha256": "0e9823f01f02af525c9286788e3c7e471c00a9bb5c57c3bcd351a6035f209ae5",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-security-review/references/security-checklist.md",
+      "sha256": "2fc4ec035227cc27bfc95f254b07d784a6e266446dc08fa924229c427e940867",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-security-review/SKILL.md",
+      "sha256": "b8e52b338933c5e728f540fc26fad86035ef8a2f5ea3b4cd4443b89eb64ff53a",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-validate-conventions/SKILL.md",
+      "sha256": "c7496d6b9c9b5c8ef0a91816da815dbd2f826bd33ab3b0fe9842f4d348922562",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-governance/SKILL.md",
+      "sha256": "36fac74638872d46da726ad6962c5bcb657f76cc8bc9dbcaeda23ae8be0423c7",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-tdd-cycle/references/testing-patterns.md",
+      "sha256": "2b6726dddbca2938083395e1e615734d0e26315b1a916b4cfdd0037456f4d686",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-tdd-cycle/SKILL.md",
+      "sha256": "e5faca9e28291de28ac5c8baf431434ea6a9d71108e1595ca973c913fefa6d31",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-adversarial-review/SKILL.md",
+      "sha256": "5592ac1009d74dcfaf40172040ebbaa47f1165e81b0c09065f0d5684008b727b",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-debugging/SKILL.md",
+      "sha256": "3ee6bd6cabec16d76f983ac79361a33069d7a4d94c3f1b8369bc93656985e6f5",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-code-simplification/SKILL.md",
+      "sha256": "a0ea515382f82a1393dbc7df4bbc4171d1cf32605e1c2d1393f85b2c17269dcb",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-quality-review/SKILL.md",
+      "sha256": "a325f51c29589e55fb7843751f0be7bf6c4b68fece5f120d90f315e0e868bacc",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-vertical-slicing/SKILL.md",
+      "sha256": "3812c6e3706dc9a09dd9d3a77c263cbfe9adc08e7c926a4ef42bdee61dba78fa",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/memex/references/runtime-contract.md",
+      "sha256": "bf40f818ed819d7d50cc95a8e5722553cc6114238dfb9953178cc38774665953",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/memex/references/lifecycle-guide.md",
+      "sha256": "e2e45020071d0ff1fcdcf7db57ba9c523eb7befb54f05fa717c374925e2327a1",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/memex/references/api-routes.md",
+      "sha256": "00464793f6e4a46d0d17c40d143b2af6b7ab9a795cba66efffdca25b3cff0dad",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/memex/SKILL.md",
+      "sha256": "ab01cfdf76857d82ef2a7a2384470068ac7938a670b3407b8d77f81b24442a79",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-click-path-audit/SKILL.md",
+      "sha256": "91f5d26439f0acfdd83b88b45cc4bf39bc5a88223c749126153a7885b9448d7b",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-plan-review/SKILL.md",
+      "sha256": "59d742f1cb47d2fa0134db16d6395326e83087520dd297093267e9a4cca4a774",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-spec-quality/SKILL.md",
+      "sha256": "92e50e06cca5ec3c1d07f83ec09bb7f63f61721eb9929c052cbc07e14d282153",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-codex-review/SKILL.md",
+      "sha256": "c4821442ce6447a86600c0ea4cd7ca2510fe26597497c885f543cddea19f3db4",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-context-probe/SKILL.md",
+      "sha256": "e79a249c63e2584c21107b3541a4411bb75a3e2f02b6108fa8afb725baccd21f",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-source-driven-development/SKILL.md",
+      "sha256": "588ae9fe4a6664639a9c3903fe4bfd65a9ebcce892b4f6b6ff6c7205b44373c7",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-performance-optimization/references/performance-checklist.md",
+      "sha256": "57fdcdeffecbfdc54e7658a811f0bb3c5759aa8f66a75feb50b4a7ea89af0d9a",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-performance-optimization/SKILL.md",
+      "sha256": "051437fe2c62b8f4dcfe9e1b073007fe22eb36fe216b14f5f5d9bd6ddacc1bc8",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-visual-ideation/SKILL.md",
+      "sha256": "b88a1b6bdab03eaebd7b3cdac0d2877db712001cacf8866da4764953bdebf2fb",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".claude/skills/gbm-browser-testing/SKILL.md",
+      "sha256": "ca50a7391b983a7d5c196b8c690a1c4f08afaaf7c0803dd74ca74ebf6c8e4ada",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/memory/project-context.md",
+      "sha256": "8da6d5a80b12179ea7fb3090e4ebd0c84ca5e98e5f83c338c11634223633eca1",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/memory/constitution.md",
+      "sha256": "df3a898644934bb0c8f6f7f6d235e15a4eb61a7207e291b67b6bbba54c6aa196",
+      "strategy": "preserve",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/memory/design-handoff.context.md",
+      "sha256": "79fae6b6873ad4c0fc883933473aff4af369b00c93a4174dcf9964e5a607c212",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/memory/design-handoff.defaults.yaml",
+      "sha256": "2eb6f1a4f440e1a410d4100817b469d4364c609765aa3c9c1bef18ffc86385d7",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/local-development.md",
+      "sha256": "61aaae72ddf733cf17cf9b1ad42dce74e3dbec44ce1ce5ecf3d8cae1ac5f47ee",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/quickstart.md",
+      "sha256": "223b398b0bf50180f885164cf4fc1d8b4cd20a77641becb5d02dd53868a5632c",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/testing.md",
+      "sha256": "cb9ee321d0560c5b72d9325987e9ffe5c47a28be36cb5f7385accf1b79b2d153",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/personas/ml-engineer-manual.md",
+      "sha256": "72e136cbdbec77524ae3fcc1e35bbb931697f2baad32f11d17e0a63c735a5c4d",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/personas/backend-engineer-manual.md",
+      "sha256": "3d4ec71ba936c95c8aa0d7743b5d5dc3371393ddc3af747e2ed7da118f7e08e9",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/personas/qa-engineer-workflow.md",
+      "sha256": "12d5a6165a92304194cb102b1535807467066af122f8f18c742885b062c533c9",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/personas/security-compliance-manual.md",
+      "sha256": "e5dd55547e14f3dabda82934a0920082a8c928d3585b6968f741bbebd5c633f4",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/personas/qa-engineer-manual.md",
+      "sha256": "2b45f8de1b229b86787e81c34ebc90cc97007da49bdf7e05e8d598cf77f12e91",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/personas/data-engineer-manual.md",
+      "sha256": "6df8175dda2b026f5625e38f873d9974b0dba96ee9374b45b36021d063ac7abd",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/personas/architect-manual.md",
+      "sha256": "d573c2869f55c926653edb365808a3cb4596c1f5211b106b3a116709c5cc1c10",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/personas/detailed-guide.md",
+      "sha256": "e46077712d1e1810e5210f14d377a44430041fb0e9da1fbdafee7b7a490fed09",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/personas/README.md",
+      "sha256": "f2ed6bf6075530e2154e845aab4f4397f3e49c7f33021cee2533975fa8d1a9c3",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/personas/maintainer-manual.md",
+      "sha256": "3767c3e6c616a85ba163616b5e20c69e17ce836131b5afde7d788afb5760f7cf",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/personas/fullstack-engineer-manual.md",
+      "sha256": "acfb5764f46824868c4fd02ad0cdfef9438daa0d23151cc178018ad1a979af5b",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/personas/persona-gates-reference.md",
+      "sha256": "61c3172fa3094d31645b920b9454f23fc51889325a09674801775128df9e2038",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/personas/product-manager-manual.md",
+      "sha256": "c5c968787bc4fa0357f50af1034bf3b5142d31b87b88405a28f777094f811a84",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/personas/data-scientist-manual.md",
+      "sha256": "ceb6b23fd4671aa92cbac9eb6b4d2a245c923af75ef41255bb86301c30940f7f",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/personas/frontend-engineer-manual.md",
+      "sha256": "6e79f49e588335b11a70f88d8fac1da50472faa2937e28934ea864d22586fa42",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/personas/sre-manual.md",
+      "sha256": "344c2a9d4be2e8b3335f6e501cf4d1556624f2c489c42093bd0afa75e316051c",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/channel-guide.md",
+      "sha256": "ce3b522d14ce7c034ea609c22218d0f50afb239e63a01037cb076e524eaad784",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/ui-testing-and-click-path-audit.md",
+      "sha256": "204629d3fae5888b10674444623bdb6edbac8986f0275e3d7fb232a04bcc0bf9",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/architecture.md",
+      "sha256": "c565a5a6719d6631e74e91653e9a1141fee33b68595fee24008a5b9eb7fb2e35",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/overview.md",
+      "sha256": "2e694126c81b00fc92c9991f5dfa81e7d5f7df42686b220315bdd21b0f66733a",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/harness-behavioral-guardrails.md",
+      "sha256": "ae8a028d0fe17f46422a06ac17e3364c404e516423385a05e79eea4cb37789a6",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/system-guide.md",
+      "sha256": "51491da4889bd78eb83fd72d321bf79c5e273f7e44bbd6aa1e1ec922826d9b8b",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/deep-dive.md",
+      "sha256": "05341e94bb5e0f0b8cdf8ec4f68740741be5da36cbacd199542622e089f55420",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/upgrade-guide.md",
+      "sha256": "bb86154d85fb89d6020679c13cafaa5928c401a70099c5b0a636e4bea28d8232",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/migration-guide.md",
+      "sha256": "8f3ff9e6fdca0f6f47a02f70457ba76eda2ba4a27facc02709117b254783edcc",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/checklist-system.md",
+      "sha256": "97ea88d5ecedd83a6db735f4ffa9f1f5efcb45bafc4bc45ea26a73173ac850d6",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/multi-repo-workspace-guide.md",
+      "sha256": "4594874ce54c25ab39333152ec36aff2730446bb1c4138bce612680a1b441123",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/workflow.md",
+      "sha256": "450ab90ffacd0b22b06a95093a169db6ef4f26d7e8a55472a48adb51470fd2a3",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/harness-guide.md",
+      "sha256": "4a40d2ddf2e171bfa9e33f7e8ef6121f629db82ba121621afc6d6301f9dc5681",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/spec-semantics-migration.md",
+      "sha256": "c0149185d6dd09f2fef1e29b4969c69d72aeaa4a2ebb3a75d13b76abfd7ea244",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/testing.md",
+      "sha256": "ad692ce58614cff8266c3e885d4f0505df03a702fe7fca5c2f14f07e07ea8446",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/qa-quick-start.md",
+      "sha256": "d5b8002e3177b62b157ef3df62d28c52bc971302945dba381b4d0337662c1988",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/testing-process.md",
+      "sha256": "6aee72bf1d7566ea6805bd70714192f49f6e097ee44198d568e20b13c6fba0bf",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/metadata.md",
+      "sha256": "753ffcad6647be41cc9aede2f0e23341413befd384dd7f0c940298bfea573b27",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/lessons.md",
+      "sha256": "5feb2aeb9daaf03fa787fd7ee296be2d1c061fe534f22fe595411fb9e0d1380a",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/monorepo-guide.md",
+      "sha256": "207e4c51ce66164bb93811d6b0978b548272cbeb3630c0ed3488a3f9868b9c6a",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/qa-vs-feature-workflows.md",
+      "sha256": "9082635c874135f9936e8b0eae2427a00847ff703e205c8125ce2b68dcb77e92",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/connectors-and-reference-resolution.md",
+      "sha256": "4f7ecffc3cf1a52ff1679e5a5ad4631b6768c30734ed583a0845d45ffd86d81b",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/building-large-systems.md",
+      "sha256": "a5504305abfb3e4b9f614f53b810e1ace59a7025abc34ba07a9a86c4b1ad0146",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/loc-analysis.md",
+      "sha256": "979ef0526250591832f7d2a85209b4aa045a6b6acdff7533df500720d90859e1",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/personas.md",
+      "sha256": "4cf542263ee8253934bd7d39ae040499c34e3aefccb6324d2897c72db25449f8",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/test-scaffolding-workflow.md",
+      "sha256": "a44297ab3deea714c769c7c3ab582796a4520e776a3fec37b148a27269b278f4",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/features.md",
+      "sha256": "81daf9ef60d7a14ca829e241ee2be0473dc7fefd3e8677a075d10728a281f265",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/spec-semantics.md",
+      "sha256": "d5828c9e3ae7f8b80ef7898e86cd514a868a48b2ca99dcf4f7b7427b028218b3",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/spec-archive-operations.md",
+      "sha256": "70c8ce859ab68c161de2c039edc3b5bd53170c7496719bb07ccd881f6126ad52",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/philosophy.md",
+      "sha256": "fc997882b0783c45a85344a485d77ae5db7fe8ee9f5b671bfc349ddb55662ef8",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/qa-migration-guide.md",
+      "sha256": "04c3584f3ddb058d7e4eb1c2508b49876a0332e3035aace468aa2f0c6db50393",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/review-system.md",
+      "sha256": "d3e1557872f87344cb32a6e95b956ab6443e2e93230207319d16a24bbbe57fbc",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/onboarding.md",
+      "sha256": "fa1e438acbd4e6c33817121d921b8d029f820139b149cc90a848d8acffdc1701",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/design-to-code-handoff.md",
+      "sha256": "fc0dc9b217181aa6ad72bbb6731b6a68c6078409aec234347e47c0b96dbd9f2b",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/version-management.md",
+      "sha256": "55b2584a9cbec3e41e07442dc071372a39f3227ebd29fa794f14246a05816009",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/handbook/workspace-dependencies.md",
+      "sha256": "6863c86bcc18dea05d564472a2136065ca5c6cbbd1a80016bcb072269a9e8392",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/installation.md",
+      "sha256": "c30251cdf02018457371d0ac6c838a5051002636b821adf98c21a48770a74c16",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/ci-integration.md",
+      "sha256": "572b1db7f1588abd3dfa0ac7a4528900e913b2abfabfe04ba1e2a160649954d2",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/slice-registry-schema.md",
+      "sha256": "83825698f89636043056a3394bd9ddc7305424b132fcf24f9d849d830a27bd14",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/resume-state.md",
+      "sha256": "5f5c94ee34d36e1fbe78893c9147250f93138e1f62728f7399807752d50238ee",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/feature-review-checklist.md",
+      "sha256": "d695251d702f8bf08ed12cb1188ec5ebf2ce4a1b2d11eee3ca38406394616b0a",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/templates.md",
+      "sha256": "703e800a28a7111860eae7e99165a2a2e8b6e887e8abe1419b9663934e967c0a",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/artifact-plane.md",
+      "sha256": "ed482999fcb8e90b8f68ae74933d716a014cccfa07502e7becc16961db43d3ef",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/quality-gates.md",
+      "sha256": "397ef064c8857e3cee7fac14ff15ed56214b13b76f238b8468145e1e1225a0ea",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/gate-ownership-map.md",
+      "sha256": "ebc2580775af64c64e73aa08ffbe8cb102b26e1713ea0175a230cb08233ae6db",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/proof-of-truth.md",
+      "sha256": "f97b813d3a123cf18d40d87be351f67e4a4168c98c129698591dbbc0a33675d9",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/checklist-regression-matrix.md",
+      "sha256": "6f86cca5dbb2f28b2c5e07674c6192198fb8856761e6b776aeb74d295f926c3c",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/profiles.md",
+      "sha256": "19c4f00fb14860676b311ff8d5b0d188ab33208fdeb5f8369188280fe891c7bc",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/commands.md",
+      "sha256": "4375e8b2349dfa681e5248021638a169c145ccc0f4c2acd6dc67a842dafd8e6b",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/upgrade-commands.md",
+      "sha256": "6669d25b39f7e439c2ad570ad4b9eef67a88b5fbc998279bee5fc088085e3bee",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/governance.md",
+      "sha256": "21811ef9a43b026c47d4f840cd97178e8c173d0741ea52b824949fc9a3c8f69f",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/architecture-dimensions.md",
+      "sha256": "abd0f66e2ae26acb2336b8fa53099b80418213274101437b1137fce23e28d5c7",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/command-artifacts.md",
+      "sha256": "3afd9893ed0f68a21ff46fddc510a5b6ed8444a334e3102cef5d10179b4c2885",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/metadata-frontmatter-guide.md",
+      "sha256": "cfa386c05ca802f0116f40b573a6787ba2d354e08845ceb7790525a13273e5e3",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/artifacts.md",
+      "sha256": "255f877818287c3c91e994a32021274d62c3c5f48352e72e3d5df8e1f0deac6f",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/scripts.md",
+      "sha256": "eeee9aa058d0f194022f4b052005c7fce3519cdc83517f7dfd8bf07e56830c9e",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/mode-detection-audit.md",
+      "sha256": "2763fbc19b786454aead4d8705d6dcc8834a18f04b5623d2953a12654866b209",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/package-generation-checklist.md",
+      "sha256": "6bb36ad2e317da8733b7908ee446fa83f083d8e2d8196f9925c49dbd4d3bf6aa",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/research-standards.md",
+      "sha256": "c60f4db2ef437ecc02df548012d0926578d036928646458b8a916cec5c60abf5",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/plugins.md",
+      "sha256": "9b24528e93b5800ab08df1ca583f8a9873ca0c18e92c027249795ab87edc4c50",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/operator-surface-contracts.md",
+      "sha256": "2e4377677be9efbb506d7bcfdbaa78d23f3429bc95e2365d6dbb02732da5cb0b",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/attention-budget-guideline.md",
+      "sha256": "4f405a293ac18a460c3a5759e0362c824aece31f95b20926de73c99de97463fe",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/policy-engine.md",
+      "sha256": "b55f8bbb24ea754b33d4ade5f85aa11eb7201053b666c5b89c05bfa5dbd83337",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/gate-inventory.md",
+      "sha256": "ca495b1646d699bc593ceda1ddccd055370a5d126aedcc874701a3b451450687",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/skills-registry.md",
+      "sha256": "799a66688c3f7c86a59ae951858b4de947922f0548ee8682cd5b6f7e749f38f8",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/auth-and-install-troubleshooting.md",
+      "sha256": "9eb16b7b75b3026bb72216c5a933fbb868668dc9c7076e81707ae2d8db60d395",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/control-gates.md",
+      "sha256": "521cf66e9cf5c1c61d9b986a3864140a34de255075cacaf437d862fdbe903fcb",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/template-token-budget.md",
+      "sha256": "a6566bf8a2e46de3c569568e74b4865b7251a34a09c663368a05c8a940b8fa2f",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/yaml-frontmatter-guide.md",
+      "sha256": "de1a0321d00b74caf0f931b614e20723e951a0327a1335d519cd54001169ae38",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/harness-cli.md",
+      "sha256": "2c6f34b614fa5962cc66d7a636433dbc59f9ca971a3ed7daa55f91f2a83dd362",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/gobuildme-docs/reference/spec-semantics-conformance.md",
+      "sha256": "60e3144c03c03273f7ff119e6a0a7e32c4e568ffda4243fb98e944136262c8cf",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/config.yaml",
+      "sha256": "9ac548ee393ad39cf7d15e1b14c7191fd5eaef5dd20e253c15d5c0fd2fc55f75",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/personas/product_manager.yaml",
+      "sha256": "de314606048093480ab038ebc9813def427550a06603729c958ea7aa805b46b3",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/personas/architect.yaml",
+      "sha256": "099f79f57441e4664641c673c21b5546fdb4411ac8050f769d999588ac23bf11",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/personas/data_scientist.yaml",
+      "sha256": "1a55b7222fb5d2d04b21bf12c499764c530d316d873b0e4583c9c668ee47e388",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/personas/sre.yaml",
+      "sha256": "1daa61c05f62f7e2dcd2c63b16b23046918106f4ceae5610cc0c1538d6124e1f",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/personas/fullstack_engineer.yaml",
+      "sha256": "6b64336ff127f431de49b02376dd99833f77162d840cc6fa3a8130504c448a58",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/personas/security_compliance.yaml",
+      "sha256": "4d07913ff360a97a2b270520c7e33e6af269527d9789c61e9aa1d6d2d5f5aac4",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/personas/ml_engineer.yaml",
+      "sha256": "b64e9fa320021526935b520019b23e4764be14409d682df1f97f112a295c2b9e",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/personas/data_engineer.yaml",
+      "sha256": "c58dc292834c0d1ba1a745fb41b56ff324982119eeb5cb9526ceb79b2eb1b0d9",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/personas/frontend_engineer.yaml",
+      "sha256": "86d4631d470f8149630c7618abc5527b6157075e8ffc42a0c675e284caf28056",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/personas/maintainer.yaml",
+      "sha256": "f2793c1ca4b7910e8ec2d9e25ec7339cdf50d260923ef4f6aad706fc4f0d40db",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/personas/qa_engineer.yaml",
+      "sha256": "68da950ab192eda940f6fb0cc8d3543d9c9ec22c86a6b4403eebcec723288191",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/personas/backend_engineer.yaml",
+      "sha256": "bd059aa631c7cadd328445837bfc311371e0b540981f2638f784ece50de5f28e",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/validate-persona-gates.py",
+      "sha256": "0f2a9aedd4e8baa9b4e51812305cad020b27af14545f315b8d1a5e2c581b034c",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/persona-lint.py",
+      "sha256": "e91f622a4cbd8703c565a60b7a9f141da163e24ef781373f32cb50299ca4f12c",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/verify-docs-distribution.sh",
+      "sha256": "b6a2fce1851ce6ba0a3c2a4ab5504ac9336662aaf37e6c9314e8b5783103ca84",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/write-stage-checker.py",
+      "sha256": "1f983e1c19455ea33b746668660d7fd278d3bf8b3fc899a9a43a2da95398125d",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/archive-phase-snapshot.py",
+      "sha256": "abffbb0be9285a0bdd7edf9040ca4318eab83ee57821aa642ce74392e0d10b28",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/upload-presigned-urls.py",
+      "sha256": "86b25d557e931451c6844555ddfa59e91877ba96cd495d34b77ef57804cd283d",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/test-runner-contract.py",
+      "sha256": "a953288eeeb7edf75299497a53059a2cfb97f45d2ca9e5a73dde72c9f8022e14",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/cleanup-next-steps-duplicates.py",
+      "sha256": "b708e3871e32fd8ac56015be7e7f0f2d1e2ffec4ae8e1292e08513da56fd6301",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/build-telemetry-parameters.py",
+      "sha256": "0ea30b6e6cf2f69ecbf3f51f9b0503d93bb4d0679af005dcf386dcfc540eec7d",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/write-setup-marker.py",
+      "sha256": "f857586c3fb90dc825b2aeadfda280091fb75c330608fdab4d83bf190edd36f5",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/generate-audit-report.sh",
+      "sha256": "5bfcad1ee7010a2e95c09d8d81b297eb4743bac7a81b33bda2706baa0eda1752",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/relevant-context.py",
+      "sha256": "1d604420ab28da9cf467b37bf719a0d3ecf825d44fc287230facb7bc4d48c91a",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/early-artifact-sections.py",
+      "sha256": "a26968f5142e33e3c6cc3131815f787a5ae2499e52978560c9f62c6cd3287f5a",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/validate-constitution-clauses.py",
+      "sha256": "9fd8deb6f4142f2322ad68facee7d2f05d574ac4665722273f73f4d0dd372a79",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/skill-receipts.py",
+      "sha256": "e3b4918d03924bec5b2c5f5d7d3b971a8636c03dd0a4bec9e3718a08d539e0d6",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/condense-next-steps.py",
+      "sha256": "9fcb6b83701972448565fece12169b287dea86665420ca3e3ef456b583f47307",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/resolve-request-targeting.py",
+      "sha256": "104b7c025e9e3737957b04ce554834f91eed30087474f669d88033f8e319d569",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/setup-gfm-pypi.sh",
+      "sha256": "ab0f39e9237b154d679a98a3b26c5c66ce501996b1ecb919b6d88a3d0b69eeda",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/_gbm_script_bootstrap.py",
+      "sha256": "291c3a830042e8801133b77e73f2946c80cf45a149a334adbff43e8ff9f37153",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/update-next-steps.py",
+      "sha256": "637bef94e52824739274707487d4e74d7c219420911f2674836f0dc02bdee9ce",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/sync-dev-environment.py",
+      "sha256": "9497106fb843b294d4032dca530724c79d211475e216b522e9fc837261b2d8af",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/skill-selection.py",
+      "sha256": "5125f71e8be70668e275addf0976a1a5bc2c47e9e33e6486a595c6afe3417fb3",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/install-git-hooks.sh",
+      "sha256": "207e5fc04b9fa090af7f54e03743dc4c5e9e66f395a935ca74a2c6c4ed32bb84",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/verify-ignore-files.sh",
+      "sha256": "e9631095e574667f86d91f6e50407818ae7442e3f931e3cc1820a0f65adb7fe1",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/gbm-instructions-loaded-hook.sh",
+      "sha256": "6fc2658b190ff9ab1fb8983c199a58d9f9ce1d935c29210087d1605c5a4262a0",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/render-png-assets.sh",
+      "sha256": "74f403645d5e35b13e524ada690d5d053aeaeb2de1060c99510dd092a3ff7087",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/verify-url-accessibility.sh",
+      "sha256": "8dfc2a3c1fc63505fe3fe629c839dd0f8cffafda550c0237e540f5d16a946ccc",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/validate-architecture-docs.sh",
+      "sha256": "412c72d754400de0c2dcbeb21c41b1e941abf1b3c8541106f6ff63a3062de854",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/setup-ci-matrix.sh",
+      "sha256": "dcf76e54f11180ee8c735b5db8a4bff9aa8196fcbc363abcf57438553ac03729",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/run-governance.sh",
+      "sha256": "6708ee515a296f5805eb287ffd7f3d6251788d2c5447cfdda367c7aac3a88c33",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/common.sh",
+      "sha256": "9fe2859857d2e73c861b73ee6ad5e0170dbe0386fd9f728806c474c116317038",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/devspace-detect.sh",
+      "sha256": "02263f9914abd54fbfe2941ce08ba6c2b9f16f56ca266c1f526b2a6c42cd9d86",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/validate-locale-compliance-helper.py",
+      "sha256": "0d73ea8db6952cadba0932bdd53b94e30ecfcd2c69645789b68bae2d862cd8df",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/create-design.sh",
+      "sha256": "0f13abc924e13f08568e2e39eb4a6b135d63a0152059993322d0f0d32be1aa65",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/gbm-stop-hook.sh",
+      "sha256": "b59735c13ce2f31e67801692ecef94d5868a211762d55ad61c62b10dafc1e164",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/setup-specify.sh",
+      "sha256": "f32ae5547031778ac06a004dd7922a9534829fa9e073bd8c9225439a64d2d4d3",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/security-scan.sh",
+      "sha256": "96af110e4d7f96551e5e7eaaf7e58521eebb7e1c0055f5091139e57d6562ed5a",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/validate-scope-contract.sh",
+      "sha256": "911f334c8e8a5e3630a4617381914833585515f26f3c20c0bb513648ad7c631c",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/run-format.sh",
+      "sha256": "20988be5cb1b90a8951c21687f95798955bae26be0ab24a17b478404ee5a1b59",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/validate-architecture.sh",
+      "sha256": "d7995e27fa9c958b0b9738df3a91036d6d2d100ac67bb6208b89d2cf98e1898f",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/lint-commands.sh",
+      "sha256": "2c85b7f89fdf2db6804d74ab8cf11d48a9e076d3f1568790c90a2892c0bbf0e1",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/pm-discover.sh",
+      "sha256": "981e5e08a38200977bde6e1fa7993c1699e1fd7ef94d90eb40e7080eca7e65b3",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/validate-constitution.sh",
+      "sha256": "c01821c65cee263fa614725691a366b0fb5e13ae5d117b38ab345d14a53fff1f",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/run-tests.sh",
+      "sha256": "c123c024377f190e6d7d5e3384a2818efa7af6955c6595de995b6b9723cf2acf",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/generate-web-archive-link.sh",
+      "sha256": "5e283b2dc6574eb86e689d795639582b48d130ff3c680cba691c5339a17eb192",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/pm-research.sh",
+      "sha256": "379fd425f3d3bc7e23781dde8cba371c3606bf712d841ae85b53d27ab80257df",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/gbm-session-start-hook.sh",
+      "sha256": "cfa78f1dd17b99358da166153aa6c107b464d3f51c508484b16b123fa9a2f31a",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/fact-check.sh",
+      "sha256": "e66656defaabd54f3d8fb9a9119aa21114590c8c077341637a71805bcab223d7",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/install-codex-prompts.sh",
+      "sha256": "b6f5cc13885c8c9f28d5e6a13aefd77eb397f77172b1d3bab00b44de7ce7aa41",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/check-surface-drift.sh",
+      "sha256": "a33176f7d44321489b39493c6e6090ee90d67bfde569c2863ae8b49a34383e3e",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/check-tool-capabilities.sh",
+      "sha256": "d99491a0d3c67860433d6899d27d8d1c6d74992ff65e488df9e7a2b32cf9ad28",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/setup-plan.sh",
+      "sha256": "ccbd6bd1057ecc22a5a23a04c7f76bae2937932bc0f0499217d49ddf9b636cb1",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/ready-to-push-lite.sh",
+      "sha256": "dc71c2c6a640256f137edf4563569b9256c869e0bc170423c83139c1dd61c84b",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/write-skill-receipt.sh",
+      "sha256": "3ef69fd09c1fb51424b85dca71146fbef489d65412f177692163ce94a22a9f4e",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/setup-ci.sh",
+      "sha256": "9471eb36f9920c6147bea2421d0632af0edc17229b747369ca6aaf231ccaaeb2",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/gbm-execution-plan.sh",
+      "sha256": "843bf357ba344321f76093ada50037d6b77370c0bad099b00da63b571d4fdbb8",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/push.sh",
+      "sha256": "f723caa4b91ed4092845489d241fbe67eeab6d6b95c376f759b12d578843f1ae",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/validate-locked-decisions-contract.sh",
+      "sha256": "ab39604e6252ab5faf6591878a6f831e7c56a0bbb7c2ba28070bdbd76eeba358",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/validate-loc-contract.sh",
+      "sha256": "0d043e924a691beff26f6149df833e7293b96d783001a592b1c201c9d5e0b784",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/gbm-user-prompt-hook.sh",
+      "sha256": "5dbe80433b5bc45881ffbdb47b14afdf0f8ec6a5dfced36db8aa9e4166b68d8d",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/setup-security.sh",
+      "sha256": "fa3bcfbab0c8323efc8ac5d3bc2aa6edb5a5ab4d82d5c6e961963a288bc7c34d",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/measure-template-verbosity.sh",
+      "sha256": "8492896455715f466772cb4c3df44c7b3854be9506f75133ec74dd600a144abb",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/get-feature-mode.sh",
+      "sha256": "8d0453668ea3057251c48abc712268aa66046ea2370f3ffb12af042b3487e321",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/is-existing-codebase.sh",
+      "sha256": "f23b59e64ca51ca20c70ce2988d732d757d7e52b3c117ace10b87eb0773bcfa5",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/validate-early-artifacts.sh",
+      "sha256": "d0572e460054e2d00e289717d804a54cdc78c26eee85cd31ecd8e060a2b9af1b",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/validate-quickfix.sh",
+      "sha256": "fa93a20abec10937da6a30456a91fac19402b87ec6247b4ec2831a12bee71ba9",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/loc-analysis.sh",
+      "sha256": "855829185b91bf20497443724dd3081d24ae437253d47a478bb3c71fc5cfb9d0",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/offline-init.sh",
+      "sha256": "649701b3d7f30553a5eba9373169a38074c2db87feb452ed06df451fb57428b9",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/create-docs.sh",
+      "sha256": "c6b29dde855ceb46421339d837165e8c55b53c7ad324601e5ffbd429c35dd521",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/observability-sanity.sh",
+      "sha256": "aa64c55329ccf138c6aaa8fb0a28167670a3e387131c79965a31c5cd60300080",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/verify-skill-receipts.sh",
+      "sha256": "400262ce3b7589593f914d0e82337d6d25b96ac287fc80e00d782534347e1c8a",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/qa-plan.sh",
+      "sha256": "e71c12a384e88482f60321339c4da339f3d0859bbde2bc5e06592eee8081cf42",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/validate-locale-compliance.sh",
+      "sha256": "7a148c03262b959c1e37231c869123b086d69a2f6a91e068d442fd57a780e3f1",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/guard-protected-branch.sh",
+      "sha256": "bc0acd58c3947c2740452cc716adcc9937703f191614879d814c7001591aa85d",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/scaffold-tests.sh",
+      "sha256": "012ef6e8bec1f95b181d6218911cd0539d2dc403252247eb3b4a251a2be2cd84",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/gbm-preaction-hook.sh",
+      "sha256": "e823244ad3e1cb1d5842ae90b1ad4001ecc4a13e66ebcf1435a4f25da61c42f6",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/check-prerequisites.sh",
+      "sha256": "33c8d37a10184a1d53954f83691ae28a6fb5df64ce9fe84be51a60891853b1f2",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/gbm-precompact-hook.sh",
+      "sha256": "ba0f9ec007a8f5d8fab1c639dacbc350b70b5e99cc70cab8192bc82fec00cd82",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/check-workspace-readiness.sh",
+      "sha256": "a32493f2b5057a72f3ac895bdc3241fa4f4f65d8ee32dacfd22bd79d928f19ef",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/pm-stories.sh",
+      "sha256": "09865ea7ce204b9583038d955b6f3b0b37b9d738ed73beea81ea5817f791f108",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/persona-lint.sh",
+      "sha256": "81712064f69efd6bbbe44d521378cf5f73eab223812d83b4b61fa75513491499",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/validate-coverage.sh",
+      "sha256": "d2e83c889e7733cf94d842df5e3d48c7777e16fded3f4326108e56b2ace88a26",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/validate-spec-quality.sh",
+      "sha256": "fc8760268967253177d46974a02909934f5a48957ee1c5c2f2fd4c369b264dd9",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/update-agent-context.sh",
+      "sha256": "bd92ff09807791db2210f4cb91d746245b5f6a50f843c2983d538afeba029385",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/upload-spec.sh",
+      "sha256": "9083d692e55a92180e9d06a4e7c5031b7716a52b08aadc638cecbe5d3f145f83",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/pm-validate-problem.sh",
+      "sha256": "d9d180927185f2118138f317d0f6fd4a2c0beef5b6dd8f71489434b56982086b",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/gbm-harness.sh",
+      "sha256": "1e66db5e044ee9b77afdbcfb156956efc25e2b51fa01651be03856e99b847e8c",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/relevant-context.sh",
+      "sha256": "7cb38632ddc10e3cf54f80101568d658aac24675e777a64587a3327d1098d7c5",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/setup-pr-review.sh",
+      "sha256": "05edf45c56ca55e17215ca020d39f0b618ac4b2399bfa43f3a079911dd04c088",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/run-type-check.sh",
+      "sha256": "f8d7a8766af82e082535f9a0284768f5f513671f5c7203d28940045ea2b7e8ef",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/qa-common.sh",
+      "sha256": "50027c4afe66c2688fa88a934ca166a6de85c23ec5a4e00c2d9922a429979029",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/branch-status.sh",
+      "sha256": "b9282ab18bb5b0ba734056b6f9e5911fb7b7302a622fa51508b02b14c73ec1b7",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/run-integration-tests.sh",
+      "sha256": "3a5fb0e9df4b0445266ca350bfd65d6c0cfefaf074c7d76a07bb1eb036f7fc4e",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/pm-handoff.sh",
+      "sha256": "db408b5514af4fb392c31d04436df5f12f3cfb74da5bd875dcc5254f2cec9239",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/format-check.sh",
+      "sha256": "8aadb72953e7d317cde5ac5ef8d6e28a961658dd4a74c18015c898adeb52fc7a",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/write-setup-marker.sh",
+      "sha256": "9736a5d48583f97b01851a41e0d3160fa7e667d4c9eb268e58e2a7997bfaf83c",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/pm-prd.sh",
+      "sha256": "9ce8e2c123e9df6ba805ce905b2ab85585da8d14767e63a383f9b0ddec360c8a",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/build-telemetry-parameters.sh",
+      "sha256": "7630571bfa67935595899700233e1eb3525a6356ea60985aa0f5b3891760f2a3",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/validate-template-style.sh",
+      "sha256": "6e7a92d2a401590cd15e67f994bede1ded60106211a1cf653a35d7841f67e934",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/json-update.sh",
+      "sha256": "b894eb8ce009a5e993cc7d3aa142691d7f3d2552d16c64a5196c30ea58f753a7",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/review-tests.sh",
+      "sha256": "d9b32c56a757c6c2c152dd0a08e9dd677e8e46c76e54cef18bad4b915434fc1b",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/gbm-verification-status.sh",
+      "sha256": "e5f35c7b9b77269be006b1acd5f9968aeb06e3433db431cb6c73e353d356fbc8",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/setup-format-check.sh",
+      "sha256": "6c405b88fc8082a34a8355fd4e1c2b2bb9785007ee86d7dbb769df659bd53ab9",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/check-architecture-freshness.sh",
+      "sha256": "58828800b8e0f28d9a1e841eaa14f3c7adabff48a85d849bf09d542595b6b34d",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/run-lint.sh",
+      "sha256": "10986cfcbdeff9a85c524ea5ae97c1ce82458f08a0dc2d17913861e0ea891fe7",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/comprehensive-review.sh",
+      "sha256": "8ea6cfb5fc6498364fda4384763c5692264fb27c0959b4e824f3dc8ea0968cbc",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/iterate-context.sh",
+      "sha256": "127c3ae2cf41edea07092162190931834194ce3ff90939384ad15a34a747eb8c",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/validate-slice-consistency.sh",
+      "sha256": "28ada113de98591f652def081fedd6ff5d98e614561dc99d9e6405ce12dfd1d3",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/validate-conventions.sh",
+      "sha256": "73cdbc70cf5cd39263de54ba9f82658935a17e6b56722284f19cf800a2a2480b",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/scan-codebase.sh",
+      "sha256": "f8204abf0084d02833c3e344c434a47582ce5c74b0aa3ea148f9c621720a433d",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/qa-implement.sh",
+      "sha256": "c73cc082e43d993dbc16933c606342e48d13ab21acb08067b29ec643240dfb86",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/generate-fixtures.sh",
+      "sha256": "f65ae89772cd265f5809d10613edb6bdec111bb6ba3d650ff8285725db4945c9",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/validate-constitution-clauses.sh",
+      "sha256": "383cbc4b9aa3618843d202ce76dc5ce68436424e73b3aa62cadcf48fa91a7a7c",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/refresh-manifest.sh",
+      "sha256": "699c30d8fc6780ee97fffc6bac9a018e8ad4224c12a7aa490d475ac0b7b86bde",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/qa-tasks.sh",
+      "sha256": "74a94864b408a3cb181965fd9d180b61ef8329141d245c91f089a299aad738ad",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/implement-tests.sh",
+      "sha256": "454b65814c63d7b816d31adb738f0688c1bdd4f64121ed46148bf3a65b4fb599",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/gbm-task-completion-hook.sh",
+      "sha256": "8cac0556cf707980426d7c9b669cc6771f6635147d019286eb55425919120a49",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/resume-status.sh",
+      "sha256": "c62b685cd0404151dbce2756976b4d4eed7f73e02abbeeb9cc3f50360e3757bb",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/slo-synthetic.sh",
+      "sha256": "6aab4ad8dcbbc9a3df8b19e3eded2b786e1bfaa2295ce212790f0c5db760b263",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/gbm-cli.sh",
+      "sha256": "c1b12db3b8bd956dbb8ea6580411cdce91f10a9653fbab5026560dbc2358772a",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/slo-lint.sh",
+      "sha256": "1e95121e1bbb21406a8bf25c117a163a4b62b9fdd078458a55f139725ca0a663",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/ready-to-push.sh",
+      "sha256": "15ab0c3ee59e14218637614d664083061851ca7995c4b868e2fbf58b19d9f137",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/sync-dev-environment.sh",
+      "sha256": "d47f36064e42c1f1429b45456650b111c10ede70778aee0eb9f0bd640bddb501",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/scaffold-observability.sh",
+      "sha256": "5f2d1ad62baf2e222e46a87459c9b26293a509b1c04566cbaa6ebde0c31bc05d",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/check-command-skill-drift.sh",
+      "sha256": "ff692051f4402804d477364ff1b500cb9af2c1e6e368e37fd2ec75ee4543bd1b",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/analyze-architecture.sh",
+      "sha256": "fb43cebef20eab8a3763233706d94569393af02a2bdbc239369e4f5aedf87ad9",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/devspace-sanity.sh",
+      "sha256": "9374e55cdf2fff22cf53c3d935177c88ffd0993502f168b32857cc530815f053",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/pm-align.sh",
+      "sha256": "81563f67bd390561ce8b4eb372b59b4d25b126a5c66c4ce6ef53a87458454565",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/create-request.sh",
+      "sha256": "918d5feb4736d5560fa3848661e7bae012ba6e58e757973bcd8a499146269da1",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/lessons-context.sh",
+      "sha256": "c0347adb6fe9401940f2adc1509084200fec812385243d36cda12c480d38e1ec",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/pm-interview.sh",
+      "sha256": "4a419568b824e5410eab22d1ad473e798bd52385fd87fb7453575961cdabe3a2",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/restore-tests.sh",
+      "sha256": "3203e332579c9396c71dd62e525347e30f8f0fdf7f2522d199e480717801b473",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/post-command-hook.sh",
+      "sha256": "d6956ae1bc95a6359e7575fde8bdf524a904eb1e92fd3e7f346ef5983a8df70c",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/run-self-driving.sh",
+      "sha256": "a892f8d5ace8106afc0628c3250cb433a682182323be369acc2947af4eb3276d",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/create-new-feature.sh",
+      "sha256": "6ab0372379b0c80878e64cb3a9f34c8e8fef57810d16cd80add5e866cf88c817",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/write-skill-selection.sh",
+      "sha256": "e4452ec097abd99a75b9d6e59bbc6a6cd77562ece9691431afc8c3080208a07f",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/get-telemetry-context.sh",
+      "sha256": "9adc1aa4c7f72dca6b7ba83d5b2999864d08905fde7f878fc47dd7c93579a2a7",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/bash/validate-tdd-guardrails.sh",
+      "sha256": "9102dd185f3eb463682494ad93b1d4d5065dbd79914490e1f5570a82cfc04823",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/refresh-readiness-state.py",
+      "sha256": "b64dd981ce1d5b6a5049b14bb11578020569bad9f6930b31730a6573bda163e4",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/validate-locked-decisions.py",
+      "sha256": "358a86ffbb8d4b80c8208cdb8e0aec4ea53175c479ddf4b2022c3fd8a2b4a80f",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/setup-pr-review.ps1",
+      "sha256": "9b737e7f276ee05031f2eec17cdce96e036e7177863a4dc68a7e6b150ff072fc",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/qa-common.ps1",
+      "sha256": "e6877b77226c8b5d05fdcbc29f2b12c899d4548ebd88d988b2d1aa9775d763d9",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/gbm-preaction-hook.ps1",
+      "sha256": "cc955e836c2f7478308b1d533c804cea6b45aff752f650bf8e89d5e74bd3449e",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/validate-early-artifacts.ps1",
+      "sha256": "cece065c7ebaa12485f2fc38be99b4e3e5f22314d89716fe165daa5e686aada2",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/offline-init.ps1",
+      "sha256": "d3d546ce513c0bde75dce5ec9f746b859186aea74c12b596a705be36f591e7a0",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/devspace-detect.ps1",
+      "sha256": "aa4ee7f4c8fb3cd1150bcefb37f24c6a215f3abd2436f815c86ff09c16dd3be6",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/run-tests.ps1",
+      "sha256": "4b94f76a27d24432eee24a4563a1654abea3ef1a2eef9eb222016f5acf4b72ad",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/setup-security.ps1",
+      "sha256": "97ec8d17247fecd532447752f23827735700a37984f957d3ea9502b74faebe41",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/iterate-context.ps1",
+      "sha256": "efb83ec9380772b9a68b24e65fcccd6689df936c93a502964401273a00f08742",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/fact-check.ps1",
+      "sha256": "172ea7ee8c7ca4dee49d9e38e0adb5effa3125e170771c0da965f76e794da383",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/gbm-task-completion-hook.ps1",
+      "sha256": "defd73fa182094a8a430703728ee0ea9e20004ba52e00956dee9650da34eca2a",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/push.ps1",
+      "sha256": "d473645bf9e3899f388aeb092eb9c9db89fe8a9a45b3d0a2921f444e66b4c6cd",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/check-workspace-readiness.ps1",
+      "sha256": "8b8c8666dadce3dd3b344aea575d113e1fea65415db2252e1786a9c1697c0d8e",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/Update-Json.ps1",
+      "sha256": "6df857c77cbe0e3085066ee5258e43c5666a2b25e85c991792b1829d5b57c817",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/qa-plan.ps1",
+      "sha256": "ec648464f95c58e7f59def79f01195abe01ad51d731d26140f93e442f2a01fd0",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/run-lint.ps1",
+      "sha256": "29bc9672517ea2a2892320c60b46d6baf56fbf36da0f8de87e1f3b3d48bb7fc5",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/resume-status.ps1",
+      "sha256": "4457950bece8dad853cc2fd8def88e9d9979412c2188ca542249ed21e42f9b4e",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/upload-spec.ps1",
+      "sha256": "25a9bfb1df1c4faf9054c6a4c48b76b1d48fd73dbe26fb0e820d40ac954933e0",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/validate-locked-decisions-contract.ps1",
+      "sha256": "75c75ae481501b96f76fa7a86b9d7c5fb3e6a044b5d34a94b870463f2db22d37",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/ready-to-push.ps1",
+      "sha256": "bb38e62425b0f44f7cd76554e786b4ac125928fd3b52df830cc17d147d21ed82",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/persona-lint.ps1",
+      "sha256": "5ad62d3d1a415d441003ebbbb2edd9fcd55e2d9b3be90dd9f39ffcf0a327e2da",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/setup-ci-matrix.ps1",
+      "sha256": "3d21d964fe4e8493c5c2468bd1760b9daf96b44f00deb8ccf6d9c8f6ab9e6732",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/write-skill-receipt.ps1",
+      "sha256": "973d0a406b169b56d81c5a48877b7bed677321db94071078d2e4dd59cf3d10e6",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/check-architecture-freshness.ps1",
+      "sha256": "831f7a483a91179718f85097cde5a83344dfe4685a0fc8963a7a200046dc3fa2",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/setup-ci.ps1",
+      "sha256": "d2dfc635236e7575afdcb90dbf802d69b9d8c76cbc1c1df3950a86e11d7faaa0",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/run-governance.ps1",
+      "sha256": "cdc5351535c892fa68763017ebb0eec9f9787ef4e26696711144a32d72c6492c",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/implement-tests.ps1",
+      "sha256": "179de706d82669dcbe7432b0aad8c34f81f9b3c1ead9bd3ada4ddf5af0af5ea5",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/restore-tests.ps1",
+      "sha256": "1c759edd9fcd2e0f1955f1cf2d1d7058b8aa77c2767d25319c1394c5c89377d8",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/validate-tdd-guardrails.ps1",
+      "sha256": "fd01789dd77c8622b3b180a1e37e571e2dd7ac8fb46861fd600ff551c06c003c",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/comprehensive-review.ps1",
+      "sha256": "26b4ac548180964c051e01329aa8cc508f36e0ae1df3f38cf3b0f1c3eff1a113",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/build-telemetry-parameters.ps1",
+      "sha256": "ce71bb06ef12c956a812cf121779a4d086412aca0450c3932fdd07d061f17e0f",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/generate-web-archive-link.ps1",
+      "sha256": "733c9442a48e510d24eda9d56a6d61446b653831f5c5331dad5fed5a2cc27403",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/post-command-hook.ps1",
+      "sha256": "485332fa82a076cda66ab330ab03d152a7812ba7d13e14b1b01275069d74f57b",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/qa-tasks.ps1",
+      "sha256": "5c0ba1c7366398dcbf94fd38a38bcfe768d2fc3d7f6c76c39e965e48cf673a26",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/validate-architecture.ps1",
+      "sha256": "fc67faa4a085018df6fe9808cfe29e7743ec9374243434f47957579aa204416a",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/check-prerequisites.ps1",
+      "sha256": "444efda78c8a4347b11563e706d4a55290bbf55c248b690ae42f89d6e362876a",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/run-format.ps1",
+      "sha256": "cb11ab75af1cea84c2f8aa567970e7d6d939f6a9953d1a677f6b727bc7d4061b",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/validate-conventions.ps1",
+      "sha256": "96e1bf19c051434677909f50256a1d81cee7303ae795fa5eef28ec7c8690ce5e",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/format-check.ps1",
+      "sha256": "575f1b39adce806eb195f977e14419489b477aadf166fcbbf4df6406df51f8b8",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/gbm-verification-status.ps1",
+      "sha256": "3176af880d6126eea9f58f32b8bcef1b088c243e55b327dca88692362992273f",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/pm-interview.ps1",
+      "sha256": "089c7824aa18cecf39e1fcd2271bfed2ad8a92f414b0e46949dd8cfd599dc72f",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/lint-commands.ps1",
+      "sha256": "7d330e8e8d8d317357d9c6980d29c2b0ec00d413252649fb56d8efdf63ef4f66",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/check-surface-drift.ps1",
+      "sha256": "cb15d3abc7158556a73f576c0bcd699c00b2417bd689f8196155cf75c394169d",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/common.ps1",
+      "sha256": "868bc410922d4ee068e55417a1f163a1a4bfd48b3336c44f4aee0cae2fe130f7",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/pm-validate-problem.ps1",
+      "sha256": "6b4daab97beb5227b1d9d97f516e7ba337ee7c5a0e72cccee5737a9715134bac",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/is-existing-codebase.ps1",
+      "sha256": "048648d5d572149e35947cb1f0e9254fa8c407612a322212b14041d1357e1235",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/gbm-precompact-hook.ps1",
+      "sha256": "92d38806a595d9ea8bd3cf98a009c2fd963b9e2164ad1cc4743a16c93496ca5e",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/branch-status.ps1",
+      "sha256": "13584f3b83da5db8e8ef7ed17d5e30763ed9746bebcd7999e17c536f43ca40fb",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/analyze-architecture.ps1",
+      "sha256": "218bbe2a77579514563b78fa7d64dc1ca4ec877226e685327b6c90b6c7566a41",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/gbm-session-start-hook.ps1",
+      "sha256": "b623e3ff6bde76dcdb8d3e1b2e615a18a651de9192552d925fc65cf0389eef11",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/verify-ignore-files.ps1",
+      "sha256": "9284eb1670538c0d311ebe435b2ef32ba8455225ddcaaec81b98f948e57152c1",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/qa-implement.ps1",
+      "sha256": "f6360b2c2bcbf8a3a041bb24f4c9d29015a1788bcc1c600471d1625d156b21f9",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/lessons-context.ps1",
+      "sha256": "484d23bfc94f6c899424f309aa2033558bc73843f894a9972787174818cf8ff3",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/refresh-manifest.ps1",
+      "sha256": "9f418807333386a00609a65df2245c6d94c45e908c9f58b751b21469109f7236",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/validate-scope-contract.ps1",
+      "sha256": "39c4d8cebd5f425e033124978aab1536fda5877505dc43b6f9b011a98c74ca07",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/pm-prd.ps1",
+      "sha256": "f5063d0530527044701061347f2e97c16688d81bc163cef3a43df47f9f6d052d",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/gbm-execution-plan.ps1",
+      "sha256": "5b4ee51d56d99302c4857f9c615055ca145f47a50d4e05ae8b435d2e0c12cc2b",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/update-agent-context.ps1",
+      "sha256": "259fea520044ff04d96d0c2366ecc01899cc0f2a495564a420290be957bef4c8",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/write-skill-selection.ps1",
+      "sha256": "753000a175743542e10f6760122ad2c0efe43d70bb2aa906400bdbbe0c88e143",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/relevant-context.ps1",
+      "sha256": "cc2c3b21ea3f98520421625a83e61768682ef3870b4d45660b1d55828302e15d",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/gbm-instructions-loaded-hook.ps1",
+      "sha256": "c47461dcd5caf5a2e5f09a1675e87ef6aea6743ef2ecac18953e66355f5b040e",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/guard-protected-branch.ps1",
+      "sha256": "a5515c7cd97ab7418835fd6271c06292ddc7d4c508f1e66cc94af342c2cd5f01",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/gbm-harness.ps1",
+      "sha256": "fbd8c693fa5b9e5eb25e3dd1cabaa0caa5550c66aed48ca5eacbc51906848cb4",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/setup-plan.ps1",
+      "sha256": "5bbaab44f9e14dc85399f2de98df1afeeade0075e217a90a061accb2cd560f38",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/write-setup-marker.ps1",
+      "sha256": "506aedd4ee193e0427106ebc74ceef55ff353ab0739293a397cdc996633c6bad",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/gbm-user-prompt-hook.ps1",
+      "sha256": "d4e3ff26f0292079544405ae3d0f1e9b34ae56dd1ab29b8eb203011f6d98b554",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/get-feature-mode.ps1",
+      "sha256": "5db27b2db78f5e57fcaa17e1cdf04833e8e6aed6f04796afd15eb16d922038f5",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/run-integration-tests.ps1",
+      "sha256": "976bb687087ef4bcb7c84baad68717426024d2d665fd0771f7fcfb940266ae47",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/validate-quickfix.ps1",
+      "sha256": "d3cdf9b3c0f32fe07b9ebbfe4cd437080913864533c5f14eaa992536301e6589",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/validate-constitution-clauses.ps1",
+      "sha256": "c7562a3efcb1d14cd276acf8a1d29b5366883f22d18e23e04be6933851ae42ac",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/create-request.ps1",
+      "sha256": "0426ecf7d624dc165a4dc7805ae328d7e81c9d4cc2eebe33599603fcef9148fc",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/devspace-sanity.ps1",
+      "sha256": "e25afddc2f6aa562daba3f827b4fac66af052080a0734c19de2616899aaede04",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/gbm-cli.ps1",
+      "sha256": "df2ccfc1525bc5109bddefcd5289b9b2aa34cb52c89733265b7fdb4eb63c08df",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/generate-fixtures.ps1",
+      "sha256": "1f4e4ffbbfebd996b2abe275acb182ded5ac02b0f1371cc5d51e9303b169746c",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/validate-spec-quality.ps1",
+      "sha256": "8c6580c51b0af231031252c374be4bd09da8a717e72a0ca71db7a5104c68a96e",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/check-command-skill-drift.ps1",
+      "sha256": "c9a98998806fa7cbdc96d4d6d5c12626cbb95ab96d8062415464df5d4d392183",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/check-tool-capabilities.ps1",
+      "sha256": "a4697903111d88eb8917384b0cda9e99b2ea02f0628e594e5c0854f200b04907",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/security-scan.ps1",
+      "sha256": "cb78c047b35b4363970dfd2cad7ca03a5c6fbca65cd5740c29af84c7a3c91010",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/observability-sanity.ps1",
+      "sha256": "6ad69e1b6f8272e7ecc7384c93c8d6d0fe414f21c505a2bd24e25afb3bdd6f25",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/pm-research.ps1",
+      "sha256": "28b9010b64bfabc02c49b49a811a3366e45ad58317fc9661945dc8e4e4b5b0b5",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/scaffold-observability.ps1",
+      "sha256": "15f8321e9aa5e9c89411d2f124f6c849d37f5db2853e73c4b97bef06e9e68066",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/pm-align.ps1",
+      "sha256": "7d8e968ad38e829bf7254ed41a408e111bd02a381afd3259865d368f15709cb5",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/create-design.ps1",
+      "sha256": "c01d5463211389ef38c3edcf55de336fcf93843277a19642d73b05c3f0fa892d",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/review-tests.ps1",
+      "sha256": "0375cc6f131e6cb9c7521667b618c77365f6c08ab35db2c85c6ff380c4dddfa6",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/Render-Png-Assets.ps1",
+      "sha256": "6691b14755fb4679860fce988822ff923f3f74183899ffdf0a33b32beb3457cc",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/ready-to-push-lite.ps1",
+      "sha256": "77711f4c9155210deef926c1a6ef7374a11d3daa81203e76e2ad488e584307ed",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/scaffold-tests.ps1",
+      "sha256": "011ccb97f31fa3c2f259cfdaeeaea26f2592aa34abe854cf51f42982e8744628",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/scan-codebase.ps1",
+      "sha256": "e2c5920dc2c05690a3203c6f6fec940760ac5f320f1d9a83db08bae55e89af29",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/pm-discover.ps1",
+      "sha256": "0cc39064882d35e73cf186ea5a5d6fab2d270a7585ac515f2d1e765ec11bdf56",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/install-codex-prompts.ps1",
+      "sha256": "b3576e0de4d1efbd314c4e04d17a69509371c0f9473079cf8a42a10547a78c6d",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/verify-skill-receipts.ps1",
+      "sha256": "8c167ad337fc61194e364fd11e6195c3e4a7dd994d169fbffd19c2b6b4f9fedb",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/slo-synthetic.ps1",
+      "sha256": "bc49a6639420c51951419e8d03021728a716df70a78e8ca379f26e59c41524f6",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/get-telemetry-context.ps1",
+      "sha256": "ad7cb24ee7df52931fd2a5d41e74cfad109e70acb5bc1c014c3a325908d7d256",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/validate-coverage.ps1",
+      "sha256": "249fb94e1665505c77863b46528481b571830aa9a9ffc592c20d1ca68c30cc66",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/verify-url-accessibility.ps1",
+      "sha256": "cb5a7bf023b63c81b041ee32c32bda2ace6cb31da4b8856811c3339e9340e79c",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/validate-architecture-docs.ps1",
+      "sha256": "7b6cd15fd091c59ad684efa63bc1b0e26520299a80ed128a2e0e38d775fc9b1a",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/validate-locale-compliance.ps1",
+      "sha256": "7145b31d00d74758461d560313c013d82bb5b159902dc49c366adb935a9275fd",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/validate-loc-contract.ps1",
+      "sha256": "3a85cae4b73981b079979413b888123aa4825b466a30dd1953470d2b6a16b3d2",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/create-new-feature.ps1",
+      "sha256": "57a144acdf41331af6ec14f6dcb4cd10a64ecb766b9a228768c799c646c2985a",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/run-self-driving.ps1",
+      "sha256": "2996bee5d7e36eda04ef0913aab5e4b47f75e51d7fbe3727a13d3602a90ddf08",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/pm-handoff.ps1",
+      "sha256": "2d1ea84fc82e36c26cfc52e226133d02988d7404ba1fd5b24efc3ca340b5c7b7",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/measure-template-verbosity.ps1",
+      "sha256": "4fd5e0f140f4fbc1bffb7847a5fdc299f40c24ac758c15b7216c5f3004a06d82",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/slo-lint.ps1",
+      "sha256": "d9ed9983fbcc7b98c516905b0650793dde332500524d7e85225477fced6dbe37",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/gbm-stop-hook.ps1",
+      "sha256": "e43723724148dcafb1fd86e1af77188e4642f1484451fa03558f64c1f8bd4e1c",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/validate-constitution.ps1",
+      "sha256": "bc52732d6736545e8e3eca4de973d0e67106bcec6eaa8b924464b202a02752df",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/run-type-check.ps1",
+      "sha256": "d18351271474d87d0d32b5b18944f06887070c6770cab85859a38c35dc072a9b",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/pm-stories.ps1",
+      "sha256": "eecde19e01642fec89aff9df07a017c65ff867be9ec7762913832006d5dffa05",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/create-docs.ps1",
+      "sha256": "5e3e51cd50fc592c64acc41e90433d590dbe9286ca8aa169417c1663f2cd429f",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/sync-dev-environment.ps1",
+      "sha256": "c843b3dc259ac106d6ce36a7a0bb73b85e82185eb9db131c96c4bab6f523cea0",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/validate-slice-consistency.ps1",
+      "sha256": "f78a0b39c10a296d747d2c1f689e7beb98e3bab6a0b516ab03082c83c57fd0b2",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/setup-format-check.ps1",
+      "sha256": "cf21d1aedcb65f83a62bc953b675c2f6185973930b56b62a2eecbee562c960d0",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/validate-template-style.ps1",
+      "sha256": "9783f6e6f44ba4928df491d6b35b61e1dea4386ee2ab9bf75ff8f6c268ab4f3a",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/setup-specify.ps1",
+      "sha256": "873c6a44b986be466f8a12ae0e2f40642e57e95da1b6806c18a9e3d4fcf30fbc",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/powershell/loc-analysis.ps1",
+      "sha256": "84e9f53c305b7366887d1c97d2dd3c523f3d6fc6a8e001fd6c54bf1879c7aa89",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/generate-spec-presigned-urls.py",
+      "sha256": "34118284d04bff905c4fba408ba7eefc2be1537886ee493463c659f0ffe2e8c7",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/generate-missing-persona-partials.py",
+      "sha256": "687454233c1679ea13687c1fb538ee43ed56fb26d17f24d96cc5708e5a130309",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/validate-command-completion.py",
+      "sha256": "506949f46bd5e51ba51b3017a54810c288860ff57f441136654d7bade9f5f485",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/runtime-preflight.py",
+      "sha256": "11797c30993bf32e2bf7e95c2f9d1d4c254ea09d7454cc9278e0e81b726ca0eb",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/apply-condensed-next-steps-all.py",
+      "sha256": "03f4c915fdb9ffa74d90863e19143d168e4a15787221befb2ca0da0d9ee02096",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/extract-artifacts.py",
+      "sha256": "8f10e23adec08774d60659a682abd2684c7dad7483c68bb1418b62c43ee9da9e",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/validate-loc-contract.py",
+      "sha256": "569fd3410fffa0a04ed48b71d0c860268ae150074d197a22bee45b85e892d55a",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/add-artifact-declarations.py",
+      "sha256": "d632ed2574057c75ec3ad6bc0fd0c3838ce705ffc30c34f80bc71a31021cce88",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/show-target-structure.sh",
+      "sha256": "3c65c75dcca7a2e0719c51e451d041c6494d7d4674235868a82168097a3ddc69",
+      "strategy": "replace",
+      "mode": "755"
+    },
+    {
+      "path": ".gobuildme/scripts/record-metadata.py",
+      "sha256": "319e41cb4ca540f6db2264f4176e9721faa3462c3b1a28b8b610145fc07e30a5",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/scripts/archive-phase-history.py",
+      "sha256": "2918f86cd448f081fa06b68fe8704b777e5b8fb08fb15c51d3e8148c119372f1",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/manifest.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/CLAUDE-template.md",
+      "sha256": "fc64791237edb2834c572a47a002350433ad9c75c1020abbea67c25cd55b1a31",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/agent-file-template.md",
+      "sha256": "61801245595afacabe46f11fb7a2f4df00ac321806408579804acee0a09cd2f8",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/pm-analytics-report-template.md",
+      "sha256": "5d56ea393fb5d67452ca1b637eeed4376574a90e8395a0bf3f766db9476afc0a",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/test-templates/python/e2e-test.template",
+      "sha256": "c461483bb6d6cd6ef9ca44cf900eda90045c0d176b24800ff2a1a79a70a9421c",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/test-templates/python/database-test.template",
+      "sha256": "5e80d605155dfdbb9921cb6106e426480c73ac084337585dada9c60964e88de4",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/test-templates/python/external-service-test.template",
+      "sha256": "879e32098e2d458aa583a5612e50f80c77bbe3cfbf8993f201d9efbedead09cc",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/test-templates/python/queue-test.template",
+      "sha256": "9a9bcb1727d7dc5d1155b9ea0d55a910073cadcf31b5aa16e9a2ad8362975226",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/test-templates/python/api-rest-test.template",
+      "sha256": "17fe49c70fee6bf6f310d0a4e796ad01330bf855732a6ba5db23645a939be4fe",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/test-templates/python/unit-test.template",
+      "sha256": "cf5fb14f952586e3b88efa42704b54cf86ca149d61dab0ccaf266ae392e346e4",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/test-templates/java/e2e-test.template",
+      "sha256": "39061524e3655ad080ab4c5405f6dff12fa2994450f289b0e880a73c9e0aba07",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/test-templates/java/database-test.template",
+      "sha256": "c8fd6a9fd7958ff416fda2b8a4827acbd9171c37d22c8236e9606e4acd025a0a",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/test-templates/java/api-rest-test.template",
+      "sha256": "d894219f513d7153040a8c62548e525aa92cf53bd248d0ad9cf32f9eee30cf3a",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/test-templates/java/unit-test.template",
+      "sha256": "4a776037d3289760082fbd0feae2ce63eac4c5cb496eb85a38add9b7f4dad362",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/test-templates/php/e2e-test.template",
+      "sha256": "6692f6b8b1a18f3a1c4094cc31c122c2b5e6391d6e9f430e92b67c66c4d10e2b",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/test-templates/php/database-test.template",
+      "sha256": "c4b9b04c2fba540bbced69fb67fd8591c3312047b4b6f7ea6598568aaed5364f",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/test-templates/php/api-rest-test.template",
+      "sha256": "6475b063cc95995e3b32eed27645a5cf38a1f7ffcf02df21fa73e80dd7f5d91e",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/test-templates/php/unit-test.template",
+      "sha256": "4405f5bf93d28abab69ecb699d1fea8c7720418879426b3d35d65f2760f8e32c",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/test-templates/fixtures/api_fixtures.py",
+      "sha256": "5d107feae0f0cdeb07a8b1c6bd6efe78829ea474f3519944043c0591b8eabdc2",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/test-templates/fixtures/mock_services.py",
+      "sha256": "e7b4cd51f8f40343de1cb0e52c8359e17c522525140d362902061301bd5d9c97",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/test-templates/fixtures/database_fixtures.py",
+      "sha256": "60f08edcb27e0dbf58b04940a74807c39be88a8bb4cb8ca01d5c50b9a9c9f702",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/test-templates/javascript/e2e-test.template",
+      "sha256": "72fbe7f4adc31d47a95be25ada32fc2ce3411af49d2ccd4b0a1d9a62d1861ca1",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/test-templates/javascript/database-test.template",
+      "sha256": "98e63523996b294f26c141ebfeb11d11c1df6383fdf68b0eae1fb5c7b2763a9f",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/test-templates/javascript/api-rest-test.template",
+      "sha256": "950484ae651d31f2dd3f8222c8ed790fa1fc1ef7bfcbd871825ede3d937101d7",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/test-templates/javascript/unit-test.template",
+      "sha256": "f99d103229793d93f2e19b2e285086eb16d071b3254ca4b1315d7a1b3adb639e",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/AGENTS-ui-template.md",
+      "sha256": "b779fcc52adc12649fbaa1a8b20620003db462724c9aa0b6a80523db87b466c4",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/quickfix-request-template.md",
+      "sha256": "a7fa0023ea00f888b5ab36a259bf9090457d36feb022986796c3c9ef35e76705",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/git-hooks/pre-commit-workspace-root",
+      "sha256": "6cad1a3a516d3c4671fdf69e0540ce2f07f7e89bb1e17fad296f39ed42499f4d",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/memory/project-context.md",
+      "sha256": "8da6d5a80b12179ea7fb3090e4ebd0c84ca5e98e5f83c338c11634223633eca1",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/memory/constitution.md",
+      "sha256": "df3a898644934bb0c8f6f7f6d235e15a4eb61a7207e291b67b6bbba54c6aa196",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/memory/design-handoff.context.md",
+      "sha256": "79fae6b6873ad4c0fc883933473aff4af369b00c93a4174dcf9964e5a607c212",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/memory/design-handoff.defaults.yaml",
+      "sha256": "2eb6f1a4f440e1a410d4100817b469d4364c609765aa3c9c1bef18ffc86385d7",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/pm-prd-template.md",
+      "sha256": "52fcbce012f1a2825682e798539b42ec31fdcbca15847ace12d3fab4a80cc059",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/vscode-settings.json",
+      "sha256": "659557ecd9ca5c09e91fa4739035da48bf6499463e2981f9398645d717746989",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/verification-session-template.json",
+      "sha256": "6a3b1e22fd9d6cd7ff9960d293133fd4d937ecaefb89406e9f4c3b73d0cf53db",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/design-template.md",
+      "sha256": "1246c9aba10f56b611c06094db64ed227ead52de55a25abb09ae20aa9bb60a69",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/lite-tasks-template.md",
+      "sha256": "b606a1aeb79636e8d9064aa3aa69ed89e3f427d63b4bff2dfc91b5877c94e3ff",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/config/slo.schema.json",
+      "sha256": "89785f761a17e4597a8edcf18fb3ba16907ae862940e48c5e4780048a26769a7",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/quickstart-template.md",
+      "sha256": "17668435d3699cc8b3f3647075adac5ddee4d4215073e9d0d2f21367b3fbc1be",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/qa-test-tasks-template.md",
+      "sha256": "5590578cab664d0f371bbb6eb8eca0a0c5d96e55b9906c3406e6b9750cf323c1",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/lessons-learned-template.md",
+      "sha256": "6897b2ce40e53a0281fe7dcacb0f29f1c671b7d977ff20ec145d03cc842f6d6e",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/verification-matrix-template.json",
+      "sha256": "45eb2c49676b60812eb2614dff616e4ac22cde917e97ad95dc3ef5ecee62b8cc",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/gitlab-ci/slice-validation.yml",
+      "sha256": "35b65f3469a27417b8df9f1bfd0dc0fc087daec644bcc7b88611247174e5d8ab",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/pm-technical-feasibility-template.md",
+      "sha256": "c621b5edb1c99ec0ad2288b92a49785bc57a00125155825ddc9834ccb671d04c",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/lite-spec-template.md",
+      "sha256": "abcb400a415259bc49d26f466e5fb4b9d55308735942466f6b2581dbca8ee298",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/constitutions/regulated-team.md",
+      "sha256": "ea7cbcddd580c3ae37bb013a5614e3e733970653f53bc5d0b8697b9f49b4d78f",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/constitutions/solo-builder.md",
+      "sha256": "a15e91986684152692a8d39f191b8c9e3e32db78f4d1a2b6aa2833b68477623b",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/constitutions/platform-team.md",
+      "sha256": "3060f6f3f79c3a455250f15a55ca18fc6eee5073ca8578021129d1cdb9d890fd",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/runbooks/dev-environment.md",
+      "sha256": "bda3c0b16dba8492c428ac73e9d054d8f8ca3521fd601adc53f5b3839c4c00d9",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/slo-template.yaml",
+      "sha256": "15ab94d2b08874d188cfcead7169db118106640ad92e61fb865963f0074501eb",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/config.yaml",
+      "sha256": "e498b3e1619a4d5c4478e0be5b8a68a2e8d4030ecf5c5c18a75e81616d649354",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/pm-competitive-analysis-template.md",
+      "sha256": "41b25a0beec30f2df0dae7dd51bb28dffa9cda266a6d33889f9b26b3c54c53b0",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/pm-market-research-template.md",
+      "sha256": "fd55b0fda52b527b2492c52c2701928384db136a699760f6ba6e444c054deef1",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/.gitignore.template",
+      "sha256": "09c6c2c85413d834309bb2662a2b76fbfe86b766773b19dbbb6bd77557a139a6",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/observability/otel-collector.yaml",
+      "sha256": "6bed0124008a5ed4ca58c50c9c185b95c7ced946070141e30c5f1cad9097fb15",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/policies/dev-environment.md",
+      "sha256": "6b5fb930208c5b1344b536d2639038111409a2dd52085a0bf102d2700a58dacc",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/policies/layers/org.verifiers.yaml",
+      "sha256": "460245827feffa424aa6d97a9f6e1a8dc125e4773ec9ed479b05abf04d4e07b1",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/policies/layers/squad.md",
+      "sha256": "3a794b2ed27def27a3837b4fe8d33731acc1a9ebf2c5af9ad479d7045d85f9ef",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/policies/layers/tribe.md",
+      "sha256": "ea31a5b0de57377d9436cd0f485b60e3f0c159cd91fd967471d3655a917028a9",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/policies/layers/project.md",
+      "sha256": "1d1bda9622564fd5cb0cd4ba1b7c69691f7c0da9e8459d8c83b16b067290abb2",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/policies/layers/org.md",
+      "sha256": "48092141937deaeba2d5a1620411c6df8e12e9d983ddb26610f5b4d699058a3f",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/policies/policies-manifest.yaml",
+      "sha256": "0d221069d7730fe43392459aa8e82990e21fdce2f83ec85a995b6af44859f778",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/qa-config.yaml",
+      "sha256": "e8c236c482eededeb1a928c40a86adcf954a5f59f6d6c91ce49fb90bb542e3af",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/definitions/product_manager.yaml",
+      "sha256": "de314606048093480ab038ebc9813def427550a06603729c958ea7aa805b46b3",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/definitions/architect.yaml",
+      "sha256": "099f79f57441e4664641c673c21b5546fdb4411ac8050f769d999588ac23bf11",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/definitions/data_scientist.yaml",
+      "sha256": "1a55b7222fb5d2d04b21bf12c499764c530d316d873b0e4583c9c668ee47e388",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/definitions/sre.yaml",
+      "sha256": "1daa61c05f62f7e2dcd2c63b16b23046918106f4ceae5610cc0c1538d6124e1f",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/definitions/fullstack_engineer.yaml",
+      "sha256": "6b64336ff127f431de49b02376dd99833f77162d840cc6fa3a8130504c448a58",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/definitions/security_compliance.yaml",
+      "sha256": "4d07913ff360a97a2b270520c7e33e6af269527d9789c61e9aa1d6d2d5f5aac4",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/definitions/ml_engineer.yaml",
+      "sha256": "b64e9fa320021526935b520019b23e4764be14409d682df1f97f112a295c2b9e",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/definitions/data_engineer.yaml",
+      "sha256": "c58dc292834c0d1ba1a745fb41b56ff324982119eeb5cb9526ceb79b2eb1b0d9",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/definitions/frontend_engineer.yaml",
+      "sha256": "86d4631d470f8149630c7618abc5527b6157075e8ffc42a0c675e284caf28056",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/definitions/maintainer.yaml",
+      "sha256": "f2793c1ca4b7910e8ec2d9e25ec7339cdf50d260923ef4f6aad706fc4f0d40db",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/definitions/qa_engineer.yaml",
+      "sha256": "68da950ab192eda940f6fb0cc8d3543d9c9ec22c86a6b4403eebcec723288191",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/definitions/backend_engineer.yaml",
+      "sha256": "bd059aa631c7cadd328445837bfc311371e0b540981f2638f784ece50de5f28e",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/qa_engineer/constitution.md",
+      "sha256": "f13913a4fea7349e9acde41bbd6301f786af6b6c03fa95bc6f360f79cf79f2c4",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/qa_engineer/architecture.md",
+      "sha256": "32b48d6d27868708cd58d1ee0cffbb4ee05c8117b571b9851f7ccac27e124afe",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/qa_engineer/push.md",
+      "sha256": "f3a5fb6851caa9772053d0a3baddad9f295c74041e90f5dab08ff99add047745",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/qa_engineer/analyze.md",
+      "sha256": "242062c3b91067d6d4876ea0bbc062c0e8f5db65ff660c3054801a98f33a802e",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/qa_engineer/verify.md",
+      "sha256": "5f5115a66be7926eff11b1d99c3e5014ecbc6b280c4220a6c9f62348996a5e44",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/qa_engineer/fact-check.md",
+      "sha256": "a2c9c552317309349c379729a24667c84dab744404caa26326df392e0a3eef77",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/qa_engineer/tests.md",
+      "sha256": "5f5115a66be7926eff11b1d99c3e5014ecbc6b280c4220a6c9f62348996a5e44",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/qa_engineer/tasks.md",
+      "sha256": "c65f9d8b2c7d4512d8a76e9acdc98aa3c35cece633e18cb71d025298e24fe18d",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/qa_engineer/clarify.md",
+      "sha256": "8b1445d4c7aaa4ab175e95923e6ec8d77fa2d3158a1b048c0137f4d5d355bf42",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/qa_engineer/checklist.md",
+      "sha256": "219b0620f4e49bfb6f6f3c660270b50a9f83e95d4122342e9685c2e74283f28d",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/qa_engineer/scaffold-tests.md",
+      "sha256": "e634f6c63b0d2913c5c67a635d68d241b1aae2e7856c6882f353518f666389c4",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/qa_engineer/request.md",
+      "sha256": "aaf390cd05afe0c3958e913cbb82d1a726306778ecd8641ec126cf14e5203aa7",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/qa_engineer/specify.md",
+      "sha256": "a6b79967138167127dc6ceca0b2eb641d038e653549a6599ae928b3f76f158e9",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/qa_engineer/review.md",
+      "sha256": "d9780649ededf48497e3e53075a3786933dcd186aefbbc36a797c0868e48b05b",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/backend_engineer/constitution.md",
+      "sha256": "d15ed10481f09b2e54faa78788d9c260dd75eb51467f5f2c97a3924034de5fa3",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/backend_engineer/implement.md",
+      "sha256": "1d821cf05839e95da0a0857268c6fd64b7ece9a57b2f47108e7633529bd0ce8f",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/backend_engineer/architecture.md",
+      "sha256": "f25c9696e92432d58ed7164de289036d07dccc5819156ed79a29da43b4fd858a",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/backend_engineer/push.md",
+      "sha256": "e6aa2348986468893bad4aba7a0bc385aa2de0175dea1a223d62e8e4377ca533",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/backend_engineer/analyze.md",
+      "sha256": "b3914ab815b41f18af56ede02e52fa9adbe82c469149f80f4d506904d561e312",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/backend_engineer/verify.md",
+      "sha256": "a6e8cc9217e4e1aa31f2f44c6382e91a7c6a08328c1459ff190b1fb549fb6164",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/backend_engineer/fact-check.md",
+      "sha256": "dfcffad9e8e4e7b15b537c4a935b9722332ca8e6484ac24816888d56e58888b9",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/backend_engineer/tests.md",
+      "sha256": "a6e8cc9217e4e1aa31f2f44c6382e91a7c6a08328c1459ff190b1fb549fb6164",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/backend_engineer/tasks.md",
+      "sha256": "cbe9122d095324ddc0efc40212ca8b113a56bcc02f1a5f3da70f7b68081f3c70",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/backend_engineer/clarify.md",
+      "sha256": "dc0c1d0d314c697aaad55aa3219710077cd1ce9d405053e9f0e900e60976f32b",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/backend_engineer/checklist.md",
+      "sha256": "f10cec763ffc7ca26e93a5a7e8fe24b2e46e7b9c4e3d663d0c9d387baf475cd9",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/backend_engineer/plan.md",
+      "sha256": "58b08acb88484dad51327f6c6385c65bc75df11038098ad55c1ca2932bacdb38",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/backend_engineer/request.md",
+      "sha256": "bba7be5ee3953bbeeae259518b473426aa6cc4ec4aa5696c92c3789ec630a737",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/backend_engineer/specify.md",
+      "sha256": "9fc864add59c198cca3f970164f24b1d0f348b8524952f7a4d38b5f5e63c68c8",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/backend_engineer/review.md",
+      "sha256": "4d6f24179c58124a4eb52c0625b7990e89b1057c7f3c5b7daefebac0d94fd125",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/product_manager/constitution.md",
+      "sha256": "6cb8e902ab20660ad5e7ae619c6ea1c7229af656caa761a1288c40a05c1fa07e",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/product_manager/prd.md",
+      "sha256": "8acbcbd2b0d0c6e6cbe9204eaa8acf7b051c475b6502b719bfbed92883bcc2f3",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/product_manager/architecture.md",
+      "sha256": "e2179d9002e3d5096ea6cd9e7bc09f598f9c4d9b7caf421ed09f4a17d86104ae",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/product_manager/push.md",
+      "sha256": "803ad33471837e9c362a82d74df0c385e01cfe3eb006db3fafeb32782f35b53b",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/product_manager/analyze.md",
+      "sha256": "7a2d4c967ec76e1b62c6e8986ee0e7a2b30919f21746dd722ed35f7e53bc2abe",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/product_manager/verify.md",
+      "sha256": "dfd0eb7059dfe4441e62c4fbd9fbd8effc3bb0dadb8c54619a70b7b6c2d3b00b",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/product_manager/fact-check.md",
+      "sha256": "972d0cdd99ae6b53b1587a58bc5713aca380deeb8425b7f0f35c0da509e2bff9",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/product_manager/tasks.md",
+      "sha256": "6983e4127687f83d874af83afbde098c9ce60cf69e5154f852158a304b47c166",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/product_manager/clarify.md",
+      "sha256": "cc11288111fe74754d1b78c79e6574dd93cfde7b5fb68923ab6d6dac82004b7b",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/product_manager/checklist.md",
+      "sha256": "c45928ae5e224c445263ba2f9ee37937c4e6f742e7090449762273bf04284092",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/product_manager/request.md",
+      "sha256": "b26649716e2cfe3f4f9e0c09038f6e60eef4f3d129387c599f783aed7dcfe9ee",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/product_manager/specify.md",
+      "sha256": "65b925213482ba3c59d6ae18604da86317664ee8f645d92f843e6c62b11e9ae4",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/product_manager/review.md",
+      "sha256": "e78ce823617e2ce52f9d358ed4472a2be7185452232a956a8c3f726cfe57fe89",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/maintainer/constitution.md",
+      "sha256": "dfe30835a3df4d91765ffa6e4e1257af9207bf4fdccf8a315ffa7d4bd3709d22",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/maintainer/architecture.md",
+      "sha256": "4025f728e5f900c8182d94b2ea536a4cb728a6383908e6132b1ffd90dcba4af5",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/maintainer/push.md",
+      "sha256": "e537feec32778b938e447e364195f257fa5643984767aa2b64df1f703a80e5d6",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/maintainer/analyze.md",
+      "sha256": "271ab6a5f5fd85f83292ae328d87492584928e0724987a31b2a6c0fe304c8c1c",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/maintainer/verify.md",
+      "sha256": "25fb487bd111041e40d8123687f76af7a99231aa15127415bc9f8658ffce46e0",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/maintainer/fact-check.md",
+      "sha256": "d83f3551ec78bd3f10b0147dc9835d8f799c7d36fbe905a1f4d7f493c0230292",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/maintainer/tasks.md",
+      "sha256": "8061db99743e860dceb502fc925aad00983e4222ad314afd4e5bca212d2c77fe",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/maintainer/clarify.md",
+      "sha256": "7f6c5e85130e466ce4390efaa9240f902c20c92383a2ebd4b510cf50be67bca8",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/maintainer/request.md",
+      "sha256": "efed08d40553902f32310078f6d09af72d21f0d655d347c600c734ba51032d51",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/maintainer/specify.md",
+      "sha256": "e5c5256886727b157a76bc430a3f7f2ec0a99f74ed0c0649a1360cef8e8320c3",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/maintainer/review.md",
+      "sha256": "e278f952f48eb43d8b1807e77a72a3a00a8536550c8d65d0ba266ca691be5695",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/architect/constitution.md",
+      "sha256": "333a26177d38bce9f06aeaf6e4a48d5acc0aa96b250c7769130349496b850946",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/architect/architecture.md",
+      "sha256": "fa6b6604496adaf3d0701e80fb74849edac5f99e29616ce71f325546f101519b",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/architect/push.md",
+      "sha256": "bf2572d25f57ee7cb6e51e26155bb693d132108e754695b5b37f0da2e0dedcf8",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/architect/analyze.md",
+      "sha256": "e25843933690db098f86b33720ac680eee42a0c16896ae153de7b30d084e6fd6",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/architect/verify.md",
+      "sha256": "abcaeeefd571a99e5920803573121db7ccafcbb8847527d8b5abf0099489f7e3",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/architect/fact-check.md",
+      "sha256": "72cd8239dabfb385dca5eb81ee6be6a6800a463e14a9592816e811033eafd3f3",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/architect/tasks.md",
+      "sha256": "b72e1b3fa3128f0ccab32b6d16cae22ee9169b8b18341f65b2d88535dd12ff50",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/architect/clarify.md",
+      "sha256": "55269d936b11bdf776b8601b629ca8967049d972a90b76be8c7b5a694a16bdda",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/architect/plan.md",
+      "sha256": "f43d5b1e6a23dc4cdf498ee36ae762d362a45e89ab61e32c0a06050f91666c04",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/architect/request.md",
+      "sha256": "84d7d27a91a5d18013a55c32ed0f6b91eefba26d0d988a8b28dc5c36e8168b73",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/architect/specify.md",
+      "sha256": "9c7cc12432d254bec65470c602eb91d864821269d83c4026bb256f762b8bdbf4",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/architect/review.md",
+      "sha256": "604cc6247c873f17791acdad9d882e5edfc8ea99b3e2933ddf27255467736d13",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/fullstack_engineer/constitution.md",
+      "sha256": "3d404529ce08ff8743460245451525e12d34e9768a7f08c6b19afbf0d0def0c9",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/fullstack_engineer/implement.md",
+      "sha256": "7bbf41ab6115960ba15a41a953d03bfa1f7546427eb9d88257a4a232f8733691",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/fullstack_engineer/architecture.md",
+      "sha256": "1a5d4cd1a890c3b1540712fbd67de687338f583ce8bb39e25ffc15b95a89c614",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/fullstack_engineer/push.md",
+      "sha256": "9387bd5825231b2e5db6fd70142bd62fd1ba3db5b06e6481b14d0e1187944758",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/fullstack_engineer/analyze.md",
+      "sha256": "2c19ff34236ee8c3124893ac4620cbdb0af757374a1f2e7bf036fe620c3b100a",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/fullstack_engineer/verify.md",
+      "sha256": "84fec38c62bfe874a4634b898664052dcba0ba9661a1f1743cdd916e2a3e247a",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/fullstack_engineer/fact-check.md",
+      "sha256": "9e3ded4ec0a4c4715c329e8731615ceaf2b327fd309b4ccaeef7bbdfd733cd0c",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/fullstack_engineer/tests.md",
+      "sha256": "84fec38c62bfe874a4634b898664052dcba0ba9661a1f1743cdd916e2a3e247a",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/fullstack_engineer/tasks.md",
+      "sha256": "e78cc3e815081f341c969f8f317766ce85d3f4c12b4211a206c89bc9211be03c",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/fullstack_engineer/clarify.md",
+      "sha256": "131aaff4c964a21bdaa0c572e6005a0c15345f2c5c4e2b4906e86b52a6f0337d",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/fullstack_engineer/checklist.md",
+      "sha256": "36866f5425cb887ac0423e855efd83fc3afc9c814ff5bd9df8b0ce608f021974",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/fullstack_engineer/plan.md",
+      "sha256": "c565b9fd14897f508a6ee5fe7eb14a7fc9f0670c9f378d3829dd2f76e8898269",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/fullstack_engineer/request.md",
+      "sha256": "e91071799300909cbfad242614f3427e9b942b68ce5a34b30f54fce95d6e4ddc",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/fullstack_engineer/specify.md",
+      "sha256": "b63c7405cf6fb579b0a43dc6e5db51755f9e783759c4ee212fa80025d2881da7",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/fullstack_engineer/review.md",
+      "sha256": "9d08373c8e9ca214b17a89e528d63a094083d10946fd36764af89ff08dd0088b",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/data_scientist/constitution.md",
+      "sha256": "c59e58a0b2e8263cf5811968fc85f9c541448b73e35ddcb3b5255f1414a05a39",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/data_scientist/architecture.md",
+      "sha256": "8e9a8b11348fcbc97b35e62823a7085a0e1c1cdfd99c569b4ff019cd1eb123f7",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/data_scientist/push.md",
+      "sha256": "4373fde571947d3b9fda4252eb0f246b6b58dd0310d415ea99c3f6e3cad6e35f",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/data_scientist/analyze.md",
+      "sha256": "551bd31ce95a0cfc84d3fc69e81a9b38c9d29fe8b5cb8ce12a3142577d6aae81",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/data_scientist/verify.md",
+      "sha256": "a3c9a7f177d16144b448cbefa900f19c64ea19ac7b60ad8d898aa08513a6b743",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/data_scientist/fact-check.md",
+      "sha256": "ffeea7afe8f78bb71ecebe173b6f6a159aa47c249126f2ade442a80c4eb06184",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/data_scientist/tests.md",
+      "sha256": "a3c9a7f177d16144b448cbefa900f19c64ea19ac7b60ad8d898aa08513a6b743",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/data_scientist/tasks.md",
+      "sha256": "8d3e7f7e4b6aa8fb523dbac499f62789abd6e8c84ea700365cebc2cd3997a9cf",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/data_scientist/clarify.md",
+      "sha256": "bb1544dddcc60e9dd3afe209fbe76333d20c33b61eacb269b93f8bb62bfe3c48",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/data_scientist/checklist.md",
+      "sha256": "58cf8d8227ea48c3881ba2f1ded1e03fcdee46f7679a109e88717f49785f14a1",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/data_scientist/plan.md",
+      "sha256": "d414ec5551ef6f150efd5099f357af4f05d852f79c27febdf058a1119bd5e607",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/data_scientist/request.md",
+      "sha256": "d880234adef638d96e78187c2eae737d03552ec94cdb5a5f814ebeddc6ca14d2",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/data_scientist/specify.md",
+      "sha256": "6e09cabf8c59f3427a9b219f9aaff904b1dcb07b508ee7027ac620db37a33208",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/data_scientist/review.md",
+      "sha256": "9179396dc973bc819c533847fcf501bfc1a57699566338a33804e3e47d753c76",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/frontend_engineer/constitution.md",
+      "sha256": "c7feb7990c9acb2523b7de0336ec88672a6fc2cf3475f5258c0bc2765f641694",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/frontend_engineer/implement.md",
+      "sha256": "a47a6083b60234f14533d625fabec6ff6e84dbe0ca116ab220815241ed011032",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/frontend_engineer/architecture.md",
+      "sha256": "8327d453994374a5ce0ba3cdb4ec30d632872728c9fc810d8c93e0d18dc72ce6",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/frontend_engineer/push.md",
+      "sha256": "22684cd3bc1db5eccd7d4323fa3b5120b5b153a189b62a6b5bc6469bd9a097c2",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/frontend_engineer/analyze.md",
+      "sha256": "da74f7d2df321b03487eca2e86c677d9a38499e79cd2ff39d7a48320c67fb172",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/frontend_engineer/verify.md",
+      "sha256": "eae946fadb5120ffda42bc8d9a507977db507926b4f8b8b206f88c4804d7980e",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/frontend_engineer/fact-check.md",
+      "sha256": "dd5f82f1a96835c0ac2d6d3742486564df9ec9eff7ed27fa6eef9676cf5b3d5d",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/frontend_engineer/tests.md",
+      "sha256": "eae946fadb5120ffda42bc8d9a507977db507926b4f8b8b206f88c4804d7980e",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/frontend_engineer/tasks.md",
+      "sha256": "ca3067b258a18d6fed4c6076e0993caafe166d9058bdde9dfa623a3f8995b100",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/frontend_engineer/clarify.md",
+      "sha256": "ed91dbce5e4d44ad31047d70aac3c8d614362a6e00575daa7d4303d10254fa78",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/frontend_engineer/checklist.md",
+      "sha256": "6f70bf71ae1c7e0cef114dcd058d1b23d66c18c6481ccb3e5832177afa2be66e",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/frontend_engineer/plan.md",
+      "sha256": "d1b5411cbb21a2f6d355ef7a443496d8332af6ba3275b72e1e724de53d4b7bf6",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/frontend_engineer/request.md",
+      "sha256": "a63eeb21bc73e62a83f3040e0be5e50671036803d34eec9019e6edffd3b46754",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/frontend_engineer/specify.md",
+      "sha256": "2342f22d4eacf71702c4bf6bb31aec81c474f5e1360a5b91c215d6afe60add39",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/frontend_engineer/review.md",
+      "sha256": "8455c666bb126d01c8132b11ebcc27373b050a66e812dfce97fd5ad870fbb0c6",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/ml_engineer/constitution.md",
+      "sha256": "1cc13b4a64d6c34822707989250f611cb7400abb1d07ad80ba3f96170843df71",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/ml_engineer/implement.md",
+      "sha256": "1fc6ca477d1c799eb937361f8f70ad8a124ed773fb59af0c79dfbf15a4640591",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/ml_engineer/architecture.md",
+      "sha256": "b5bb25faea8bffa734c36e67f71c300237260b4bfa12b4a2d43edbaa9e3aface",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/ml_engineer/push.md",
+      "sha256": "1e21de8f212676897a1da539d2b6a817a7d254d12acfd80aa4131332415f2729",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/ml_engineer/analyze.md",
+      "sha256": "83add483d5d92592e3b111d5e39d75ad6166377fe38e32412d8d17426446152a",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/ml_engineer/verify.md",
+      "sha256": "f33b845c9830b6f0505764302f29b208360eebc4d77a37e92e8372138dd6c2d7",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/ml_engineer/fact-check.md",
+      "sha256": "6d5c4ee23db0ed581e1bf1fb1582a3caacc637280573e4a7984ed258c75eedbf",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/ml_engineer/tests.md",
+      "sha256": "f33b845c9830b6f0505764302f29b208360eebc4d77a37e92e8372138dd6c2d7",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/ml_engineer/tasks.md",
+      "sha256": "821454dba14e6555da70ac017d802170bb784aedf5065d6a8b1c1c9894a06bbf",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/ml_engineer/clarify.md",
+      "sha256": "83ed94e1f56833b2c21e283c97523ea583aa7b02c741af5d5fd25c0bc8121607",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/ml_engineer/checklist.md",
+      "sha256": "39fa634dab0365b9638bac44124d87f808cf10a0efcf1978b3389fbbb7e544e3",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/ml_engineer/plan.md",
+      "sha256": "4d1e01d8320001205febf3bd85655f75f70ad82ae2180376c23a1ecb6509f757",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/ml_engineer/request.md",
+      "sha256": "2aa45e58aed53beb9c35bef45d0da1abdbcebdcc54cdcf3bf1dde9fb24c2a7cd",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/ml_engineer/specify.md",
+      "sha256": "fa9fa1197f88c2cad3bb8499df469fc6ae4eed672c86f8160e50418e74dc6a60",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/ml_engineer/review.md",
+      "sha256": "4d3d90be015631a55b30d9b1ee5c4775f381a928f015aa23d032391830e10d2c",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/sre/constitution.md",
+      "sha256": "3bb000811dc3849d106f473d0e570a8973e3e63e5682f2f5e591963890d956ab",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/sre/implement.md",
+      "sha256": "4cac752298fb956aab670699140d8dcc2a9ab3c8c85eb4731bed76d545c36a09",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/sre/architecture.md",
+      "sha256": "5f82b553a4d344898f9371b220ad686a1e5cdf850ae936011fb9106e884a00ac",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/sre/push.md",
+      "sha256": "f76889788ba61c34ff641159bd7d8eb893d3fc84ca2277b2eb465679da5e8646",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/sre/analyze.md",
+      "sha256": "4208ac7a968e8adc9f5e1c9aa87a523b548a2f379a6ef0c971c9aaf7dd7cd7f4",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/sre/verify.md",
+      "sha256": "d2b20b1e3b692dca428c7a90d5413af351d26a61943a9ebd69cc2ee0beca4dfb",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/sre/fact-check.md",
+      "sha256": "d4c2c8b75a0f31065df3442e435d93cf49c991db56e05efad61d04537beee5ce",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/sre/tests.md",
+      "sha256": "d2b20b1e3b692dca428c7a90d5413af351d26a61943a9ebd69cc2ee0beca4dfb",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/sre/tasks.md",
+      "sha256": "3ff8ea4fd0125c298bb9da57dfcbe0d9627ebd2be056fa3752be20914971c72f",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/sre/clarify.md",
+      "sha256": "001288eeb58c5f397b51bd0757ab56a39390a545256093370e041a53328f56e2",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/sre/plan.md",
+      "sha256": "eb9668bbe0837b24b763901717678364c10b6f379563254e3a033878d25d22a5",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/sre/request.md",
+      "sha256": "ad7bf76302f94fc73403e7e581a524b90e2c9f8e3355c294f54680e3cc10021e",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/sre/specify.md",
+      "sha256": "ac65ba6212c4c69544a541ccd5fd1fa7c32d987b29c5e9e5c3a967eba263dd73",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/sre/review.md",
+      "sha256": "3fea256c4eb93c9488561ed1d63513dc95a2b5ffe637d988d0d2235e12372e0a",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/security_compliance/constitution.md",
+      "sha256": "bfba6fd02f203ae2a47e88cbc7005778242557aee309f7c09e5cae0f4acbc199",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/security_compliance/architecture.md",
+      "sha256": "e1cfe21a7a0eaa0d0d2a83734effdd0654dbb446b79be90f45856c9659458fd5",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/security_compliance/push.md",
+      "sha256": "4fc0c981e4b32db501b1cfeaa3140455bc9d6fe7af7a897cc59a0a24134ca020",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/security_compliance/analyze.md",
+      "sha256": "2bd7c16c2f5723c33d1f3f1f6833c6046bb985a83b3a237638fbca20851d3781",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/security_compliance/verify.md",
+      "sha256": "2e1e14a16315d278e30b087feed55ecd599da56fd44660c4c75f38cbe436e970",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/security_compliance/fact-check.md",
+      "sha256": "2f968affd4126dd24ab8eba70b4feadfbd10078b77e5d3cb8812e00fa4359eea",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/security_compliance/tasks.md",
+      "sha256": "39f931d095a9581392c54c8378387f9faf4b5547607c1b9399dd1809c12236d7",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/security_compliance/clarify.md",
+      "sha256": "392d5b4d338063327a61f2cdab36ee3f47ef00b1e553b9cf7f65a508f7675fd0",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/security_compliance/checklist.md",
+      "sha256": "7c4a832392d08c3228c349ebe0739601ca0055a05acb7edf0c55c9a6f7e50141",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/security_compliance/plan.md",
+      "sha256": "e3f1e04fa3d28768be7af08c32227091388386486a3f786d3f2a257f3116df3f",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/security_compliance/request.md",
+      "sha256": "3a3227683313edbc26169f71e763d503c6eb1ddd315291518634a104c34edba9",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/security_compliance/specify.md",
+      "sha256": "9140ec11dcc124043282045e7e44f78d24e94b7c2ce458e28087bfa81b35058d",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/security_compliance/review.md",
+      "sha256": "82bece1f8d30b32ed3b92245ec581ff4e52754e4e3eb22e1bc1a078968740be0",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/data_engineer/constitution.md",
+      "sha256": "f9a52667b12a4f3009e05b724152a0f55ad273c134b47f32728e732b775edd6e",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/data_engineer/implement.md",
+      "sha256": "214b8e16eb073fc20541c37cd8024e6f49ab8e0a48eff4d3fbeafd7919504266",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/data_engineer/architecture.md",
+      "sha256": "5ca1cea808c9f41989c65cc0b175462c3e04002bfe931349f6f40a763ebade19",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/data_engineer/push.md",
+      "sha256": "0926bd7d0252e643e387475526c96fed7216361c0b520156a99b3c4b435395e6",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/data_engineer/analyze.md",
+      "sha256": "9ae6637d1a3dc04640bd46eb8af1c895ad6c2c685fa1c68a7c62448ff80b2484",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/data_engineer/verify.md",
+      "sha256": "cbe0c214f11da447ad6d1e3260f49c1ba32e473a50b64a2170679892d811fc6b",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/data_engineer/fact-check.md",
+      "sha256": "9262fa3b2562d555f31346fab2f44dc1993359179a48d16979e709c59f863632",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/data_engineer/tests.md",
+      "sha256": "cbe0c214f11da447ad6d1e3260f49c1ba32e473a50b64a2170679892d811fc6b",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/data_engineer/tasks.md",
+      "sha256": "1de9a19dd2effe1cabaa5b976d7f0c6633d135e014907357b5a714da76e2fb93",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/data_engineer/clarify.md",
+      "sha256": "5dd02713908b18e44ab9b344dcece853410c0b79b082b66d02279fff2ce43395",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/data_engineer/checklist.md",
+      "sha256": "f15e413f220ee4ddcb67c17bc19e4ec8022b3df128a561e7abe309343853665c",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/data_engineer/plan.md",
+      "sha256": "d62b3f71271dd260b22c0e643ff2cc78980a62e3e103621d1d1763d4f68b37fd",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/data_engineer/request.md",
+      "sha256": "83e6495998716e04036509ec71ea7b72a5bb435cb44d40cc23f370962986a95c",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/data_engineer/specify.md",
+      "sha256": "c984dbe557834f35b56e725919c3789a28b95833a016844a9377c9843aaa2c0f",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/personas/partials/data_engineer/review.md",
+      "sha256": "393f501ba93ef001c18685f655f510c4124aed2cf36650e30fee1a979df7b3e3",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/request-quickfix-template.md",
+      "sha256": "30d29f73a9c500c14e349cebb15e6feee184edab026c975aee3b1b40d3548f5e",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/agent-rules/specify-rules.md",
+      "sha256": "0f65c347f98d51451497720b61f2f5a36fabf26e62c2b0e2cdc21b91ffe1629b",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/checklist-template.md",
+      "sha256": "bcda2dc4379c1f2991dd9f7ed18cf64ce09a6657990599633a5689509acf474e",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/qa-test-plan-template.md",
+      "sha256": "f02f9d86ee934d95078565981ad1b3f84c60af35e15f529c54aeea49898410ca",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/gbm-progress-template.md",
+      "sha256": "71cedff10bd5a4db6d26fe255ee759707faa8e55ae31ea5415d91447fc9459b0",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/AGENTS-template.md",
+      "sha256": "9f028e6974353461f42b4ef680511369344caf74040fc69a6766ef0c81e56bc1",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/request-lite-template.md",
+      "sha256": "769db917f32770ab8022b16b9cda5077d6d9428e269628b0825450a10f6a13d9",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/workspace-partials/implement.md",
+      "sha256": "45834fb896e4b0bda16f9ba90635cfb37d7b7162c24599ac6de7d3a2c4ca98a1",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/workspace-partials/push.md",
+      "sha256": "3b724c076378bd69350e9df1904e04947a9a53fb305e5b1e5a8cf034a6c38005",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/workspace-partials/resume.md",
+      "sha256": "91dc0fab6ec112a128fe39689d16f19a383eb2bedbf5d17eaafca54e783cf1b8",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/workspace-partials/iterate.md",
+      "sha256": "282f95f02f51ee742a0e0576b1e409ed758dc19c8a6ccb6d8f35296b78d9487f",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/workspace-partials/plan.md",
+      "sha256": "fc9183e92ae9db0eeac7011b3cd60c4b4dfea265a98048fa8abd47f3a9d7011f",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/workspace-partials/request.md",
+      "sha256": "897e6cbc524c13d0a95d4cf7eb1c8c40ad8a223eb626a2de1f3b853785e0878f",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/workspace-partials/review.md",
+      "sha256": "9ebce147a996b33d93c391a3cd36e98d67252ffea52adb8af18843d7c7641b5b",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/Makefile.example.backup",
+      "sha256": "47f9d94bd824f760dbf7e86f656b2a58ec8960c5b77acac69c966ce38fa61848",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/tasks-template.md",
+      "sha256": "d9b615f0b735a68840775f5f3e7559d67e5a60b727498b1d593d959791d677d9",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/grounding-context-template.md",
+      "sha256": "6a30fe7039e28e48d62c6fde6ab817595943c57de94aabc11635c44e574d3e03",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/Makefile.example",
+      "sha256": "dd21b46c047587261843663e6337cb583dea3413f34b84cc3541349c826717e6",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/spec-template.md",
+      "sha256": "f8593c89b1c254534b6bc4cdc3f0d9123aef86ac7746797adfb2764dfaaff94d",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/pm-synthesis-template.md",
+      "sha256": "b1dd074464498e873dea4c228db38062d2926d7ae8de1868cab9487c7ba9f367",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/spec-lite-template.md",
+      "sha256": "abcb400a415259bc49d26f466e5fb4b9d55308735942466f6b2581dbca8ee298",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/request-template.md",
+      "sha256": "d7541a22b7574e56aac423e8f40891dbe16d096264c904262d209a92817c147e",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/lite.implement.md",
+      "sha256": "a2e8c4cfcdb9963967c4d6b3cc897423fa337382809234b75956ffc26790ccc7",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/qa.plan.md",
+      "sha256": "b1c0cef40139bda5d8fcb7ef12618e474944c568d024aa152ee42384d8eddddc",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/document.md",
+      "sha256": "245e50c08fb312ac03497462b2b54bca4ef8033c1e5065272d3ca7517c9e67c8",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/constitution.md",
+      "sha256": "6e9b584ef8f383a337b3eace70d1eb6e47d6eeb97a908b987b8978604099c2cc",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/validate-constitution.md",
+      "sha256": "7957c5f32ea76cdf8e47b149ffec23a79ebd13e865978e5b08c6a663bf1ce344",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/qa.review-tests.md",
+      "sha256": "76f87eb4c360f555e26f808bb9ad04351b7c52ac659e3494353c3425da973257",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/validate-policies.md",
+      "sha256": "a48fe396a2373fd5ed012f554dbc0e84deb5862908f2093bdc9e7a2cc843098b",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/implement.md",
+      "sha256": "30fa2d48eb2720793a8142f0f959106a52a329c78a10e633f2c220ef8f34c442",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/architecture.md",
+      "sha256": "17d827dcceee1f92b95bf2cbf8f4b3450886bf55889ec66019fa904fc64f579e",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/validate-architecture.md",
+      "sha256": "0749bb2612ebaf53b754261a6ce1277d63fbd1e159f88af392deaab7e5d8a795",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/validate.md",
+      "sha256": "d4c3296edd75e197b8eb359debb20e905ce79ac6b871bc89316ba21e615dc4cc",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/setup.md",
+      "sha256": "3d5180cf09e430ea030ce49d7825053df1cfdd2aeaca254e32f7d168622e0383",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/design.figma.audit.md",
+      "sha256": "48a1346edd38fc8e7073adc467ba11049b60dd612414d242e1da9e2ab05902f6",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/pm.handoff.md",
+      "sha256": "ec563210739c9f7478dd67e41e821b7c2f32130aff50dbba0ea3697188688333",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/push.md",
+      "sha256": "254f70cae05f3a70d2ccf3df90c214429175295bb821d3f65674a6b3a49137c9",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/gbm.md",
+      "sha256": "1ccec65ff9d316da6ef9ebdfb9396f8c1aa3e184940fbf3e9b70d5d48e845198",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/preflight.md",
+      "sha256": "285dee783e877ba8ce27511a2b2e5c6d7a6b6731798ff749dc4842498fd0541b",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/ci-matrix.md",
+      "sha256": "912d6785358caed6b6f2ccb3333ca77a7baaa37cf900ba583ec5df66129f474c",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/assumptions.md",
+      "sha256": "c8e3199a54cbec60838770987ebaf18346a4d58f935b186cc9932b41b4bc4df6",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/analyze.md",
+      "sha256": "fbcf2cdebb48aae2af97f7e79ec1364e31c6e6eb83c614e3db433bdfa1d3c835",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/design.pr.md",
+      "sha256": "c6459f8216ba169ea5849295a1c4db249e15a383be882e99cd86290242532d2a",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/design.figma.build.md",
+      "sha256": "c0cbab1f4d7900e591902b4185adf4dd8a91a2990f740a160b896f67daaf817d",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/verify.md",
+      "sha256": "8f445c9ed303755f3450beca851c4831bd37798297961b76c6948fbc530be7f4",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/pm.stories.md",
+      "sha256": "8489e2b8ca47be79faf7a7ae5a8e2ba11ed0ab55e5986127db2e6f97b11f9ee3",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/lite.plan.md",
+      "sha256": "653aaa5362aca8915bf0b7deb976ed5d4486ea8097d45e1b8a79d08edb49be57",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/fact-check.md",
+      "sha256": "ff01e424b894be3f7a8dc65fdecfd1f1936a30a3c6a893dc756ef1d509f2e1da",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/help.md",
+      "sha256": "43b9e23423d09a8d90e5223f706154423bb934f7f9132e0a960d76e6e4ce754f",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/design.datamap.md",
+      "sha256": "963d2426f147de653bfaa6335e75d70bc52901abad58fe3f2888a735dd5152be",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/_deep/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/tests.md",
+      "sha256": "52ff6b823424f9a13d9460934028570844a52870c9ba44ba1ce81012534e6517",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/pm.align.md",
+      "sha256": "a5b6b6147aa2cd7ca63cceb73ce9fc6cef3507a362a882dff222c6407c92064d",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/lite.push.md",
+      "sha256": "dfa8c5e00e95e7b2af6feb6ea3d7666041526d8636da2ba056f200cd4f5729e9",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/resume.md",
+      "sha256": "9f841f397b47f77ccbe52749aefc60ca32d53ef413403a826d51a96cb0c59ef5",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/patterns.md",
+      "sha256": "a4f2147fdb8eb337cfffd9ec1927d0dc62af79c7d002cbbca6eb369dab98c0e3",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/lite.request.md",
+      "sha256": "32326acae9f18b17e21c5a8033e9c13330e124e96ab6a7b82552275e4e1ba461",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/lessons.md",
+      "sha256": "dbac5f219f5bf4ee01e5da64ad681a6c9995849cd58eb07ef731aa4c690b0417",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/tasks.md",
+      "sha256": "873de520b600f87da15a1c5db638d033569fcc9973a2bf3d61007dd7e9d89560",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/iterate.md",
+      "sha256": "1e9eaa03850629f67c982798f4a9c4297f95c3d06829c9e3d46b2e122026f3f1",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/clarify.md",
+      "sha256": "042c129a1334e1e0f60b6726660f6b50ceb5fcf3e630b5c20083e4e74567c9d8",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/branch-status.md",
+      "sha256": "6cfaaeeea96998c1a2d63dcf45b8107895f2a2b4a0ecbaa7e4096ad003ba1557",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/pm.research.md",
+      "sha256": "bb8dc5fab625093e6307413bd131154d60839daf877606c37883113504049301",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/qa.implement.md",
+      "sha256": "1c36464927473f5c9dbb5bc8e1b58913bd0c0e29c7832d27a68cc5d339601b78",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/ci-setup.md",
+      "sha256": "d52413b78098ade7e1a48e3bd033695c9e66e7d46decf308d8087f8d9f475efa",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/upload-spec.md",
+      "sha256": "7b18988855cf29402012e797bc02eb95fb0687d007c91457b60b22dd1900bec2",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/qa.scaffold-tests.md",
+      "sha256": "73e3f86a8f131c563e3317fcf939e5653de620ffe7d0a5e2ac257e751b2e6fd4",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/onboard.md",
+      "sha256": "ec048a29414058c4ae71720b341034d74c8fc972b9a7ada3854bb53aa73e2fdc",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/checklist.md",
+      "sha256": "830da8ccbfa6e2e143de139729b5140f21ce173c9d6340dc1094e83c9a338da4",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/pm.validate-problem.md",
+      "sha256": "8aa0d95f44f0649404602659b016ea686163c136754b74f59e313c9e4e878836",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/telemetry-check.md",
+      "sha256": "2a7a475503f9a2a972ca54058ed9ab736669cc4219c03dff12e79f510d01ee1d",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/pm.interview.md",
+      "sha256": "979e094aa73bcacd582b4200997097120e73b1984ed780dad32099c4048e4db8",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/qa.tasks.md",
+      "sha256": "277115fc5fe3cac640db17b4844331872db70969b08a6613a56e6b877362e203",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/plan.md",
+      "sha256": "c1e45a32f5c71c01caf53e8d531a431be6bf772b88380e781313f84d02d27241",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/pm.prd.md",
+      "sha256": "a7bf956cfc96827355e3f0d79e04da807c60b92a8c8d0f199966c23697b05b61",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/design.md",
+      "sha256": "3dc924091b74419e971234545054cfa5e4c06846b8818c896cae3c9cf0025eed",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/docs.md",
+      "sha256": "ef5e1c3ea5fad34034e4ea5e6d179376afe7ae57176ee93dad8ffbdf42c518b8",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/security-setup.md",
+      "sha256": "9afca45497c0f962ba7800734805f8aaec637b3194a087088f83f320aedb93f0",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/request.md",
+      "sha256": "fc73ae9e289167aef604b5a4c003bb18c7c74383ad6da45405eda8868692a5ac",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/_concise-style.md",
+      "sha256": "4bd3fd24da92860e70a7152418f21389b44ea50533de00d224b2d75d5e557f0b",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/specify.md",
+      "sha256": "6aec2b7c0bf9b712e183ee1ec937a6649d8d862c644996293b0d9c700462b86e",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/review.md",
+      "sha256": "818dd4f2397064e58805cfdea7758c671df865515cda0d04084ced77728df9ae",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/ready-to-push.md",
+      "sha256": "2a598a846383f46eb8b840c83296da2c3ebf360f75bacc93f6c28a66498ccabc",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/qa.generate-fixtures.md",
+      "sha256": "c41d9e5d5522e9e4d18d3ce9ec0ee5c78916715384c234398c9f998a60bfb422",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/persona.md",
+      "sha256": "5d8f72549e5400b08689aa0d071c6fe2f749f7bdb6376d5173639a37f1a589e0",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/quickfix.md",
+      "sha256": "64cd30904b1ab4ac565dd5ae4df95a44b19147fe797a9d45349d17239d4e1d45",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/validate-conventions.md",
+      "sha256": "b63e1cd47653df12e07aec656effe7d7966349e1ba1b84217861ea6ec7936133",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/pm.discover.md",
+      "sha256": "46045b8f17a669fa3455f4f2223ac8fd2e0e847b20ddb09a6adb15fa55fade83",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/commands/discover.md",
+      "sha256": "855bf9ec144edbf75c43fdbe45077a8f8db118cb6ab0b8b1a29f365d5770660d",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/github-workflows/augment-code-analysis.yml",
+      "sha256": "b7869de0ea716f62458df13d566b042ff2f736e7b6ab9a8a3ea60356bcadc342",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/github-workflows/basic-ci.yml",
+      "sha256": "7a6e25211275efba3d2831465220360ee59225e1a2c2f989b568331b9274cf87",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/github-workflows/slice-validation.yml",
+      "sha256": "f2a9aee5df61a34646ead934f67bced698bdc1a7bb75d8cbef3703da57e1e47b",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/github-workflows/intelligent-pr-review.yml",
+      "sha256": "f94e6b58eb90f0606040b57f468eb915ca8443763d2d94561bd8ef85657e51c6",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/github-workflows/enhanced-security.yml",
+      "sha256": "85cae3b990d47fa503e049c78c4c18028c11a513d40b89480f6cb3debf8ab0a3",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/github-workflows/enhanced-pr-review.yml",
+      "sha256": "9c8e911e5d3f971a0958abe063ea4d2ffa957629ccbeaa5918ee2900f65bfc34",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/github-workflows/pr-review.yml",
+      "sha256": "45a56fc2a6d77b276feb036477ad8c25dc2d09d549e9f2533f9fed0cfe81f1bb",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/github-workflows/comprehensive-ci.yml",
+      "sha256": "6b809ff4dd96d4fa9e040c931dfe0797e45bf8d83acd37d926386d29ce79601b",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/github-workflows/README.md",
+      "sha256": "4802edf6bc8b583c0c7db95e7dcaf8a69f0933082a8d0e884c12664a1b2f9bb3",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/github-workflows/release-please.yml",
+      "sha256": "1020c99a6f0ad9a18efd86c21ecae2f3f7fe9fa0a3901feabf11aa044001b808",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/github-workflows/observability-ci.yml",
+      "sha256": "7141363e421bfbf889dc60e30c987007c19bd3d4d9cf865744f50583ad36976a",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/github-workflows/slo-lint.yml",
+      "sha256": "3dad7a60f3384cf10b14f982f9094ead4b7e2654f05c264a6624c25cabebd936",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/_concise-style.md",
+      "sha256": "9313f149d80cf5ecd0893343745510973b6e1ca438b698774126eff5b5ac3c54",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/decisions-template.md",
+      "sha256": "2fca0a53a50a24e6076f26b831fe9041d8d96296af85fa8376a4bedcbb9c1755",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/ac-overrides.yaml",
+      "sha256": "064f3de714cb2702df9afb3341f0ea7b3ab1b7f41d4100c4a4b922d229e6d8c5",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/project-context-template.md",
+      "sha256": "cc10dbf75e31edc1b7ae4059fb0764d990db85e219f4c3378acda3825448eb0b",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/lite-request-template.md",
+      "sha256": "27c7455f59287c2808ddabef992bd95848df9e89668fd03aa45d29f26c7b2427",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/reference/pm-interview-templates.md",
+      "sha256": "a057f6af4c95240718bb99ee83adfb035193940c97d96c1e341999b810366af2",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/reference/participants-loading.md",
+      "sha256": "8e0bc3311d06a883cec0eba11f363ac71cb33236fe3ee425a39382f48a392051",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/reference/pm-handoff-templates.md",
+      "sha256": "d0840e0c0491f73cec1068f926b4555595d87ae0146607ba9e6b70aeeb7f6d40",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/reference/architecture-context-loading.md",
+      "sha256": "a100aa194e06cda60f526be735b3ac9bf91c55c1a0347c1f3177d466aba24be0",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/reference/pm-research-templates.md",
+      "sha256": "e3c2abad0be830a8afdea02ed400d70586c66087fc178df9cede373dbe44ea37",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/reference/prerequisite-validation.md",
+      "sha256": "7623965bfbd600ac9df42866e3df31c379c00d6e85f8d1958016d1b7983e7c0b",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/reference/pm-validation-template.md",
+      "sha256": "974532283de6ba06a6b371643975a0e360e1a4699815d19e134aab349a00e854",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/reference/help-workflows.md",
+      "sha256": "ea4e54d675b902e7325ef84e236349f64c1b78eb842c0585ab9694053cdd8004",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/reference/persona-next-steps.md",
+      "sha256": "981b0b550b149af5f8905678bb9de061c5e97c3903e6b98a030997132c110766",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/reference/pm-stories-templates.md",
+      "sha256": "a07e2d0995cc1447589c80fb6f968ca4798560c548b77053d9abab29cbdadef2",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/reference/tool-capabilities.md",
+      "sha256": "c3fece512cc6893899e6b7313129d99318541f8d09e1fb1d9225a64feab2c436",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/reference/oss-licensing-policy.md",
+      "sha256": "f34cbaa9900606e8ec7731755c22a417452b4956e88d7c915493b2a99125d85f",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/implementation-summary-template.md",
+      "sha256": "61497ee1feacfe01b08eb76e46f9c7a16e92d73e6d83339c82027398900c3acb",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/plan-template.md",
+      "sha256": "72876353faaa3766758d67017c4d433e51c18a73032978f66ab7783da9045f6d",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/agent_templates/gemini/GEMINI.md",
+      "sha256": "5eef533af4a6ba778f12211e3944b16c23d47e110d56d61f4ad6c9543b2eb64e",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gobuildme/templates/agent_templates/qwen/QWEN.md",
+      "sha256": "d4e58030495e58ac9d6f208c672d9a4cf51778e197dbab39d544644b2a2dfa54",
+      "strategy": "merge",
+      "mode": "644"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "09c6c2c85413d834309bb2662a2b76fbfe86b766773b19dbbb6bd77557a139a6",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": "AGENTS.ui.md",
+      "sha256": "a12ae92a46ec8d511fb8cabec4a295dc761424c9d15a7a89c0caf7e063278a2b",
+      "strategy": "replace",
+      "mode": "644"
+    },
+    {
+      "path": "CLAUDE.md",
+      "sha256": "fc64791237edb2834c572a47a002350433ad9c75c1020abbea67c25cd55b1a31",
+      "strategy": "replace",
+      "mode": "644"
+    }
+  ],
+  "changelog_url": "https://github.com/gofundme/gobuildme/releases/tag/v0.59.0"
+}

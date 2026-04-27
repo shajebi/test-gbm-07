@@ -1,0 +1,27 @@
+# GoBuildMe project defaults
+#
+# GoBuildMe writes a managed block into this file during `gobuildme init`
+# and refreshes that block when `gobuildme config enforcement --artifact-tracking-mode ...`
+# changes. The managed block controls which `.gobuildme/` artifacts are tracked
+# versus ignored.
+
+# Project-level agent skills should be committed so the team shares them
+!.claude/skills/
+!.augment/skills/
+
+# Common patterns (customize for your project)
+.DS_Store
+*.log
+.env
+.env.local
+.env.*
+!.env.example
+node_modules/
+.next/
+coverage/
+dist/
+build/
+playwright-report/
+test-results/
+.nyc_output/
+*.tsbuildinfo

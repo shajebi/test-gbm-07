@@ -1,0 +1,115 @@
+{
+  "hooks": {
+    "PreCompact": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash -lc 'dir=\"${GOBUILDME_TARGET_ROOT:-$PWD}\"; while [ \"$dir\" != \"/\" ] && [ ! -f \"$dir/.gobuildme/manifest.json\" ]; do dir=$(dirname \"$dir\"); done; [ -f \"$dir/.gobuildme/manifest.json\" ] || exit 0; exec bash \"$dir/.gobuildme/scripts/bash/gbm-precompact-hook.sh\"'"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash -lc 'dir=\"${GOBUILDME_TARGET_ROOT:-$PWD}\"; while [ \"$dir\" != \"/\" ] && [ ! -f \"$dir/.gobuildme/manifest.json\" ]; do dir=$(dirname \"$dir\"); done; [ -f \"$dir/.gobuildme/manifest.json\" ] || exit 0; exec bash \"$dir/.gobuildme/scripts/bash/gbm-preaction-hook.sh\"'",
+            "timeout": 10,
+            "statusMessage": "Checking GoBuildMe shell action guards"
+          }
+        ]
+      },
+      {
+        "matcher": "Write|Edit|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash -lc 'dir=\"${GOBUILDME_TARGET_ROOT:-$PWD}\"; while [ \"$dir\" != \"/\" ] && [ ! -f \"$dir/.gobuildme/manifest.json\" ]; do dir=$(dirname \"$dir\"); done; [ -f \"$dir/.gobuildme/manifest.json\" ] || exit 0; exec bash \"$dir/.gobuildme/scripts/bash/gbm-preaction-hook.sh\"'",
+            "timeout": 10,
+            "statusMessage": "Checking GoBuildMe scope and artifact guards"
+          }
+        ]
+      },
+      {
+        "matcher": "Task|Agent",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash -lc 'dir=\"${GOBUILDME_TARGET_ROOT:-$PWD}\"; while [ \"$dir\" != \"/\" ] && [ ! -f \"$dir/.gobuildme/manifest.json\" ]; do dir=$(dirname \"$dir\"); done; [ -f \"$dir/.gobuildme/manifest.json\" ] || exit 0; exec bash \"$dir/.gobuildme/scripts/bash/gbm-preaction-hook.sh\"'",
+            "timeout": 10,
+            "statusMessage": "Checking GoBuildMe subagent dispatch guards"
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash -lc 'dir=\"${GOBUILDME_TARGET_ROOT:-$PWD}\"; while [ \"$dir\" != \"/\" ] && [ ! -f \"$dir/.gobuildme/manifest.json\" ]; do dir=$(dirname \"$dir\"); done; [ -f \"$dir/.gobuildme/manifest.json\" ] || exit 0; exec bash \"$dir/.gobuildme/scripts/bash/gbm-user-prompt-hook.sh\"'",
+            "timeout": 5,
+            "statusMessage": "Recording GoBuildMe active command state"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash -lc 'dir=\"${GOBUILDME_TARGET_ROOT:-$PWD}\"; while [ \"$dir\" != \"/\" ] && [ ! -f \"$dir/.gobuildme/manifest.json\" ]; do dir=$(dirname \"$dir\"); done; [ -f \"$dir/.gobuildme/manifest.json\" ] || exit 0; exec bash \"$dir/.gobuildme/scripts/bash/gbm-stop-hook.sh\"'",
+            "timeout": 15,
+            "statusMessage": "Checking GoBuildMe continuation state"
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash -lc 'dir=\"${GOBUILDME_TARGET_ROOT:-$PWD}\"; while [ \"$dir\" != \"/\" ] && [ ! -f \"$dir/.gobuildme/manifest.json\" ]; do dir=$(dirname \"$dir\"); done; [ -f \"$dir/.gobuildme/manifest.json\" ] || exit 0; exec bash \"$dir/.gobuildme/scripts/bash/gbm-stop-hook.sh\"'",
+            "timeout": 15,
+            "statusMessage": "Checking GoBuildMe continuation state"
+          }
+        ]
+      }
+    ],
+    "TeammateIdle": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash -lc 'dir=\"${GOBUILDME_TARGET_ROOT:-$PWD}\"; while [ \"$dir\" != \"/\" ] && [ ! -f \"$dir/.gobuildme/manifest.json\" ]; do dir=$(dirname \"$dir\"); done; [ -f \"$dir/.gobuildme/manifest.json\" ] || exit 0; exec bash \"$dir/.gobuildme/scripts/bash/gbm-stop-hook.sh\"'",
+            "timeout": 15,
+            "statusMessage": "Checking GoBuildMe continuation state"
+          }
+        ]
+      }
+    ],
+    "TaskCompleted": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash -lc 'dir=\"${GOBUILDME_TARGET_ROOT:-$PWD}\"; while [ \"$dir\" != \"/\" ] && [ ! -f \"$dir/.gobuildme/manifest.json\" ]; do dir=$(dirname \"$dir\"); done; [ -f \"$dir/.gobuildme/manifest.json\" ] || exit 0; exec bash \"$dir/.gobuildme/scripts/bash/gbm-task-completion-hook.sh\"'",
+            "timeout": 15,
+            "statusMessage": "Checking GoBuildMe task completion state"
+          }
+        ]
+      }
+    ]
+  }
+}

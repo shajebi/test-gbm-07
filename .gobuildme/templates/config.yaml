@@ -1,0 +1,31 @@
+# Project configuration for Spec-Driven Development flows.
+# Edit personas.default_persona to tailor prompts and validation.
+
+config_version: 1
+personas:
+  default_persona: "fullstack_engineer"
+  registry:
+    - id: product_manager
+      name: Product Manager / PM / Product Owner
+    - id: data_engineer
+      name: Data Engineer
+    - id: ml_engineer
+      name: ML Engineer
+    - id: data_scientist
+      name: Data Scientist
+    - id: architect
+      name: Spec Lead / Architect
+    - id: backend_engineer
+      name: Backend Engineer
+    - id: frontend_engineer
+      name: Frontend Engineer
+    - id: fullstack_engineer
+      name: Fullstack Engineer
+    - id: qa_engineer
+      name: QA / Test Engineer
+    - id: sre
+      name: DevOps / SRE
+    - id: security_compliance
+      name: Security / Compliance
+    - id: maintainer
+      name: Maintainer / Project Lead

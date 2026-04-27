@@ -1,0 +1,61 @@
+# Organization-level policy verifier bindings.
+#
+# Each binding maps a principle ID from the constitution to a mechanical
+# verifier that can check compliance automatically.
+#
+# Verifier types:
+#   builtin          — wraps existing GBM validation scripts
+#   script           — runs a repo-local script
+#   import_boundary  — regex-based forbidden import detection
+#   regex_rule       — content scans for policy violations
+#   config_schema    — validates config file structure
+#
+# Enforcement:
+#   warn  — report violation but do not block
+#   block — fail the policy check
+
+verifiers:
+  - principle_id: "SECURITY-001"
+    verifier_type: "import_boundary"
+    scope:
+      include: ["src/**/*.py"]
+    rules:
+      forbidden_imports:
+        - "subprocess.call"
+        - "subprocess.Popen"
+    enforcement: "warn"
+
+  - principle_id: "ARCHITECTURE-001"
+    verifier_type: "builtin"
+    scope:
+      include: ["**"]
+    rules:
+      validator: "validate-architecture"
+    enforcement: "warn"
+
+  - principle_id: "ENGINEERING-001"
+    verifier_type: "regex_rule"
+    scope:
+      include: ["src/**/*.py"]
+      exclude: ["**/test_*.py", "**/tests/**"]
+    rules:
+      patterns:
+        - "# TODO"
+        - "# FIXME"
+        - "# HACK"
+      description: "No unresolved TODO/FIXME/HACK markers in production code"
+    enforcement: "warn"
+
+  - principle_id: "CONFIG-001"
+    verifier_type: "config_schema"
+    scope:
+      include: ["**"]
+    rules:
+      config_file: ".gobuildme/manifest.json"
+      required_keys:
+        - "version"
+        - "files"
+      key_types:
+        version: "str"
+        files: "dict"
+    enforcement: "warn"

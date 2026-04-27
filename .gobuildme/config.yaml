@@ -1,0 +1,122 @@
+config_version: 1
+personas:
+  default_persona: fullstack_engineer
+  registry:
+  - id: product_manager
+    name: Product Manager / PM / Product Owner
+  - id: data_engineer
+    name: Data Engineer
+  - id: ml_engineer
+    name: ML Engineer
+  - id: data_scientist
+    name: Data Scientist
+  - id: architect
+    name: Spec Lead / Architect
+  - id: backend_engineer
+    name: Backend Engineer
+  - id: frontend_engineer
+    name: Frontend Engineer
+  - id: fullstack_engineer
+    name: Fullstack Engineer
+  - id: qa_engineer
+    name: QA / Test Engineer
+  - id: sre
+    name: DevOps / SRE
+  - id: security_compliance
+    name: Security / Compliance
+  - id: maintainer
+    name: Maintainer / Project Lead
+agent:
+  id: claude
+  script_type: sh
+  delivery_mode: commands
+  brief_mode: full
+harness:
+  progress_storage: ref
+  progress_ref_push: local
+  worktree_root: /Users/shajebi/.gobuildme/worktrees
+  delivery_commit_policy: squash
+  execution_mode: human_in_the_loop
+  claude_native_hooks_mode: gbm_only
+codex_review:
+  cross_model_review: 'off'
+  codex_driven_planning: false
+workflow_enforcement:
+  artifact_tracking_mode: track_selected
+  tracked_artifacts:
+  - request.md
+  - spec.md
+  - plan.md
+  - tasks.md
+  - decisions.md
+  - research.md
+  - research/**
+  - scope.json
+  - persona.yaml
+  - docs/**
+  - delta-specs/**
+  - verification/verification-matrix.json
+  - verification/verification-matrix.lock.json
+  setup_gate_mode: block
+  tdd_mode: strict
+  dod_mode: warn
+  coverage_gate_mode: warn
+  ai_slop_gate_mode: warn
+  constitution_prose_review_mode: warn
+  task_gate_mode: block
+  task_completion_gate: block
+  architecture_gate_mode: warn
+  root_ambiguity_mode: warn
+  action_guard_mode: warn
+  code_quality_gate: warn
+  verification_gate: warn
+  plan_quality_gate: warn
+  evidence_gate: warn
+  dependency_blocking_gate: warn
+  proof_of_truth_gate: warn
+  runtime_reality_gate_mode: warn
+  same_command_review_mode: warn
+  carry_forward_review_mode: warn
+  post_push_ci_mode: warn
+  post_push_pr_review_mode: warn
+spec_semantics:
+  enabled: true
+  mode: warn
+  canonical_dir: specs/system
+  delta_dir_name: delta-specs
+project:
+  mode: single
+  profile: team
+  bootstrap_state: resolved
+  bootstrap_origin: existing-repo
+  context:
+    project_mode: greenfield
+    ownership_scope:
+      type: personal/solo
+      org: ''
+      tribe: ''
+      squad: ''
+      project: test-gbm-07
+      repo: test-gbm-07
+      path: .
+      resolution_source: repo_inference
+      confirmed: false
+    retrieval_scope:
+      policy_layers:
+      - project
+      memory_namespaces:
+      - project:test-gbm-07
+      - repo:test-gbm-07
+      lessons_namespaces:
+      - project:test-gbm-07
+      architecture_scope: repo:test-gbm-07
+  source:
+    source: explicit
+upload_spec:
+  s3_bucket: tools-ai-agents-spec-driven-development-gfm
+telemetry:
+  enabled: true
+  configured_at: '2026-04-27T17:49:05.842735Z'
+github_workflows:
+  enabled: false
+  configured_at: '2026-04-27T17:49:05.858198Z'

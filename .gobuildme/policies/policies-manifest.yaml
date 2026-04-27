@@ -1,0 +1,34 @@
+version: 1
+identity:
+  org: ''
+  tribe: ''
+  squad: ''
+  project: test-gbm-07
+precedence:
+- project
+layers:
+  org:
+    source: layers/org.md
+    locked: true
+  tribe:
+    source: layers/tribe.md
+    locked: false
+  squad:
+    source: layers/squad.md
+    locked: false
+  project:
+    source: layers/project.md
+    locked: false
+policy:
+  add_allowed: true
+  tighten_allowed: true
+  weaken_requires_waiver: true
+effective:
+  output: constitution.md
+  regenerate_on:
+  - gobuildme init
+  - /gbm.constitution
+  - gobuildme upgrade
+  - gobuildme policies merge
+  - gobuildme policies sync
+  - /gbm.setup

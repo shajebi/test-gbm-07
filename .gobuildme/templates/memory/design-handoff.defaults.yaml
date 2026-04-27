@@ -1,0 +1,33 @@
+# Design handoff — repo defaults (Figma → code → audit → PR)
+# Path after init: .gobuildme/memory/design-handoff.defaults.yaml
+#
+# Precedence: this file < design-handoff.context.md / AGENTS.md / AGENTS.ui.md for gaps.
+# See /gbm.design.figma.build, /gbm.design.figma.audit, /gbm.design.datamap, /gbm.design.pr.
+#
+# Replace empty strings with real values for your org. Do not commit secrets.
+
+REPO_UI_PACKAGE: "" # @your-org/components
+DESIGN_TOKEN_PACKAGE: "" # @your-org/tokens
+# One line: how this repo imports and applies design tokens in code (import paths + allowed API).
+# Match real .scss/.tsx patterns; Figma MCP output must be mapped to these tokens, not hex/px.
+TOKEN_USAGE: "" 
+DESIGN_SYSTEM_DOCS: "" # https://storybook.your-org.com
+STYLING_APPROACH: "" # CSS Modules + SCSS
+SOURCE_ROOT: "" # src/
+# Handoff output: repo-relative directory used with design handoff commands (build + audit / datamap / pr).
+# — **Parent** (e.g. src/components/tabs/): each run uses a *subfolder* (feature slug from
+#   Figma frame name, or pass the leaf path / slug in command args). build-notes.md and
+#   code live in that subfolder (e.g. .../tabs/today-tab/) so parallel handoffs do not
+#   overwrite each other.
+# — **Leaf** (e.g. src/features/profile-page/): single-feature repo; everything goes here.
+OUTPUT_PATH: ""
+CLIENT_LANGUAGES: "typescript"
+CLIENT_FRAMEWORKS: "" # e.g. react,nextjs
+# Minimum visual fidelity (0–10) for /gbm.design.figma.audit PASS when a score is used; empty = template default (~8.5).
+FIDELITY_MIN: ""
+# Optional: path to this repo's GitHub PR description template (from repo root), e.g. .github/pull_request_template.md
+# Empty = auto-detect (.github/pull_request_template.md then common .github/PULL_REQUEST_TEMPLATE/* paths).
+PR_TEMPLATE_PATH: ""
+# Storybook: leave VERIFY false until Storybook is wired in the target repo (scripts, config, stories glob).
+# When STORYBOOK_VERIFY is true: agent creates colocated *.stories.tsx only. How to start Storybook and which URL to open is team onboarding — not configured here.
+STORYBOOK_VERIFY: "false" # "true" only after infra works; false/empty = skip all Storybook work (no story files)

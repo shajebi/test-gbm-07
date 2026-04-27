@@ -1,0 +1,57 @@
+{
+  "$schema": "https://gobuildme.dev/schemas/verification-session.json",
+  "version": "1.0",
+  "feature": "{{FEATURE_NAME}}",
+  "command": "gbm.verify",
+  "started_at": "{{ISO_TIMESTAMP}}",
+  "last_checkpoint": "{{ISO_TIMESTAMP}}",
+  "current_test": "AC-1",
+  "completed": false,
+  "test_ledger": [
+    {
+      "ac_id": "AC-1",
+      "status": "pass|fail|pending",
+      "test_file": "tests/unit/test_feature.py",
+      "findings": []
+    }
+  ],
+  "gap_ledger": [
+    {
+      "ac_id": "AC-2",
+      "truth": "{{AC description text from spec.md}}",
+      "status": "missing|partial|failing",
+      "severity": "ERROR|WARN|INFO",
+      "reason": "No test covers this path",
+      "test": "{{test reference or null if missing}}",
+      "root_cause": null,
+      "artifacts": [],
+      "missing": [],
+      "debug_session": null
+    }
+  ],
+  "_documentation": {
+    "current_test": "AC ID of the verification item currently being checked. Updated after each AC is processed.",
+    "status_values": {
+      "pass": "AC has passing test coverage",
+      "fail": "AC has tests but they fail",
+      "pending": "AC not yet reached in this session"
+    },
+    "gap_status_values": {
+      "missing": "No test covers this AC at all",
+      "partial": "Some test coverage exists but AC not fully verified",
+      "failing": "Test exists and covers AC but is failing"
+    },
+    "diagnosis_fields": {
+      "root_cause": "Root cause identified by /gbm.review Root-Cause-Before-Fix Protocol. Set to null until diagnosis runs.",
+      "artifacts": "Files/artifacts examined during diagnosis (list of paths).",
+      "missing": "Artifacts or test coverage identified as absent during diagnosis.",
+      "debug_session": "Reference to debug session notes or /gbm.review review-diagnosis.md section ID."
+    },
+    "lifecycle": {
+      "created_by": "/gbm.verify — at session start",
+      "updated_by": "/gbm.verify — after each AC; /gbm.review — populates diagnosis fields on BLOCKED findings",
+      "consumed_by": "/gbm.implement — loads gap_ledger to repair exactly the diagnosed gaps, not symptoms"
+    },
+    "resume_behavior": "On resume: read this file, skip ACs with status 'pass', continue from current_test. Preserves all diagnosis work done in prior interrupted sessions."
+  }
+}

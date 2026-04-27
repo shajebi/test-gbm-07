@@ -1,0 +1,89 @@
+#!/usr/bin/env bash
+# Pre-commit hook for workspace root repos.
+# Installed by 'gobuildme workspace init' into workspace root's .git/hooks/pre-commit.
+# Validates staged paths against .gobuildme/workspace-allowlist.txt.
+# Blocks commits that include child repo files.
+#
+# Only active when manifest.json mode is 'workspace'.
+
+set -euo pipefail
+
+WORKSPACE_ROOT="$(git rev-parse --show-toplevel 2>/dev/null || true)"
+if [ -z "$WORKSPACE_ROOT" ]; then
+  exit 0  # Not in a git repo — shouldn't happen in a hook, but be safe
+fi
+
+MANIFEST="$WORKSPACE_ROOT/.gobuildme/manifest.json"
+if [ ! -f "$MANIFEST" ]; then
+  exit 0  # No manifest — not a GoBuildMe workspace
+fi
+
+# Only enforce in workspace mode
+MODE=$(grep -o '"mode"[[:space:]]*:[[:space:]]*"[^"]*"' "$MANIFEST" 2>/dev/null | head -1 | sed 's/.*"mode"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/' || true)
+if [ "$MODE" != "workspace" ]; then
+  exit 0
+fi
+
+ALLOWLIST="$WORKSPACE_ROOT/.gobuildme/workspace-allowlist.txt"
+if [ ! -f "$ALLOWLIST" ]; then
+  # No allowlist — skip enforcement (user may not have run meta-check --fix)
+  exit 0
+fi
+
+# Read allowlist patterns
+ALLOWED_PATTERNS=()
+while IFS= read -r line || [ -n "$line" ]; do
+  line=$(echo "$line" | sed 's/^[[:space:]]*//' | sed 's/[[:space:]]*$//')
+  [ -z "$line" ] && continue
+  [ "${line:0:1}" = "#" ] && continue
+  ALLOWED_PATTERNS+=("$line")
+done < "$ALLOWLIST"
+
+# Get staged files
+STAGED=$(git diff --cached --name-only --diff-filter=ACM 2>/dev/null || true)
+if [ -z "$STAGED" ]; then
+  exit 0  # Nothing staged
+fi
+
+BLOCKED_FILES=""
+while IFS= read -r file; do
+  [ -z "$file" ] && continue
+  MATCH=0
+  for pattern in "${ALLOWED_PATTERNS[@]+"${ALLOWED_PATTERNS[@]}"}"; do
+    # Use bash pattern matching — convert glob to match
+    # Simple patterns: exact match or prefix match with **
+    case "$pattern" in
+      *"**"*)
+        # e.g., ".gobuildme/**" — match prefix
+        prefix="${pattern%%/**}"
+        case "$file" in
+          "$prefix"/*|"$prefix") MATCH=1 ;;
+        esac
+        ;;
+      *)
+        # Exact match
+        if [ "$file" = "$pattern" ]; then
+          MATCH=1
+        fi
+        ;;
+    esac
+    [ "$MATCH" -eq 1 ] && break
+  done
+
+  if [ "$MATCH" -eq 0 ]; then
+    BLOCKED_FILES="$BLOCKED_FILES  $file\n"
+  fi
+done <<< "$STAGED"
+
+if [ -n "$BLOCKED_FILES" ]; then
+  echo "ERROR: Workspace root pre-commit hook blocked commit." >&2
+  echo "The following staged paths are not in the workspace allowlist:" >&2
+  printf "%b" "$BLOCKED_FILES" >&2
+  echo "" >&2
+  echo "Workspace root commits should only contain workspace-level assets." >&2
+  echo "Allowlist: $ALLOWLIST" >&2
+  echo "To modify: edit .gobuildme/workspace-allowlist.txt" >&2
+  exit 1
+fi
+
+exit 0
