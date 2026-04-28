@@ -1,0 +1,11 @@
+{
+  "status": "clean_pass",
+  "stage": "specify",
+  "canonical_validation_status": "WARN",
+  "warnings": [
+    "spec_hash_mismatch: spec.md content hash differs from stored hash — non-blocking"
+  ],
+  "errors": [],
+  "checked_at": "2026-04-27T18:21:33Z",
+  "feature": "vanguard-ai-website"
+}

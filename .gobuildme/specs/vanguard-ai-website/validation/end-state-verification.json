@@ -1,0 +1,377 @@
+{
+  "command": "/gbm.verify",
+  "proof_semantics_version": 2,
+  "fresh_execution_required": true,
+  "git": {
+    "head_commit": "940713303a12e1286da10a5c901052679af27eec"
+  },
+  "plan_sha256": "84592870a31c4670201d1b63c85d86c9451b019df6485b9ee3194a8b04138b27",
+  "declared_from": {
+    "path": "plan.md",
+    "section": "End-State Verification Plan"
+  },
+  "status": "passed",
+  "counts": {
+    "declared": 8,
+    "required": 8,
+    "passed": 8,
+    "missing": 0,
+    "optional_skipped": 0
+  },
+  "suites": [
+    {
+      "suite_id": "EST-01",
+      "user_journey": "Landing page lead capture",
+      "suite_type": "ui_e2e",
+      "framework": "playwright",
+      "declared_command": "npx playwright test tests/e2e/landing.spec.ts -g \"EST-01\"",
+      "required": true,
+      "executed_command": "npx playwright test tests/e2e/landing.spec.ts -g \"EST-01\"",
+      "status": "passed",
+      "evidence": [
+        ".gobuildme/test-results/vanguard-ai-website/test-output.md"
+      ],
+      "execution": {
+        "command": "npx playwright test tests/e2e/landing.spec.ts -g \"EST-01\"",
+        "exit_code": 0,
+        "started_at": "2026-04-28T06:37:50Z",
+        "ended_at": "2026-04-28T06:37:55Z",
+        "cwd": "/Users/shajebi/Code/personal/test-gbm-07"
+      },
+      "surface_paths": [
+        "/"
+      ],
+      "environment_profile": "clean",
+      "environment_inputs": [
+        "repo default environment"
+      ],
+      "browser_evidence": {
+        "visited_paths": [
+          "/"
+        ],
+        "artifacts": [
+          ".gobuildme/test-results/vanguard-ai-website/test-output.md"
+        ],
+        "test_targets": [
+          "tests/e2e/landing.spec.ts"
+        ],
+        "start_command": "make dev"
+      }
+    },
+    {
+      "suite_id": "EST-02",
+      "user_journey": "Waitlist idempotent upsert",
+      "suite_type": "ui_e2e",
+      "framework": "playwright",
+      "declared_command": "npx playwright test tests/e2e/landing.spec.ts -g \"EST-02\"",
+      "required": true,
+      "executed_command": "npx playwright test tests/e2e/landing.spec.ts -g \"EST-02\"",
+      "status": "passed",
+      "evidence": [
+        ".gobuildme/test-results/vanguard-ai-website/test-output.md"
+      ],
+      "execution": {
+        "command": "npx playwright test tests/e2e/landing.spec.ts -g \"EST-02\"",
+        "exit_code": 0,
+        "started_at": "2026-04-28T06:37:55Z",
+        "ended_at": "2026-04-28T06:37:56Z",
+        "cwd": "/Users/shajebi/Code/personal/test-gbm-07"
+      },
+      "surface_paths": [
+        "/"
+      ],
+      "environment_profile": "clean",
+      "environment_inputs": [
+        "repo default environment"
+      ],
+      "browser_evidence": {
+        "visited_paths": [
+          "/"
+        ],
+        "artifacts": [
+          ".gobuildme/test-results/vanguard-ai-website/test-output.md"
+        ],
+        "test_targets": [
+          "tests/e2e/landing.spec.ts"
+        ],
+        "start_command": "make dev"
+      }
+    },
+    {
+      "suite_id": "EST-03",
+      "user_journey": "Blog comment submission",
+      "suite_type": "ui_e2e",
+      "framework": "playwright",
+      "declared_command": "npx playwright test tests/e2e/blog.spec.ts -g \"EST-03\"",
+      "required": true,
+      "executed_command": "npx playwright test tests/e2e/blog.spec.ts -g \"EST-03\"",
+      "status": "passed",
+      "evidence": [
+        ".gobuildme/test-results/vanguard-ai-website/test-output.md"
+      ],
+      "execution": {
+        "command": "npx playwright test tests/e2e/blog.spec.ts -g \"EST-03\"",
+        "exit_code": 0,
+        "started_at": "2026-04-28T06:37:56Z",
+        "ended_at": "2026-04-28T06:38:00Z",
+        "cwd": "/Users/shajebi/Code/personal/test-gbm-07"
+      },
+      "surface_paths": [
+        "/blog",
+        "/blog/[slug]"
+      ],
+      "environment_profile": "clean",
+      "environment_inputs": [
+        "repo default environment"
+      ],
+      "browser_evidence": {
+        "visited_paths": [
+          "/blog",
+          "/blog/[slug]"
+        ],
+        "artifacts": [
+          ".gobuildme/test-results/vanguard-ai-website/test-output.md"
+        ],
+        "test_targets": [
+          "tests/e2e/blog.spec.ts"
+        ],
+        "start_command": "make dev",
+        "route_variant_checks": [
+          {
+            "path": "/Blog",
+            "status": 200,
+            "source": "test_target:/blog"
+          },
+          {
+            "path": "/Blogs",
+            "status": 200,
+            "source": "test_target:/blog"
+          },
+          {
+            "path": "/blogs",
+            "status": 200,
+            "source": "test_target:/blog"
+          }
+        ],
+        "negative_path_checks": [
+          {
+            "path": "/blog/does-not-exist",
+            "status": 404,
+            "source": "test_target"
+          }
+        ]
+      }
+    },
+    {
+      "suite_id": "EST-04",
+      "user_journey": "Emoji reaction toggle",
+      "suite_type": "ui_e2e",
+      "framework": "playwright",
+      "declared_command": "npx playwright test tests/e2e/blog.spec.ts -g \"EST-04\"",
+      "required": true,
+      "executed_command": "npx playwright test tests/e2e/blog.spec.ts -g \"EST-04\"",
+      "status": "passed",
+      "evidence": [
+        ".gobuildme/test-results/vanguard-ai-website/test-output.md"
+      ],
+      "execution": {
+        "command": "npx playwright test tests/e2e/blog.spec.ts -g \"EST-04\"",
+        "exit_code": 0,
+        "started_at": "2026-04-28T06:38:00Z",
+        "ended_at": "2026-04-28T06:38:03Z",
+        "cwd": "/Users/shajebi/Code/personal/test-gbm-07"
+      },
+      "surface_paths": [
+        "/blog/[slug]"
+      ],
+      "environment_profile": "clean",
+      "environment_inputs": [
+        "repo default environment"
+      ],
+      "browser_evidence": {
+        "visited_paths": [
+          "/blog/[slug]"
+        ],
+        "artifacts": [
+          ".gobuildme/test-results/vanguard-ai-website/test-output.md"
+        ],
+        "test_targets": [
+          "tests/e2e/blog.spec.ts"
+        ],
+        "start_command": "make dev",
+        "negative_path_checks": [
+          {
+            "path": "/blog/does-not-exist",
+            "status": 404,
+            "source": "test_target"
+          }
+        ]
+      }
+    },
+    {
+      "suite_id": "EST-05",
+      "user_journey": "Studio YouTube post generation",
+      "suite_type": "ui_e2e",
+      "framework": "playwright",
+      "declared_command": "npx playwright test tests/e2e/studio.spec.ts -g \"EST-05\"",
+      "required": true,
+      "executed_command": "npx playwright test tests/e2e/studio.spec.ts -g \"EST-05\"",
+      "status": "passed",
+      "evidence": [
+        ".gobuildme/test-results/vanguard-ai-website/test-output.md"
+      ],
+      "execution": {
+        "command": "npx playwright test tests/e2e/studio.spec.ts -g \"EST-05\"",
+        "exit_code": 0,
+        "started_at": "2026-04-28T06:38:03Z",
+        "ended_at": "2026-04-28T06:38:18Z",
+        "cwd": "/Users/shajebi/Code/personal/test-gbm-07"
+      },
+      "surface_paths": [
+        "/studio",
+        "/blog/[slug]"
+      ],
+      "environment_profile": "clean",
+      "environment_inputs": [
+        "repo default environment"
+      ],
+      "browser_evidence": {
+        "visited_paths": [
+          "/studio",
+          "/blog/[slug]"
+        ],
+        "artifacts": [
+          ".gobuildme/test-results/vanguard-ai-website/test-output.md"
+        ],
+        "test_targets": [
+          "tests/e2e/studio.spec.ts"
+        ],
+        "start_command": "make dev"
+      }
+    },
+    {
+      "suite_id": "EST-06",
+      "user_journey": "Studio SSRF RFC-1918 guard",
+      "suite_type": "ui_e2e",
+      "framework": "playwright",
+      "declared_command": "npx playwright test tests/e2e/studio.spec.ts -g \"EST-06\"",
+      "required": true,
+      "executed_command": "npx playwright test tests/e2e/studio.spec.ts -g \"EST-06\"",
+      "status": "passed",
+      "evidence": [
+        ".gobuildme/test-results/vanguard-ai-website/test-output.md"
+      ],
+      "execution": {
+        "command": "npx playwright test tests/e2e/studio.spec.ts -g \"EST-06\"",
+        "exit_code": 0,
+        "started_at": "2026-04-28T06:38:18Z",
+        "ended_at": "2026-04-28T06:38:21Z",
+        "cwd": "/Users/shajebi/Code/personal/test-gbm-07"
+      },
+      "surface_paths": [
+        "/studio"
+      ],
+      "environment_profile": "clean",
+      "environment_inputs": [
+        "repo default environment"
+      ],
+      "browser_evidence": {
+        "visited_paths": [
+          "/studio"
+        ],
+        "artifacts": [
+          ".gobuildme/test-results/vanguard-ai-website/test-output.md"
+        ],
+        "test_targets": [
+          "tests/e2e/studio.spec.ts"
+        ],
+        "start_command": "make dev"
+      }
+    },
+    {
+      "suite_id": "EST-07",
+      "user_journey": "Studio noindex header",
+      "suite_type": "ui_e2e",
+      "framework": "playwright",
+      "declared_command": "npx playwright test tests/e2e/studio.spec.ts -g \"EST-07\"",
+      "required": true,
+      "executed_command": "npx playwright test tests/e2e/studio.spec.ts -g \"EST-07\"",
+      "status": "passed",
+      "evidence": [
+        ".gobuildme/test-results/vanguard-ai-website/test-output.md"
+      ],
+      "execution": {
+        "command": "npx playwright test tests/e2e/studio.spec.ts -g \"EST-07\"",
+        "exit_code": 0,
+        "started_at": "2026-04-28T06:38:21Z",
+        "ended_at": "2026-04-28T06:38:22Z",
+        "cwd": "/Users/shajebi/Code/personal/test-gbm-07"
+      },
+      "surface_paths": [
+        "/studio"
+      ],
+      "environment_profile": "clean",
+      "environment_inputs": [
+        "repo default environment"
+      ],
+      "browser_evidence": {
+        "visited_paths": [
+          "/studio"
+        ],
+        "artifacts": [
+          ".gobuildme/test-results/vanguard-ai-website/test-output.md"
+        ],
+        "test_targets": [
+          "tests/e2e/studio.spec.ts"
+        ],
+        "start_command": "make dev"
+      }
+    },
+    {
+      "suite_id": "EST-08",
+      "user_journey": "Blog post Open Graph meta tags",
+      "suite_type": "ui_e2e",
+      "framework": "playwright",
+      "declared_command": "npx playwright test tests/e2e/blog.spec.ts -g \"EST-08\"",
+      "required": true,
+      "executed_command": "npx playwright test tests/e2e/blog.spec.ts -g \"EST-08\"",
+      "status": "passed",
+      "evidence": [
+        ".gobuildme/test-results/vanguard-ai-website/test-output.md"
+      ],
+      "execution": {
+        "command": "npx playwright test tests/e2e/blog.spec.ts -g \"EST-08\"",
+        "exit_code": 0,
+        "started_at": "2026-04-28T06:38:22Z",
+        "ended_at": "2026-04-28T06:38:24Z",
+        "cwd": "/Users/shajebi/Code/personal/test-gbm-07"
+      },
+      "surface_paths": [
+        "/blog/[slug]"
+      ],
+      "environment_profile": "clean",
+      "environment_inputs": [
+        "repo default environment"
+      ],
+      "browser_evidence": {
+        "visited_paths": [
+          "/blog/[slug]"
+        ],
+        "artifacts": [
+          ".gobuildme/test-results/vanguard-ai-website/test-output.md"
+        ],
+        "test_targets": [
+          "tests/e2e/blog.spec.ts"
+        ],
+        "start_command": "make dev",
+        "negative_path_checks": [
+          {
+            "path": "/blog/does-not-exist",
+            "status": 404,
+            "source": "test_target"
+          }
+        ]
+      }
+    }
+  ]
+}

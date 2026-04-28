@@ -1,0 +1,20 @@
+{
+  "results": [
+    {
+      "gate": "ai_slop_gate_mode",
+      "mode": "warn",
+      "status": "pass",
+      "severity": "medium",
+      "blocking": false,
+      "summary": "No added lines to check for AI slop",
+      "details": {},
+      "owner": "",
+      "confidence": "high",
+      "reasoning": "Git diff returned no added lines to analyze",
+      "next_action": "",
+      "evidence_used": [
+        "git diff"
+      ]
+    }
+  ]
+}

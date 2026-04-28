@@ -1,0 +1,8 @@
+{
+  "status": "skipped",
+  "command": "gobuildme harness spec-consistency vanguard-ai-website --phase implement",
+  "output": "SKIP: No delta specs found\n",
+  "supersedes_legacy_output": true,
+  "result": "skip",
+  "reason": "No delta specs found"
+}

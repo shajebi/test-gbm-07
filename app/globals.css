@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-base: #0a0a0a;
+  --bg-elevated: #141414;
+  --bg-subtle: #1f1f1f;
+  --bg-invert: #fafafa;
+  --border-default: #2a2a2a;
+  --text-primary: #ffffff;
+  --text-secondary: #a3a3a3;
+  --text-muted: #6b6b6b;
+  --text-invert-primary: #0a0a0a;
+  --text-invert-secondary: #525252;
+  --accent-signal: #ff1d1d;
+  --accent-signal-hover: #e60000;
+  --state-success: #22c55e;
+  --state-error: #ef4444;
+}
+
+html {
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+}
+
+* {
+  border-color: var(--border-default);
+}
+
+/* Focus ring — WCAG AA */
+:focus-visible {
+  outline: 2px solid var(--accent-signal);
+  outline-offset: 2px;
+}
+
+/* Skip-to-content */
+.skip-to-content {
+  position: absolute;
+  top: -100%;
+  left: 0;
+  z-index: 50;
+  padding: 0.5rem 1rem;
+  background: var(--accent-signal);
+  color: #fff;
+  font-family: var(--font-geist-mono), monospace;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+}
+
+.skip-to-content:focus {
+  top: 0;
+}
+
+/* Tabular numerals for monospace */
+.font-mono {
+  font-variant-numeric: tabular-nums;
+}

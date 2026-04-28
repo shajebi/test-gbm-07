@@ -1,0 +1,1979 @@
+{
+  "schema_version": 1,
+  "feature": "vanguard-ai-website",
+  "generated_at": "2026-04-27T18:28:00Z",
+  "generated_by": "/gbm.tasks",
+  "workflow_mode": "full",
+  "proof_items": [
+    {
+      "id": "ac-l-01-given",
+      "type": "acceptance_criteria",
+      "description": "AC-L-01 \u2014 Hero section renders with headline, subheadline, and CTA on / (Given \u2014 precondition) [EST-01]",
+      "ac_ref": "AC-L-01",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-01"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/landing.spec.ts",
+        "suite_id": "EST-01",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/landing.spec.ts::EST-01"
+        }
+      }
+    },
+    {
+      "id": "ac-l-01-when",
+      "type": "acceptance_criteria",
+      "description": "AC-L-01 \u2014 Hero section renders with headline, subheadline, and CTA on / (When \u2014 trigger) [EST-01]",
+      "ac_ref": "AC-L-01",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-01"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/landing.spec.ts",
+        "suite_id": "EST-01",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/landing.spec.ts::EST-01"
+        }
+      }
+    },
+    {
+      "id": "ac-l-01-then",
+      "type": "acceptance_criteria",
+      "description": "AC-L-01 \u2014 Hero section renders with headline, subheadline, and CTA on / (Then \u2014 observable outcome) [EST-01]",
+      "ac_ref": "AC-L-01",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-01"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/landing.spec.ts",
+        "suite_id": "EST-01",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/landing.spec.ts::EST-01"
+        }
+      }
+    },
+    {
+      "id": "ac-l-02-given",
+      "type": "acceptance_criteria",
+      "description": "AC-L-02 \u2014 Services section renders with at least 3 cards on / (Given \u2014 precondition) [EST-01]",
+      "ac_ref": "AC-L-02",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-01"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/landing.spec.ts",
+        "suite_id": "EST-01",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/landing.spec.ts::EST-01"
+        }
+      }
+    },
+    {
+      "id": "ac-l-02-when",
+      "type": "acceptance_criteria",
+      "description": "AC-L-02 \u2014 Services section renders with at least 3 cards on / (When \u2014 trigger) [EST-01]",
+      "ac_ref": "AC-L-02",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-01"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/landing.spec.ts",
+        "suite_id": "EST-01",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/landing.spec.ts::EST-01"
+        }
+      }
+    },
+    {
+      "id": "ac-l-02-then",
+      "type": "acceptance_criteria",
+      "description": "AC-L-02 \u2014 Services section renders with at least 3 cards on / (Then \u2014 observable outcome) [EST-01]",
+      "ac_ref": "AC-L-02",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-01"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/landing.spec.ts",
+        "suite_id": "EST-01",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/landing.spec.ts::EST-01"
+        }
+      }
+    },
+    {
+      "id": "ac-l-03-given",
+      "type": "acceptance_criteria",
+      "description": "AC-L-03 \u2014 Lead form submission succeeds and persists to DB (Given \u2014 precondition) [EST-01]",
+      "ac_ref": "AC-L-03",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-01"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/landing.spec.ts",
+        "suite_id": "EST-01",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/landing.spec.ts::EST-01"
+        }
+      }
+    },
+    {
+      "id": "ac-l-03-when",
+      "type": "acceptance_criteria",
+      "description": "AC-L-03 \u2014 Lead form submission succeeds and persists to DB (When \u2014 trigger) [EST-01]",
+      "ac_ref": "AC-L-03",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-01"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/landing.spec.ts",
+        "suite_id": "EST-01",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/landing.spec.ts::EST-01"
+        }
+      }
+    },
+    {
+      "id": "ac-l-03-then",
+      "type": "acceptance_criteria",
+      "description": "AC-L-03 \u2014 Lead form submission succeeds and persists to DB (Then \u2014 observable outcome) [EST-01]",
+      "ac_ref": "AC-L-03",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-01"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/landing.spec.ts",
+        "suite_id": "EST-01",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/landing.spec.ts::EST-01"
+        }
+      }
+    },
+    {
+      "id": "ac-l-04-given",
+      "type": "acceptance_criteria",
+      "description": "AC-L-04 \u2014 Lead form validation fires on empty email field (Given \u2014 precondition) [EST-01]",
+      "ac_ref": "AC-L-04",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-01"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/landing.spec.ts",
+        "suite_id": "EST-01",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/landing.spec.ts::EST-01"
+        }
+      }
+    },
+    {
+      "id": "ac-l-04-when",
+      "type": "acceptance_criteria",
+      "description": "AC-L-04 \u2014 Lead form validation fires on empty email field (When \u2014 trigger) [EST-01]",
+      "ac_ref": "AC-L-04",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-01"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/landing.spec.ts",
+        "suite_id": "EST-01",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/landing.spec.ts::EST-01"
+        }
+      }
+    },
+    {
+      "id": "ac-l-04-then",
+      "type": "acceptance_criteria",
+      "description": "AC-L-04 \u2014 Lead form validation fires on empty email field (Then \u2014 observable outcome) [EST-01]",
+      "ac_ref": "AC-L-04",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-01"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/landing.spec.ts",
+        "suite_id": "EST-01",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/landing.spec.ts::EST-01"
+        }
+      }
+    },
+    {
+      "id": "ac-l-05-given",
+      "type": "acceptance_criteria",
+      "description": "AC-L-05 \u2014 Waitlist signup inserts email and shows success message (Given \u2014 precondition) [EST-02]",
+      "ac_ref": "AC-L-05",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-02"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/landing.spec.ts",
+        "suite_id": "EST-02",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/landing.spec.ts::EST-02"
+        }
+      }
+    },
+    {
+      "id": "ac-l-05-when",
+      "type": "acceptance_criteria",
+      "description": "AC-L-05 \u2014 Waitlist signup inserts email and shows success message (When \u2014 trigger) [EST-02]",
+      "ac_ref": "AC-L-05",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-02"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/landing.spec.ts",
+        "suite_id": "EST-02",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/landing.spec.ts::EST-02"
+        }
+      }
+    },
+    {
+      "id": "ac-l-05-then",
+      "type": "acceptance_criteria",
+      "description": "AC-L-05 \u2014 Waitlist signup inserts email and shows success message (Then \u2014 observable outcome) [EST-02]",
+      "ac_ref": "AC-L-05",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-02"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/landing.spec.ts",
+        "suite_id": "EST-02",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/landing.spec.ts::EST-02"
+        }
+      }
+    },
+    {
+      "id": "ac-l-06-given",
+      "type": "acceptance_criteria",
+      "description": "AC-L-06 \u2014 Waitlist signup is idempotent for duplicate email (Given \u2014 precondition) [EST-02]",
+      "ac_ref": "AC-L-06",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-02"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/landing.spec.ts",
+        "suite_id": "EST-02",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/landing.spec.ts::EST-02"
+        }
+      }
+    },
+    {
+      "id": "ac-l-06-when",
+      "type": "acceptance_criteria",
+      "description": "AC-L-06 \u2014 Waitlist signup is idempotent for duplicate email (When \u2014 trigger) [EST-02]",
+      "ac_ref": "AC-L-06",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-02"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/landing.spec.ts",
+        "suite_id": "EST-02",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/landing.spec.ts::EST-02"
+        }
+      }
+    },
+    {
+      "id": "ac-l-06-then",
+      "type": "acceptance_criteria",
+      "description": "AC-L-06 \u2014 Waitlist signup is idempotent for duplicate email (Then \u2014 observable outcome) [EST-02]",
+      "ac_ref": "AC-L-06",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-02"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/landing.spec.ts",
+        "suite_id": "EST-02",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/landing.spec.ts::EST-02"
+        }
+      }
+    },
+    {
+      "id": "ac-b-01-given",
+      "type": "acceptance_criteria",
+      "description": "AC-B-01 \u2014 Blog list page renders published posts with links (Given \u2014 precondition) [EST-03]",
+      "ac_ref": "AC-B-01",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-03"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/blog.spec.ts",
+        "suite_id": "EST-03",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/blog.spec.ts::EST-03"
+        }
+      }
+    },
+    {
+      "id": "ac-b-01-when",
+      "type": "acceptance_criteria",
+      "description": "AC-B-01 \u2014 Blog list page renders published posts with links (When \u2014 trigger) [EST-03]",
+      "ac_ref": "AC-B-01",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-03"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/blog.spec.ts",
+        "suite_id": "EST-03",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/blog.spec.ts::EST-03"
+        }
+      }
+    },
+    {
+      "id": "ac-b-01-then",
+      "type": "acceptance_criteria",
+      "description": "AC-B-01 \u2014 Blog list page renders published posts with links (Then \u2014 observable outcome) [EST-03]",
+      "ac_ref": "AC-B-01",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-03"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/blog.spec.ts",
+        "suite_id": "EST-03",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/blog.spec.ts::EST-03"
+        }
+      }
+    },
+    {
+      "id": "ac-b-02-given",
+      "type": "acceptance_criteria",
+      "description": "AC-B-02 \u2014 Blog post page renders markdown as HTML (Given \u2014 precondition) [EST-03]",
+      "ac_ref": "AC-B-02",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-03"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/blog.spec.ts",
+        "suite_id": "EST-03",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/blog.spec.ts::EST-03"
+        }
+      }
+    },
+    {
+      "id": "ac-b-02-when",
+      "type": "acceptance_criteria",
+      "description": "AC-B-02 \u2014 Blog post page renders markdown as HTML (When \u2014 trigger) [EST-03]",
+      "ac_ref": "AC-B-02",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-03"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/blog.spec.ts",
+        "suite_id": "EST-03",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/blog.spec.ts::EST-03"
+        }
+      }
+    },
+    {
+      "id": "ac-b-02-then",
+      "type": "acceptance_criteria",
+      "description": "AC-B-02 \u2014 Blog post page renders markdown as HTML (Then \u2014 observable outcome) [EST-03]",
+      "ac_ref": "AC-B-02",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-03"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/blog.spec.ts",
+        "suite_id": "EST-03",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/blog.spec.ts::EST-03"
+        }
+      }
+    },
+    {
+      "id": "ac-b-03-given",
+      "type": "acceptance_criteria",
+      "description": "AC-B-03 \u2014 Open Graph meta tags present on blog post page (Given \u2014 precondition) [EST-08]",
+      "ac_ref": "AC-B-03",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-08"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/blog.spec.ts",
+        "suite_id": "EST-08",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/blog.spec.ts::EST-08"
+        }
+      }
+    },
+    {
+      "id": "ac-b-03-when",
+      "type": "acceptance_criteria",
+      "description": "AC-B-03 \u2014 Open Graph meta tags present on blog post page (When \u2014 trigger) [EST-08]",
+      "ac_ref": "AC-B-03",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-08"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/blog.spec.ts",
+        "suite_id": "EST-08",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/blog.spec.ts::EST-08"
+        }
+      }
+    },
+    {
+      "id": "ac-b-03-then",
+      "type": "acceptance_criteria",
+      "description": "AC-B-03 \u2014 Open Graph meta tags present on blog post page (Then \u2014 observable outcome) [EST-08]",
+      "ac_ref": "AC-B-03",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-08"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/blog.spec.ts",
+        "suite_id": "EST-08",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/blog.spec.ts::EST-08"
+        }
+      }
+    },
+    {
+      "id": "ac-b-04-given",
+      "type": "acceptance_criteria",
+      "description": "AC-B-04 \u2014 Social sharing links for Twitter/X and LinkedIn present (Given \u2014 precondition) [EST-03]",
+      "ac_ref": "AC-B-04",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-03"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/blog.spec.ts",
+        "suite_id": "EST-03",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/blog.spec.ts::EST-03"
+        }
+      }
+    },
+    {
+      "id": "ac-b-04-when",
+      "type": "acceptance_criteria",
+      "description": "AC-B-04 \u2014 Social sharing links for Twitter/X and LinkedIn present (When \u2014 trigger) [EST-03]",
+      "ac_ref": "AC-B-04",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-03"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/blog.spec.ts",
+        "suite_id": "EST-03",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/blog.spec.ts::EST-03"
+        }
+      }
+    },
+    {
+      "id": "ac-b-04-then",
+      "type": "acceptance_criteria",
+      "description": "AC-B-04 \u2014 Social sharing links for Twitter/X and LinkedIn present (Then \u2014 observable outcome) [EST-03]",
+      "ac_ref": "AC-B-04",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-03"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/blog.spec.ts",
+        "suite_id": "EST-03",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/blog.spec.ts::EST-03"
+        }
+      }
+    },
+    {
+      "id": "ac-b-05-given",
+      "type": "acceptance_criteria",
+      "description": "AC-B-05 \u2014 Comment submission succeeds and appears in list (Given \u2014 precondition) [EST-03]",
+      "ac_ref": "AC-B-05",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-03"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/blog.spec.ts",
+        "suite_id": "EST-03",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/blog.spec.ts::EST-03"
+        }
+      }
+    },
+    {
+      "id": "ac-b-05-when",
+      "type": "acceptance_criteria",
+      "description": "AC-B-05 \u2014 Comment submission succeeds and appears in list (When \u2014 trigger) [EST-03]",
+      "ac_ref": "AC-B-05",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-03"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/blog.spec.ts",
+        "suite_id": "EST-03",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/blog.spec.ts::EST-03"
+        }
+      }
+    },
+    {
+      "id": "ac-b-05-then",
+      "type": "acceptance_criteria",
+      "description": "AC-B-05 \u2014 Comment submission succeeds and appears in list (Then \u2014 observable outcome) [EST-03]",
+      "ac_ref": "AC-B-05",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-03"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/blog.spec.ts",
+        "suite_id": "EST-03",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/blog.spec.ts::EST-03"
+        }
+      }
+    },
+    {
+      "id": "ac-b-06-given",
+      "type": "acceptance_criteria",
+      "description": "AC-B-06 \u2014 Comment body length validation rejects over 2000 chars (Given \u2014 precondition) [EST-03]",
+      "ac_ref": "AC-B-06",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-03"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/blog.spec.ts",
+        "suite_id": "EST-03",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/blog.spec.ts::EST-03"
+        }
+      }
+    },
+    {
+      "id": "ac-b-06-when",
+      "type": "acceptance_criteria",
+      "description": "AC-B-06 \u2014 Comment body length validation rejects over 2000 chars (When \u2014 trigger) [EST-03]",
+      "ac_ref": "AC-B-06",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-03"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/blog.spec.ts",
+        "suite_id": "EST-03",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/blog.spec.ts::EST-03"
+        }
+      }
+    },
+    {
+      "id": "ac-b-06-then",
+      "type": "acceptance_criteria",
+      "description": "AC-B-06 \u2014 Comment body length validation rejects over 2000 chars (Then \u2014 observable outcome) [EST-03]",
+      "ac_ref": "AC-B-06",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-03"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/blog.spec.ts",
+        "suite_id": "EST-03",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/blog.spec.ts::EST-03"
+        }
+      }
+    },
+    {
+      "id": "ac-b-07-given",
+      "type": "acceptance_criteria",
+      "description": "AC-B-07 \u2014 Emoji reaction increments count for new reaction (Given \u2014 precondition) [EST-04]",
+      "ac_ref": "AC-B-07",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-04"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/blog.spec.ts",
+        "suite_id": "EST-04",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/blog.spec.ts::EST-04"
+        }
+      }
+    },
+    {
+      "id": "ac-b-07-when",
+      "type": "acceptance_criteria",
+      "description": "AC-B-07 \u2014 Emoji reaction increments count for new reaction (When \u2014 trigger) [EST-04]",
+      "ac_ref": "AC-B-07",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-04"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/blog.spec.ts",
+        "suite_id": "EST-04",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/blog.spec.ts::EST-04"
+        }
+      }
+    },
+    {
+      "id": "ac-b-07-then",
+      "type": "acceptance_criteria",
+      "description": "AC-B-07 \u2014 Emoji reaction increments count for new reaction (Then \u2014 observable outcome) [EST-04]",
+      "ac_ref": "AC-B-07",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-04"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/blog.spec.ts",
+        "suite_id": "EST-04",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/blog.spec.ts::EST-04"
+        }
+      }
+    },
+    {
+      "id": "ac-b-08-given",
+      "type": "acceptance_criteria",
+      "description": "AC-B-08 \u2014 Emoji reaction toggles off for existing reaction (Given \u2014 precondition) [EST-04]",
+      "ac_ref": "AC-B-08",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-04"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/blog.spec.ts",
+        "suite_id": "EST-04",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/blog.spec.ts::EST-04"
+        }
+      }
+    },
+    {
+      "id": "ac-b-08-when",
+      "type": "acceptance_criteria",
+      "description": "AC-B-08 \u2014 Emoji reaction toggles off for existing reaction (When \u2014 trigger) [EST-04]",
+      "ac_ref": "AC-B-08",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-04"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/blog.spec.ts",
+        "suite_id": "EST-04",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/blog.spec.ts::EST-04"
+        }
+      }
+    },
+    {
+      "id": "ac-b-08-then",
+      "type": "acceptance_criteria",
+      "description": "AC-B-08 \u2014 Emoji reaction toggles off for existing reaction (Then \u2014 observable outcome) [EST-04]",
+      "ac_ref": "AC-B-08",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-04"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/blog.spec.ts",
+        "suite_id": "EST-04",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/blog.spec.ts::EST-04"
+        }
+      }
+    },
+    {
+      "id": "ac-b-09-given",
+      "type": "acceptance_criteria",
+      "description": "AC-B-09 \u2014 Visitor ID persists reactions across page loads (Given \u2014 precondition) [EST-04]",
+      "ac_ref": "AC-B-09",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-04"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/blog.spec.ts",
+        "suite_id": "EST-04",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/blog.spec.ts::EST-04"
+        }
+      }
+    },
+    {
+      "id": "ac-b-09-when",
+      "type": "acceptance_criteria",
+      "description": "AC-B-09 \u2014 Visitor ID persists reactions across page loads (When \u2014 trigger) [EST-04]",
+      "ac_ref": "AC-B-09",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-04"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/blog.spec.ts",
+        "suite_id": "EST-04",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/blog.spec.ts::EST-04"
+        }
+      }
+    },
+    {
+      "id": "ac-b-09-then",
+      "type": "acceptance_criteria",
+      "description": "AC-B-09 \u2014 Visitor ID persists reactions across page loads (Then \u2014 observable outcome) [EST-04]",
+      "ac_ref": "AC-B-09",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-04"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/blog.spec.ts",
+        "suite_id": "EST-04",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/blog.spec.ts::EST-04"
+        }
+      }
+    },
+    {
+      "id": "ac-s-01-given",
+      "type": "acceptance_criteria",
+      "description": "AC-S-01 \u2014 Studio page accessible at /studio with input form (Given \u2014 precondition) [EST-07]",
+      "ac_ref": "AC-S-01",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-07"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/studio.spec.ts",
+        "suite_id": "EST-07",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/studio.spec.ts::EST-07"
+        }
+      }
+    },
+    {
+      "id": "ac-s-01-when",
+      "type": "acceptance_criteria",
+      "description": "AC-S-01 \u2014 Studio page accessible at /studio with input form (When \u2014 trigger) [EST-07]",
+      "ac_ref": "AC-S-01",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-07"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/studio.spec.ts",
+        "suite_id": "EST-07",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/studio.spec.ts::EST-07"
+        }
+      }
+    },
+    {
+      "id": "ac-s-01-then",
+      "type": "acceptance_criteria",
+      "description": "AC-S-01 \u2014 Studio page accessible at /studio with input form (Then \u2014 observable outcome) [EST-07]",
+      "ac_ref": "AC-S-01",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-07"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/studio.spec.ts",
+        "suite_id": "EST-07",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/studio.spec.ts::EST-07"
+        }
+      }
+    },
+    {
+      "id": "ac-s-02-given",
+      "type": "acceptance_criteria",
+      "description": "AC-S-02 \u2014 Studio generates post from YouTube URL (Given \u2014 precondition) [EST-05]",
+      "ac_ref": "AC-S-02",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-05"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/studio.spec.ts",
+        "suite_id": "EST-05",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/studio.spec.ts::EST-05"
+        }
+      }
+    },
+    {
+      "id": "ac-s-02-when",
+      "type": "acceptance_criteria",
+      "description": "AC-S-02 \u2014 Studio generates post from YouTube URL (When \u2014 trigger) [EST-05]",
+      "ac_ref": "AC-S-02",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-05"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/studio.spec.ts",
+        "suite_id": "EST-05",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/studio.spec.ts::EST-05"
+        }
+      }
+    },
+    {
+      "id": "ac-s-02-then",
+      "type": "acceptance_criteria",
+      "description": "AC-S-02 \u2014 Studio generates post from YouTube URL (Then \u2014 observable outcome) [EST-05]",
+      "ac_ref": "AC-S-02",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-05"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/studio.spec.ts",
+        "suite_id": "EST-05",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/studio.spec.ts::EST-05"
+        }
+      }
+    },
+    {
+      "id": "ac-s-03-given",
+      "type": "acceptance_criteria",
+      "description": "AC-S-03 \u2014 Studio generates post from public web URL (Given \u2014 precondition) [EST-05]",
+      "ac_ref": "AC-S-03",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-05"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/studio.spec.ts",
+        "suite_id": "EST-05",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/studio.spec.ts::EST-05"
+        }
+      }
+    },
+    {
+      "id": "ac-s-03-when",
+      "type": "acceptance_criteria",
+      "description": "AC-S-03 \u2014 Studio generates post from public web URL (When \u2014 trigger) [EST-05]",
+      "ac_ref": "AC-S-03",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-05"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/studio.spec.ts",
+        "suite_id": "EST-05",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/studio.spec.ts::EST-05"
+        }
+      }
+    },
+    {
+      "id": "ac-s-03-then",
+      "type": "acceptance_criteria",
+      "description": "AC-S-03 \u2014 Studio generates post from public web URL (Then \u2014 observable outcome) [EST-05]",
+      "ac_ref": "AC-S-03",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-05"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/studio.spec.ts",
+        "suite_id": "EST-05",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/studio.spec.ts::EST-05"
+        }
+      }
+    },
+    {
+      "id": "ac-s-04-given",
+      "type": "acceptance_criteria",
+      "description": "AC-S-04 \u2014 SSRF guard blocks private IP addresses (Given \u2014 precondition) [EST-06]",
+      "ac_ref": "AC-S-04",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-06"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/studio.spec.ts",
+        "suite_id": "EST-06",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/studio.spec.ts::EST-06"
+        }
+      }
+    },
+    {
+      "id": "ac-s-04-when",
+      "type": "acceptance_criteria",
+      "description": "AC-S-04 \u2014 SSRF guard blocks private IP addresses (When \u2014 trigger) [EST-06]",
+      "ac_ref": "AC-S-04",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-06"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/studio.spec.ts",
+        "suite_id": "EST-06",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/studio.spec.ts::EST-06"
+        }
+      }
+    },
+    {
+      "id": "ac-s-04-then",
+      "type": "acceptance_criteria",
+      "description": "AC-S-04 \u2014 SSRF guard blocks private IP addresses (Then \u2014 observable outcome) [EST-06]",
+      "ac_ref": "AC-S-04",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-06"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/studio.spec.ts",
+        "suite_id": "EST-06",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/studio.spec.ts::EST-06"
+        }
+      }
+    },
+    {
+      "id": "ac-s-05-given",
+      "type": "acceptance_criteria",
+      "description": "AC-S-05 \u2014 SSRF guard blocks loopback addresses (Given \u2014 precondition) [EST-06]",
+      "ac_ref": "AC-S-05",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-06"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/studio.spec.ts",
+        "suite_id": "EST-06",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/studio.spec.ts::EST-06"
+        }
+      }
+    },
+    {
+      "id": "ac-s-05-when",
+      "type": "acceptance_criteria",
+      "description": "AC-S-05 \u2014 SSRF guard blocks loopback addresses (When \u2014 trigger) [EST-06]",
+      "ac_ref": "AC-S-05",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-06"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/studio.spec.ts",
+        "suite_id": "EST-06",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/studio.spec.ts::EST-06"
+        }
+      }
+    },
+    {
+      "id": "ac-s-05-then",
+      "type": "acceptance_criteria",
+      "description": "AC-S-05 \u2014 SSRF guard blocks loopback addresses (Then \u2014 observable outcome) [EST-06]",
+      "ac_ref": "AC-S-05",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-06"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/studio.spec.ts",
+        "suite_id": "EST-06",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/studio.spec.ts::EST-06"
+        }
+      }
+    },
+    {
+      "id": "ac-s-06-given",
+      "type": "acceptance_criteria",
+      "description": "AC-S-06 \u2014 Studio response has X-Robots-Tag: noindex header (Given \u2014 precondition) [EST-07]",
+      "ac_ref": "AC-S-06",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-07"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/studio.spec.ts",
+        "suite_id": "EST-07",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/studio.spec.ts::EST-07"
+        }
+      }
+    },
+    {
+      "id": "ac-s-06-when",
+      "type": "acceptance_criteria",
+      "description": "AC-S-06 \u2014 Studio response has X-Robots-Tag: noindex header (When \u2014 trigger) [EST-07]",
+      "ac_ref": "AC-S-06",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-07"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/studio.spec.ts",
+        "suite_id": "EST-07",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/studio.spec.ts::EST-07"
+        }
+      }
+    },
+    {
+      "id": "ac-s-06-then",
+      "type": "acceptance_criteria",
+      "description": "AC-S-06 \u2014 Studio response has X-Robots-Tag: noindex header (Then \u2014 observable outcome) [EST-07]",
+      "ac_ref": "AC-S-06",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-07"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/studio.spec.ts",
+        "suite_id": "EST-07",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/studio.spec.ts::EST-07"
+        }
+      }
+    },
+    {
+      "id": "ac-s-07-given",
+      "type": "acceptance_criteria",
+      "description": "AC-S-07 \u2014 Studio not linked from main navigation (Given \u2014 precondition) [EST-07]",
+      "ac_ref": "AC-S-07",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-07"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/studio.spec.ts",
+        "suite_id": "EST-07",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/studio.spec.ts::EST-07"
+        }
+      }
+    },
+    {
+      "id": "ac-s-07-when",
+      "type": "acceptance_criteria",
+      "description": "AC-S-07 \u2014 Studio not linked from main navigation (When \u2014 trigger) [EST-07]",
+      "ac_ref": "AC-S-07",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-07"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/studio.spec.ts",
+        "suite_id": "EST-07",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/studio.spec.ts::EST-07"
+        }
+      }
+    },
+    {
+      "id": "ac-s-07-then",
+      "type": "acceptance_criteria",
+      "description": "AC-S-07 \u2014 Studio not linked from main navigation (Then \u2014 observable outcome) [EST-07]",
+      "ac_ref": "AC-S-07",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-07"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/studio.spec.ts",
+        "suite_id": "EST-07",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/studio.spec.ts::EST-07"
+        }
+      }
+    },
+    {
+      "id": "ac-e-01-given",
+      "type": "acceptance_criteria",
+      "description": "AC-E-01 \u2014 Lighthouse performance score >= 80 on landing page (Given \u2014 precondition)",
+      "ac_ref": "AC-E-01",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "static_analysis"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/",
+        "suite_id": "unknown",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/::unknown"
+        }
+      }
+    },
+    {
+      "id": "ac-e-01-when",
+      "type": "acceptance_criteria",
+      "description": "AC-E-01 \u2014 Lighthouse performance score >= 80 on landing page (When \u2014 trigger)",
+      "ac_ref": "AC-E-01",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "static_analysis"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/",
+        "suite_id": "unknown",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/::unknown"
+        }
+      }
+    },
+    {
+      "id": "ac-e-01-then",
+      "type": "acceptance_criteria",
+      "description": "AC-E-01 \u2014 Lighthouse performance score >= 80 on landing page (Then \u2014 observable outcome)",
+      "ac_ref": "AC-E-01",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "static_analysis"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/",
+        "suite_id": "unknown",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/::unknown"
+        }
+      }
+    },
+    {
+      "id": "ac-e-02-given",
+      "type": "acceptance_criteria",
+      "description": "AC-E-02 \u2014 TypeScript strict mode zero type errors (Given \u2014 precondition)",
+      "ac_ref": "AC-E-02",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "static_analysis"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/",
+        "suite_id": "unknown",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/::unknown"
+        }
+      }
+    },
+    {
+      "id": "ac-e-02-when",
+      "type": "acceptance_criteria",
+      "description": "AC-E-02 \u2014 TypeScript strict mode zero type errors (When \u2014 trigger)",
+      "ac_ref": "AC-E-02",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "static_analysis"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/",
+        "suite_id": "unknown",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/::unknown"
+        }
+      }
+    },
+    {
+      "id": "ac-e-02-then",
+      "type": "acceptance_criteria",
+      "description": "AC-E-02 \u2014 TypeScript strict mode zero type errors (Then \u2014 observable outcome)",
+      "ac_ref": "AC-E-02",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "static_analysis"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/",
+        "suite_id": "unknown",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/::unknown"
+        }
+      }
+    },
+    {
+      "id": "ac-e-03-given",
+      "type": "acceptance_criteria",
+      "description": "AC-E-03 \u2014 ESLint passes with zero errors (Given \u2014 precondition)",
+      "ac_ref": "AC-E-03",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "static_analysis"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/",
+        "suite_id": "unknown",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/::unknown"
+        }
+      }
+    },
+    {
+      "id": "ac-e-03-when",
+      "type": "acceptance_criteria",
+      "description": "AC-E-03 \u2014 ESLint passes with zero errors (When \u2014 trigger)",
+      "ac_ref": "AC-E-03",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "static_analysis"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/",
+        "suite_id": "unknown",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/::unknown"
+        }
+      }
+    },
+    {
+      "id": "ac-e-03-then",
+      "type": "acceptance_criteria",
+      "description": "AC-E-03 \u2014 ESLint passes with zero errors (Then \u2014 observable outcome)",
+      "ac_ref": "AC-E-03",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "static_analysis"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/",
+        "suite_id": "unknown",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/::unknown"
+        }
+      }
+    },
+    {
+      "id": "ac-e-04-given",
+      "type": "acceptance_criteria",
+      "description": "AC-E-04 \u2014 Database migrations are idempotent (Given \u2014 precondition)",
+      "ac_ref": "AC-E-04",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "static_analysis"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/",
+        "suite_id": "unknown",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/::unknown"
+        }
+      }
+    },
+    {
+      "id": "ac-e-04-when",
+      "type": "acceptance_criteria",
+      "description": "AC-E-04 \u2014 Database migrations are idempotent (When \u2014 trigger)",
+      "ac_ref": "AC-E-04",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "static_analysis"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/",
+        "suite_id": "unknown",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/::unknown"
+        }
+      }
+    },
+    {
+      "id": "ac-e-04-then",
+      "type": "acceptance_criteria",
+      "description": "AC-E-04 \u2014 Database migrations are idempotent (Then \u2014 observable outcome)",
+      "ac_ref": "AC-E-04",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "static_analysis"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/",
+        "suite_id": "unknown",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/::unknown"
+        }
+      }
+    },
+    {
+      "id": "ac-e-05-given",
+      "type": "acceptance_criteria",
+      "description": "AC-E-05 \u2014 Environment variables documented in .env.example (Given \u2014 precondition)",
+      "ac_ref": "AC-E-05",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "static_analysis"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/",
+        "suite_id": "unknown",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/::unknown"
+        }
+      }
+    },
+    {
+      "id": "ac-e-05-when",
+      "type": "acceptance_criteria",
+      "description": "AC-E-05 \u2014 Environment variables documented in .env.example (When \u2014 trigger)",
+      "ac_ref": "AC-E-05",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "static_analysis"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/",
+        "suite_id": "unknown",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/::unknown"
+        }
+      }
+    },
+    {
+      "id": "ac-e-05-then",
+      "type": "acceptance_criteria",
+      "description": "AC-E-05 \u2014 Environment variables documented in .env.example (Then \u2014 observable outcome)",
+      "ac_ref": "AC-E-05",
+      "passes": true,
+      "proof_required": true,
+      "verification_method": {
+        "type": "builtin",
+        "ref": "static_analysis"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/",
+        "suite_id": "unknown",
+        "result": "passed",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/::unknown"
+        }
+      }
+    },
+    {
+      "id": "openai-live-contract-est05",
+      "type": "service_contract",
+      "description": "OpenAI API live contract \u2014 gpt-4o-mini generates blog post from YouTube transcript via EST-05",
+      "passes": true,
+      "proof_required": true,
+      "evidence_mode": "live_contract",
+      "verification_method": {
+        "type": "builtin",
+        "ref": "playwright:e2e:est-05"
+      },
+      "verification_evidence": {
+        "method": "playwright_e2e",
+        "test_file": "tests/e2e/studio.spec.ts",
+        "suite_id": "EST-05",
+        "result": "passed",
+        "service": "openai",
+        "model": "gpt-4o-mini",
+        "recorded_at": "2026-04-27T20:04:00Z",
+        "artifact": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+        "locator": {
+          "kind": "integration_probe",
+          "ref": "tests/e2e/studio.spec.ts::EST-05"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "stage": "push",
+  "mode": "full",
+  "skills": [
+    {
+      "skill": "gbm-ci-cd",
+      "classification": "reference",
+      "selected": true,
+      "reason": "reference context available for push stage; load explicitly if consulted",
+      "selection_source": "signal"
+    },
+    {
+      "skill": "gbm-git-workflow",
+      "classification": "reference",
+      "selected": true,
+      "reason": "reference context available for push stage; load explicitly if consulted",
+      "selection_source": "signal"
+    },
+    {
+      "skill": "gbm-shipping-launch",
+      "classification": "reference",
+      "selected": true,
+      "reason": "reference context available for push stage; load explicitly if consulted",
+      "selection_source": "signal"
+    },
+    {
+      "skill": "gbm-comprehensive-review",
+      "classification": "reference",
+      "selected": true,
+      "reason": "reference context available for push stage; load explicitly if consulted",
+      "selection_source": "signal"
+    },
+    {
+      "skill": "gbm-security-review",
+      "classification": "reference",
+      "selected": true,
+      "reason": "reference context available for push stage; load explicitly if consulted",
+      "selection_source": "signal"
+    }
+  ]
+}

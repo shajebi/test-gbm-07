@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-04-28T06:38:31Z",
+  "feature": "vanguard-ai-website",
+  "scope_precision": "refined",
+  "enforcement_mode": "warn",
+  "overall_status": "pass",
+  "violations": [],
+  "scope_check": {
+    "status": "pass",
+    "files_checked": 56,
+    "violations": []
+  },
+  "constitution_check": {
+    "status": "pass",
+    "principles_total": 4,
+    "principles_addressed": 4,
+    "unreferenced": []
+  },
+  "cross_slice_check": {
+    "status": "skip",
+    "overlaps": []
+  }
+}

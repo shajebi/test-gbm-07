@@ -560,8 +560,8 @@ def build_result(feature_dir: Path) -> dict[str, object]:
             else:
                 missing_in.append("visual-regression-evidence")
 
-        status = "passed" if not missing_in else "failed"
-        if status == "failed":
+        status = "honored" if not missing_in else "violated"
+        if status == "violated":
             violations.append(f"{record.summary} missing from {', '.join(missing_in)}")
 
         checks.append(
@@ -589,8 +589,8 @@ def build_result(feature_dir: Path) -> dict[str, object]:
         if not any(_decision_touches_visual_verification(record) for record in records):
             feature_missing.append("locked-visual-verification-decision")
 
-        feature_status = "passed" if not feature_missing else "failed"
-        if feature_status == "failed":
+        feature_status = "honored" if not feature_missing else "violated"
+        if feature_status == "violated":
             violations.append(
                 "Feature artifacts require screenshot-comparison visual regression coverage but the locked decision/evidence chain does not preserve it"
             )

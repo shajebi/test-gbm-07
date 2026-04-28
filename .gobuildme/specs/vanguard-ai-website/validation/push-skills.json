@@ -1,0 +1,88 @@
+{
+  "command": "gbm.push",
+  "feature": "vanguard-ai-website",
+  "phase": "phase1",
+  "skills": [
+    {
+      "skill": "gbm-ci-cd",
+      "required": false,
+      "mode_policy": "reference",
+      "invocation_method": "Skipped",
+      "status": "not_needed",
+      "summary": "Reference skill consulted as context; no blocking actions required for push stage.",
+      "artifact_paths": [
+        ".gobuildme/specs/vanguard-ai-website/validation/push-checker.json"
+      ],
+      "timestamp": "2026-04-28T06:08:52Z",
+      "applicability": {
+        "decision": "not_applicable",
+        "reason": "Reference skill; push stage does not require invocation."
+      }
+    },
+    {
+      "skill": "gbm-comprehensive-review",
+      "required": false,
+      "mode_policy": "reference",
+      "invocation_method": "Skipped",
+      "status": "not_needed",
+      "summary": "Reference skill consulted as context; no blocking actions required for push stage.",
+      "artifact_paths": [
+        ".gobuildme/specs/vanguard-ai-website/validation/push-checker.json"
+      ],
+      "timestamp": "2026-04-28T06:08:53Z",
+      "applicability": {
+        "decision": "not_applicable",
+        "reason": "Reference skill; push stage does not require invocation."
+      }
+    },
+    {
+      "skill": "gbm-git-workflow",
+      "required": false,
+      "mode_policy": "reference",
+      "invocation_method": "Skipped",
+      "status": "not_needed",
+      "summary": "Reference skill consulted as context; no blocking actions required for push stage.",
+      "artifact_paths": [
+        ".gobuildme/specs/vanguard-ai-website/validation/push-checker.json"
+      ],
+      "timestamp": "2026-04-28T06:08:52Z",
+      "applicability": {
+        "decision": "not_applicable",
+        "reason": "Reference skill; push stage does not require invocation."
+      }
+    },
+    {
+      "skill": "gbm-security-review",
+      "required": false,
+      "mode_policy": "reference",
+      "invocation_method": "Skipped",
+      "status": "not_needed",
+      "summary": "Reference skill consulted as context; no blocking actions required for push stage.",
+      "artifact_paths": [
+        ".gobuildme/specs/vanguard-ai-website/validation/push-checker.json"
+      ],
+      "timestamp": "2026-04-28T06:08:53Z",
+      "applicability": {
+        "decision": "not_applicable",
+        "reason": "Reference skill; push stage does not require invocation."
+      }
+    },
+    {
+      "skill": "gbm-shipping-launch",
+      "required": false,
+      "mode_policy": "reference",
+      "invocation_method": "Skipped",
+      "status": "not_needed",
+      "summary": "Reference skill consulted as context; no blocking actions required for push stage.",
+      "artifact_paths": [
+        ".gobuildme/specs/vanguard-ai-website/validation/push-checker.json"
+      ],
+      "timestamp": "2026-04-28T06:08:53Z",
+      "applicability": {
+        "decision": "not_applicable",
+        "reason": "Reference skill; push stage does not require invocation."
+      }
+    }
+  ],
+  "updated_at": "2026-04-28T06:08:53Z"
+}

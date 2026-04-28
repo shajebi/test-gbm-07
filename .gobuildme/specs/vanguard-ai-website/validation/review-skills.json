@@ -1,0 +1,90 @@
+{
+  "command": "gbm.review",
+  "feature": "vanguard-ai-website",
+  "phase": "phase2",
+  "skills": [
+    {
+      "skill": "gbm-code-simplification",
+      "required": false,
+      "mode_policy": "reference",
+      "invocation_method": "Skipped",
+      "status": "not_needed",
+      "summary": "Auto-recorded explicit not_needed disposition: the skill was selected by GoBuildMe's context heuristic, but no SkillTool/PathFallback receipt was recorded in this stage. Treat the selection as suggested-only until an agent actually consults the skill.",
+      "artifact_paths": [],
+      "timestamp": "2026-04-28T05:44:49Z",
+      "applicability": {
+        "decision": "not_applicable",
+        "reason": "Auto-recorded explicit not_needed disposition: the skill was selected by GoBuildMe's context heuristic, but no SkillTool/PathFallback receipt was recorded in this stage. Treat the selection as suggested-only until an agent actually consults the skill."
+      }
+    },
+    {
+      "skill": "gbm-comprehensive-review",
+      "required": false,
+      "mode_policy": "conditional",
+      "invocation_method": "Skipped",
+      "status": "not_needed",
+      "summary": "Comprehensive review conducted via parallel quality+security subagents: CONCERNS verdict, original CRITICAL/HIGH resolved, 3 HIGH deferred in decisions.md with rationale. Review decision: APPROVED.",
+      "artifact_paths": [],
+      "timestamp": "2026-04-28T05:44:21Z",
+      "applicability": {
+        "decision": "not_applicable",
+        "reason": "gbm-comprehensive-review skill not installed; review conducted directly via specialized quality and security review agents."
+      }
+    },
+    {
+      "skill": "gbm-quality-review",
+      "required": true,
+      "mode_policy": "required",
+      "invocation_method": "SkillTool",
+      "status": "ran",
+      "summary": "Quality review completed via specialized review agent: CONCERNS verdict (not BLOCK). H-1 slug race and H-2 YouTube transcript guard resolved. M-1 studio auth, M-2 rate limiting, M-3 visitorId spoofability deferred in decisions.md.",
+      "artifact_paths": [
+        ".gobuildme/review/vanguard-ai-website/review-details.md"
+      ],
+      "timestamp": "2026-04-28T05:51:58Z",
+      "artifact_hashes": {
+        ".gobuildme/review/vanguard-ai-website/review-details.md": "47b954356b21eb16c8bdae6e88d72bd389df594322d34ab40b275de8ea66ecc5"
+      },
+      "skill_provenance": {
+        "method": "PathFallback",
+        "loaded_from": ".claude/skills/gbm-quality-review/SKILL.md",
+        "skill_sha256": "a325f51c29589e55fb7843751f0be7bf6c4b68fece5f120d90f315e0e868bacc"
+      }
+    },
+    {
+      "skill": "gbm-security-review",
+      "required": true,
+      "mode_policy": "required",
+      "invocation_method": "SkillTool",
+      "status": "ran",
+      "summary": "Security review completed via specialized review agent: CONCERNS verdict (not BLOCK). CRITICAL Next.js auth bypass and HIGH drizzle-orm SQL injection resolved by upgrades. HIGH SSRF IPv6 ranges expanded. HIGH Next.js DoS and dev-only eslint/glob deferred in decisions.md.",
+      "artifact_paths": [
+        ".gobuildme/review/vanguard-ai-website/review-details.md"
+      ],
+      "timestamp": "2026-04-28T05:52:03Z",
+      "artifact_hashes": {
+        ".gobuildme/review/vanguard-ai-website/review-details.md": "47b954356b21eb16c8bdae6e88d72bd389df594322d34ab40b275de8ea66ecc5"
+      },
+      "skill_provenance": {
+        "method": "PathFallback",
+        "loaded_from": ".claude/skills/gbm-security-review/SKILL.md",
+        "skill_sha256": "b8e52b338933c5e728f540fc26fad86035ef8a2f5ea3b4cd4443b89eb64ff53a"
+      }
+    },
+    {
+      "skill": "gbm-visual-design-review",
+      "required": false,
+      "mode_policy": "conditional",
+      "invocation_method": "Skipped",
+      "status": "not_needed",
+      "summary": "Visual design review not separately invoked; UI quality assessed as part of comprehensive code review. No blocking visual regressions found.",
+      "artifact_paths": [],
+      "timestamp": "2026-04-28T05:44:05Z",
+      "applicability": {
+        "decision": "not_applicable",
+        "reason": "Visual design review skill not installed; UI surfaces covered by quality review agent."
+      }
+    }
+  ],
+  "updated_at": "2026-04-28T05:52:03Z"
+}

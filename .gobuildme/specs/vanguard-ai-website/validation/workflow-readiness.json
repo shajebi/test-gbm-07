@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "scope_type": "feature",
+  "feature": "vanguard-ai-website",
+  "mode": "full",
+  "workflow_status": "blocked",
+  "current_stage": "architecture",
+  "controller_state": "ready_to_integrate",
+  "controller_details": {},
+  "active_run_id": "",
+  "last_trustworthy_completed_stage": "implement",
+  "last_trustworthy_completed_command": "/gbm.implement",
+  "blocking_stage": "architecture",
+  "recommended_next_command": "/gbm.architecture",
+  "contract_native": false,
+  "project_setup_status": "clean_pass",
+  "effective_persona": {
+    "driver": "fullstack_engineer",
+    "participants": [],
+    "enforcement": "enforced"
+  },
+  "stage_statuses": [
+    {
+      "stage": "setup",
+      "status": "clean_pass",
+      "source": ".gobuildme/validation/project-readiness.json"
+    },
+    {
+      "stage": "request",
+      "status": "clean_pass",
+      "source": "request.md"
+    },
+    {
+      "stage": "specify",
+      "status": "clean_pass",
+      "source": "validation/specify-checker.json",
+      "owning_command": "",
+      "warnings": [
+        "spec_hash_mismatch: spec.md content hash differs from stored hash \u2014 non-blocking"
+      ],
+      "blocking_reasons": [],
+      "remediation_command": "/gbm.specify"
+    },
+    {
+      "stage": "clarify",
+      "status": "not_applicable",
+      "source": "optional"
+    },
+    {
+      "stage": "plan",
+      "status": "clean_pass",
+      "source": "validation/plan-checker.json",
+      "remediation_command": "/gbm.plan"
+    },
+    {
+      "stage": "tasks",
+      "status": "pass_with_warnings",
+      "source": "validation/tasks-checker.json",
+      "owning_command": "/gbm.tasks",
+      "warnings": [
+        {
+          "code": "command_exit_nonzero_but_artifacts_valid",
+          "message": "/gbm.tasks exited non-successfully, but canonical artifact validation passed"
+        }
+      ],
+      "blocking_reasons": [],
+      "remediation_command": "/gbm.tasks"
+    },
+    {
+      "stage": "analyze",
+      "status": "pass_with_warnings",
+      "source": "validation/analyze-checker.json",
+      "owning_command": "/gbm.analyze",
+      "warnings": [
+        {
+          "code": "command_exit_nonzero_but_artifacts_valid",
+          "message": "/gbm.analyze exited non-successfully, but canonical artifact validation passed"
+        }
+      ],
+      "blocking_reasons": [],
+      "remediation_command": "/gbm.analyze"
+    },
+    {
+      "stage": "implement",
+      "status": "clean_pass",
+      "source": "validation/implement-checker.json",
+      "warnings": [],
+      "remediation_command": "/gbm.implement",
+      "truth_source": "gobuildme_cli.core.late_stage_truth",
+      "effective_action": "continue",
+      "owner_command": "/gbm.implement"
+    },
+    {
+      "stage": "architecture",
+      "status": "blocked",
+      "source": "validation/architecture-checker.json",
+      "blocking_reasons": [
+        {
+          "code": "error",
+          "message": "/gbm.architecture must generate feature or project architecture markdown under .gobuildme/docs/technical/architecture/"
+        }
+      ],
+      "remediation_command": "/gbm.architecture"
+    },
+    {
+      "stage": "verify",
+      "status": "not_applicable",
+      "source": "out_of_sequence",
+      "warnings": [
+        {
+          "code": "verify_out_of_sequence",
+          "message": "verify evidence exists, but an earlier workflow stage is still incomplete or blocked; excluding it from trustworthy progression"
+        }
+      ],
+      "remediation_command": "/gbm.verify",
+      "truth_source": "gobuildme_cli.core.late_stage_truth",
+      "effective_action": "warn",
+      "owner_command": "/gbm.verify",
+      "blocking_reasons": []
+    },
+    {
+      "stage": "review",
+      "status": "not_applicable",
+      "source": "out_of_sequence",
+      "warnings": [
+        {
+          "code": "review_out_of_sequence",
+          "message": "review evidence exists, but an earlier workflow stage is still incomplete or blocked; excluding it from trustworthy progression"
+        }
+      ],
+      "remediation_command": "/gbm.review",
+      "truth_source": "gobuildme_cli.core.late_stage_truth",
+      "effective_action": "warn",
+      "owner_command": "/gbm.review",
+      "blocking_reasons": []
+    },
+    {
+      "stage": "push",
+      "status": "not_applicable",
+      "source": "out_of_sequence",
+      "warnings": [
+        {
+          "code": "push_out_of_sequence",
+          "message": "push evidence exists, but an earlier workflow stage is still incomplete or blocked; excluding it from trustworthy progression"
+        }
+      ],
+      "remediation_command": "/gbm.push",
+      "truth_source": "gobuildme_cli.core.late_stage_truth",
+      "effective_action": "warn",
+      "owner_command": "/gbm.push",
+      "blocking_reasons": []
+    }
+  ],
+  "blocking_reasons": [
+    {
+      "code": "error",
+      "message": "/gbm.architecture must generate feature or project architecture markdown under .gobuildme/docs/technical/architecture/"
+    }
+  ],
+  "warnings": [
+    {
+      "code": "command_exit_nonzero_but_artifacts_valid",
+      "message": "/gbm.tasks exited non-successfully, but canonical artifact validation passed"
+    },
+    {
+      "code": "command_exit_nonzero_but_artifacts_valid",
+      "message": "/gbm.analyze exited non-successfully, but canonical artifact validation passed"
+    },
+    {
+      "code": "verify_out_of_sequence",
+      "message": "verify evidence exists, but an earlier workflow stage is still incomplete or blocked; excluding it from trustworthy progression"
+    },
+    {
+      "code": "review_out_of_sequence",
+      "message": "review evidence exists, but an earlier workflow stage is still incomplete or blocked; excluding it from trustworthy progression"
+    },
+    {
+      "code": "push_out_of_sequence",
+      "message": "push evidence exists, but an earlier workflow stage is still incomplete or blocked; excluding it from trustworthy progression"
+    }
+  ],
+  "targeting_status": {
+    "target_map_present": true,
+    "effective_context_present": true,
+    "deployment_mode": "single",
+    "execution_target_count": 1,
+    "targeting_parity_ok": true,
+    "status": "clean_pass",
+    "blocking_reasons": [],
+    "remediation_command": "",
+    "blocking_stage": ""
+  },
+  "generated_at": "2026-04-28T06:40:35.276366+00:00",
+  "source_artifacts": [
+    ".gobuildme/validation/project-readiness.json",
+    "validation/stage-contract-marker.json",
+    "verification/resume-state.json",
+    "validation/latest-runs.json"
+  ]
+}

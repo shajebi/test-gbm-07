@@ -1,0 +1,66 @@
+{
+  "stage": "verify",
+  "mode": "full",
+  "skills": [
+    {
+      "skill": "gbm-browser-testing",
+      "classification": "conditional",
+      "selected": true,
+      "reason": "signal 'browser_tests' fired",
+      "selection_source": "signal",
+      "signal": "browser_tests"
+    },
+    {
+      "skill": "gbm-performance-optimization",
+      "classification": "conditional",
+      "selected": true,
+      "reason": "signal 'performance_requirements' fired",
+      "selection_source": "signal",
+      "signal": "performance_requirements"
+    },
+    {
+      "skill": "gbm-e2e-verification",
+      "classification": "always",
+      "selected": true,
+      "reason": "always-active at verify stage",
+      "selection_source": "signal"
+    },
+    {
+      "skill": "gbm-proof-of-truth",
+      "classification": "always",
+      "selected": true,
+      "reason": "always-active at verify stage",
+      "selection_source": "signal"
+    },
+    {
+      "skill": "gbm-verification-matrix",
+      "classification": "always",
+      "selected": true,
+      "reason": "always-active at verify stage",
+      "selection_source": "signal"
+    },
+    {
+      "skill": "gbm-constitution-compliance",
+      "classification": "reference",
+      "selected": true,
+      "reason": "reference context for verify stage constitution checks",
+      "selection_source": "signal"
+    },
+    {
+      "skill": "gbm-locked-decisions-review",
+      "classification": "conditional",
+      "selected": true,
+      "reason": "signal 'locked_decisions_present' fired",
+      "selection_source": "signal",
+      "signal": "locked_decisions_present"
+    },
+    {
+      "skill": "gbm-live-contract-verification",
+      "classification": "conditional",
+      "selected": true,
+      "reason": "signal 'external_service_openai' fired",
+      "selection_source": "signal",
+      "signal": "external_service_openai"
+    }
+  ]
+}

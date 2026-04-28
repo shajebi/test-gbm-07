@@ -1,0 +1,36 @@
+{
+  "stage": "review",
+  "mode": "full",
+  "skills": [
+    {
+      "skill": "gbm-code-simplification",
+      "classification": "reference",
+      "selected": true,
+      "reason": "reference context available for review stage; load explicitly if consulted",
+      "selection_source": "signal"
+    },
+    {
+      "skill": "gbm-visual-design-review",
+      "classification": "conditional",
+      "selected": true,
+      "reason": "signal 'ui_files' fired",
+      "selection_source": "signal",
+      "signal": "ui_files"
+    },
+    {
+      "skill": "gbm-comprehensive-review",
+      "classification": "conditional",
+      "selected": true,
+      "reason": "signal 'comprehensive_review_available' fired",
+      "selection_source": "signal",
+      "signal": "comprehensive_review_available"
+    },
+    {
+      "skill": "gbm-codex-review",
+      "classification": "conditional",
+      "selected": false,
+      "reason": "signal 'codex_review_enabled' not detected",
+      "selection_source": "signal"
+    }
+  ]
+}

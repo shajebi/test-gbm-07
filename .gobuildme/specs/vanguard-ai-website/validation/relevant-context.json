@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "feature": "vanguard-ai-website",
+  "generated_by": "/gbm.plan",
+  "generated_at": "2026-04-27T18:28:55Z",
+  "inputs": {
+    "constitution_sha256": "1e2991844c7ebfec5ae1c05e24885fce7c21de953378f363b6f1e59c154fdd81",
+    "retrieval_scope": {
+      "memory_namespaces": [
+        "project:test-gbm-07",
+        "repo:test-gbm-07"
+      ]
+    },
+    "deployment_mode": "single",
+    "target_map_ref": "/Users/shajebi/Code/personal/test-gbm-07/.gobuildme/specs/vanguard-ai-website/target-map.json",
+    "effective_context_ref": "/Users/shajebi/Code/personal/test-gbm-07/.gobuildme/specs/vanguard-ai-website/effective-context.json",
+    "execution_set": [
+      "repo:test-gbm-07"
+    ]
+  },
+  "constitution_clauses": [],
+  "policy_rules": [],
+  "lessons": [],
+  "memory_items": []
+}
