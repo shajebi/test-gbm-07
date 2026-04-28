@@ -5,11 +5,11 @@
     "lint": "not_applicable",
     "type_check": "not_applicable",
     "build": "not_applicable",
-    "scope_validation": "passed"
+    "scope_validation": "failed"
   },
   "spec_validate": "passed",
   "spec_consistency": "skipped",
-  "architecture_freshness": "CURRENT:1:NONSTANDARD_LAYOUT",
+  "architecture_freshness": "CURRENT:5",
   "constitution_clause_status": "passed",
   "constitution_clause_counts": {
     "passed": 4,
@@ -40,8 +40,8 @@
   "ai_slop_status": "passed",
   "oss_licensing_status": "warn",
   "loc_constraints_status": "not_applicable",
-  "verify_findings_status": "warnings",
-  "governance_status": "passed",
+  "verify_findings_status": "blocking",
+  "governance_status": "failed",
   "manual_items_auto_passed": false,
   "blockers": [],
   "evidence": {
@@ -75,14 +75,14 @@
   },
   "command": "gbm.verify",
   "feature": "vanguard-ai-website",
-  "timestamp": "2026-04-28T05:43:49Z",
+  "timestamp": "2026-04-28T06:15:12Z",
   "git": {
-    "head_commit": "182b8ae8dab38bb2c208cc8203cafc20250f664c"
+    "head_commit": "91cac04e89043537d0f5087c061a6458106d726b"
   },
-  "phase_outcome": "pass_with_warnings",
-  "status": "passed",
+  "phase_outcome": "blocked",
+  "status": "failed",
   "truth_source": "gobuildme_cli.core.late_stage_truth",
-  "effective_action": "warn",
+  "effective_action": "block",
   "owner_command": "gbm.verify",
   "inputs": {
     "implement_checker_sha256": "760dfb4e7a50a9872cc6d46bb98801f9a5f464b9d1c28d5f226844aed3cd127b",
@@ -95,7 +95,7 @@
     "scope_sha256": "376abedde3a8183ed820427c8806698f1e840e099065d1a26c7c9c6adb73c3ab"
   },
   "provenance_metadata": {
-    "generated_at": "2026-04-28T05:43:49Z",
+    "generated_at": "2026-04-28T06:15:12Z",
     "writer": "gobuildme_cli.core.checker_writers"
   }
 }

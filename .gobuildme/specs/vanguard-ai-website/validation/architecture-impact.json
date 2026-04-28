@@ -1,7 +1,0 @@
-{
-  "freshness_precheck": "UNKNOWN",
-  "documentation_action": "pending_post_implement_refresh",
-  "documentation_paths": [],
-  "rationale": "Greenfield project: no prior architecture docs exist. Full /gbm.architecture refresh required after implement to document the established Next.js App Router + Drizzle + Postgres + OpenAI architecture.",
-  "detected_at": "2026-04-27T20:00:00Z"
-}

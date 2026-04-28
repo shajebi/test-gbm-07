@@ -1,14 +1,46 @@
 {
-  "timestamp": "2026-04-28T05:43:10Z",
+  "timestamp": "2026-04-28T06:14:54Z",
   "feature": "vanguard-ai-website",
   "scope_precision": "refined",
   "enforcement_mode": "warn",
-  "overall_status": "pass",
-  "violations": [],
+  "overall_status": "fail",
+  "violations": [
+    {
+      "type": "scope",
+      "detail": ".docs/implementations/vanguard-ai-website/implementation-summary.md"
+    },
+    {
+      "type": "scope",
+      "detail": ".gobuildme/lessons/candidates.jsonl"
+    },
+    {
+      "type": "scope",
+      "detail": ".gobuildme/scripts/validate-locked-decisions.py"
+    },
+    {
+      "type": "scope",
+      "detail": "lib/db/migrations/meta/0000_snapshot.json"
+    },
+    {
+      "type": "scope",
+      "detail": "lib/db/migrations/meta/_journal.json"
+    },
+    {
+      "type": "scope",
+      "detail": "middleware.ts"
+    }
+  ],
   "scope_check": {
-    "status": "pass",
-    "files_checked": 49,
-    "violations": []
+    "status": "fail",
+    "files_checked": 56,
+    "violations": [
+      ".docs/implementations/vanguard-ai-website/implementation-summary.md",
+      ".gobuildme/lessons/candidates.jsonl",
+      ".gobuildme/scripts/validate-locked-decisions.py",
+      "lib/db/migrations/meta/0000_snapshot.json",
+      "lib/db/migrations/meta/_journal.json",
+      "middleware.ts"
+    ]
   },
   "constitution_check": {
     "status": "pass",

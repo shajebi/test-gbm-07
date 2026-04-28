@@ -2,9 +2,9 @@
   "schema_version": 1,
   "command": "/gbm.verify",
   "feature": "vanguard-ai-website",
-  "timestamp": "2026-04-28T05:43:11Z",
+  "timestamp": "2026-04-28T06:14:54Z",
   "git": {
-    "head_commit": "182b8ae8dab38bb2c208cc8203cafc20250f664c"
+    "head_commit": "91cac04e89043537d0f5087c061a6458106d726b"
   },
   "constitution_sha256": "1e2991844c7ebfec5ae1c05e24885fce7c21de953378f363b6f1e59c154fdd81",
   "clause_artifact_sha256": "6708c0f36a6fd5045b0321d6c7e52baba3665c0cd0f19951fdfe4ca0db17e7a8",

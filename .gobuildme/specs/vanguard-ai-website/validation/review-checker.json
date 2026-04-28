@@ -1,15 +1,15 @@
 {
   "command": "gbm.review",
   "status": "completed",
-  "phase_outcome": "pass_with_warnings",
+  "phase_outcome": "blocked",
   "git": {
-    "head_commit": "182b8ae8dab38bb2c208cc8203cafc20250f664c"
+    "head_commit": "91cac04e89043537d0f5087c061a6458106d726b"
   },
   "inputs": {
-    "tests_checker_sha256": "f1efbae660508f6960c8b072c7085e838cf1f484e2a5acd2d75b10c15d71b62f",
+    "tests_checker_sha256": "cc1af3359aa3f7aea8fa935660b6ee75a2cb49c8362cf382ba309881945dcad3",
     "spec_sha256": "0e103dfe748bf405bc893812f2c79a9d1770f51f6aad5e659fc55fe0a180cbff",
     "verification_matrix_sha256": "8d49afa2acc7c6d79b26ab51149e21d365f532e583827fc080053a10f9c33f89",
-    "review_summary_inputs_sha256": "6f76ec0088729513b9e380f9d1c7432336a1a98cef1acbe5fe4e4738dcf20fab"
+    "review_summary_inputs_sha256": "4f9571931ccb60eba7708ca325b9ad64f33f8e3d3557902f3e75957eb7ed518e"
   },
   "review_decision": "APPROVED",
   "constitution_clause_status": "passed",
@@ -42,9 +42,9 @@
   "ai_slop_status": "passed",
   "oss_licensing_status": "warn",
   "loc_constraints_status": "not_applicable",
-  "verify_findings_status": "warnings",
-  "governance_status": "passed",
-  "architecture_freshness": "CURRENT:1:NONSTANDARD_LAYOUT",
+  "verify_findings_status": "blocking",
+  "governance_status": "failed",
+  "architecture_freshness": "CURRENT:5",
   "spec_consistency": "not_applicable",
   "spec_validate": "pass",
   "comprehensive_review_available": false,
@@ -61,13 +61,13 @@
     ]
   },
   "truth_source": "gobuildme_cli.core.late_stage_truth",
-  "effective_action": "warn",
+  "effective_action": "block",
   "owner_command": "gbm.review",
   "semantic_inputs": {
-    "tests_checker_sha256": "f1efbae660508f6960c8b072c7085e838cf1f484e2a5acd2d75b10c15d71b62f",
+    "tests_checker_sha256": "cc1af3359aa3f7aea8fa935660b6ee75a2cb49c8362cf382ba309881945dcad3",
     "spec_sha256": "0e103dfe748bf405bc893812f2c79a9d1770f51f6aad5e659fc55fe0a180cbff",
     "verification_matrix_sha256": "8d49afa2acc7c6d79b26ab51149e21d365f532e583827fc080053a10f9c33f89",
-    "review_summary_inputs_sha256": "6f76ec0088729513b9e380f9d1c7432336a1a98cef1acbe5fe4e4738dcf20fab"
+    "review_summary_inputs_sha256": "4f9571931ccb60eba7708ca325b9ad64f33f8e3d3557902f3e75957eb7ed518e"
   },
   "provenance_metadata": {
     "generated_at": "",
