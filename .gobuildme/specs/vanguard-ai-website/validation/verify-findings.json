@@ -1,27 +1,16 @@
 {
   "command": "/gbm.verify",
   "feature": "vanguard-ai-website",
-  "timestamp": "2026-04-28T06:14:55Z",
+  "timestamp": "2026-04-28T06:35:01Z",
   "git": {
-    "head_commit": "91cac04e89043537d0f5087c061a6458106d726b"
+    "head_commit": "afd9abf37f57f72de844ff35ce0c8f345094bcea"
   },
-  "status": "blocking",
+  "status": "warnings",
   "counts": {
-    "blocking": 1,
+    "blocking": 0,
     "warnings": 1
   },
   "findings": [
-    {
-      "severity": "HIGH",
-      "category": "SCOPE",
-      "summary": "Scope validation reported refined-scope violations.",
-      "blocking": true,
-      "recommended_next_step": "/gbm.implement",
-      "origin": "deterministic",
-      "evidence": [
-        "validation/scope-validation.json"
-      ]
-    },
     {
       "severity": "MEDIUM",
       "category": "OSS",

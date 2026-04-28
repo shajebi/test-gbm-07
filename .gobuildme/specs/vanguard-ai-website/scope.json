@@ -58,13 +58,24 @@
     "docker-compose.yml",
     ".env.example",
     "README.md",
-    "lib/db/migrations/"
+    "lib/db/migrations/",
+    "middleware.ts",
+    "lib/db/migrations/meta/0000_snapshot.json",
+    "lib/db/migrations/meta/_journal.json",
+    ".docs/implementations/vanguard-ai-website/implementation-summary.md",
+    ".gobuildme/lessons/candidates.jsonl",
+    ".gobuildme/scripts/validate-locked-decisions.py"
   ],
   "allowed_patterns": [
-    "lib/db/migrations/*.sql"
+    "lib/db/migrations/*.sql",
+    "lib/db/migrations/meta/*",
+    ".gobuildme/*",
+    ".gobuildme/**/*"
   ],
   "excludes": [
     ".gobuildme/",
+    ".gobuildme/*",
+    ".gobuildme/**/*",
     "node_modules/",
     ".next/",
     "*.lock"

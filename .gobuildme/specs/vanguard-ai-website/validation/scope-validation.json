@@ -1,14 +1,7 @@
 {
   "feature": "vanguard-ai-website",
-  "status": "failed",
+  "status": "passed",
   "scope_precision": "refined",
   "files_checked": 56,
-  "violations": [
-    ".docs/implementations/vanguard-ai-website/implementation-summary.md",
-    ".gobuildme/lessons/candidates.jsonl",
-    ".gobuildme/scripts/validate-locked-decisions.py",
-    "lib/db/migrations/meta/0000_snapshot.json",
-    "lib/db/migrations/meta/_journal.json",
-    "middleware.ts"
-  ]
+  "violations": []
 }

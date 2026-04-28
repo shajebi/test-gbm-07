@@ -4,7 +4,7 @@
   "applicable": true,
   "feature": "vanguard-ai-website",
   "git": {
-    "head_commit": "91cac04e89043537d0f5087c061a6458106d726b"
+    "head_commit": "afd9abf37f57f72de844ff35ce0c8f345094bcea"
   },
   "declared_from": {
     "path": "plan.md",
@@ -44,8 +44,8 @@
       "execution": {
         "command": "npx playwright test tests/e2e/landing.spec.ts -g \"EST-01\"",
         "exit_code": 0,
-        "started_at": "2026-04-28T06:14:15Z",
-        "ended_at": "2026-04-28T06:14:18Z",
+        "started_at": "2026-04-28T06:34:19Z",
+        "ended_at": "2026-04-28T06:34:22Z",
         "cwd": "/Users/shajebi/Code/personal/test-gbm-07"
       },
       "source_artifact": "validation/end-state-verification.json"
@@ -83,8 +83,8 @@
       "execution": {
         "command": "npx playwright test tests/e2e/landing.spec.ts -g \"EST-02\"",
         "exit_code": 0,
-        "started_at": "2026-04-28T06:14:18Z",
-        "ended_at": "2026-04-28T06:14:20Z",
+        "started_at": "2026-04-28T06:34:22Z",
+        "ended_at": "2026-04-28T06:34:24Z",
         "cwd": "/Users/shajebi/Code/personal/test-gbm-07"
       },
       "source_artifact": "validation/end-state-verification.json"
@@ -148,8 +148,8 @@
       "execution": {
         "command": "npx playwright test tests/e2e/blog.spec.ts -g \"EST-03\"",
         "exit_code": 0,
-        "started_at": "2026-04-28T06:14:20Z",
-        "ended_at": "2026-04-28T06:14:24Z",
+        "started_at": "2026-04-28T06:34:24Z",
+        "ended_at": "2026-04-28T06:34:27Z",
         "cwd": "/Users/shajebi/Code/personal/test-gbm-07"
       },
       "source_artifact": "validation/end-state-verification.json"
@@ -194,8 +194,8 @@
       "execution": {
         "command": "npx playwright test tests/e2e/blog.spec.ts -g \"EST-04\"",
         "exit_code": 0,
-        "started_at": "2026-04-28T06:14:24Z",
-        "ended_at": "2026-04-28T06:14:26Z",
+        "started_at": "2026-04-28T06:34:27Z",
+        "ended_at": "2026-04-28T06:34:29Z",
         "cwd": "/Users/shajebi/Code/personal/test-gbm-07"
       },
       "source_artifact": "validation/end-state-verification.json"
@@ -235,8 +235,8 @@
       "execution": {
         "command": "npx playwright test tests/e2e/studio.spec.ts -g \"EST-05\"",
         "exit_code": 0,
-        "started_at": "2026-04-28T06:14:26Z",
-        "ended_at": "2026-04-28T06:14:41Z",
+        "started_at": "2026-04-28T06:34:29Z",
+        "ended_at": "2026-04-28T06:34:47Z",
         "cwd": "/Users/shajebi/Code/personal/test-gbm-07"
       },
       "source_artifact": "validation/end-state-verification.json"
@@ -274,8 +274,8 @@
       "execution": {
         "command": "npx playwright test tests/e2e/studio.spec.ts -g \"EST-06\"",
         "exit_code": 0,
-        "started_at": "2026-04-28T06:14:41Z",
-        "ended_at": "2026-04-28T06:14:43Z",
+        "started_at": "2026-04-28T06:34:47Z",
+        "ended_at": "2026-04-28T06:34:50Z",
         "cwd": "/Users/shajebi/Code/personal/test-gbm-07"
       },
       "source_artifact": "validation/end-state-verification.json"
@@ -313,8 +313,8 @@
       "execution": {
         "command": "npx playwright test tests/e2e/studio.spec.ts -g \"EST-07\"",
         "exit_code": 0,
-        "started_at": "2026-04-28T06:14:43Z",
-        "ended_at": "2026-04-28T06:14:45Z",
+        "started_at": "2026-04-28T06:34:50Z",
+        "ended_at": "2026-04-28T06:34:51Z",
         "cwd": "/Users/shajebi/Code/personal/test-gbm-07"
       },
       "source_artifact": "validation/end-state-verification.json"
@@ -359,8 +359,8 @@
       "execution": {
         "command": "npx playwright test tests/e2e/blog.spec.ts -g \"EST-08\"",
         "exit_code": 0,
-        "started_at": "2026-04-28T06:14:45Z",
-        "ended_at": "2026-04-28T06:14:46Z",
+        "started_at": "2026-04-28T06:34:51Z",
+        "ended_at": "2026-04-28T06:34:53Z",
         "cwd": "/Users/shajebi/Code/personal/test-gbm-07"
       },
       "source_artifact": "validation/end-state-verification.json"

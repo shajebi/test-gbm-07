@@ -4,7 +4,7 @@
   "feature": "vanguard-ai-website",
   "mode": "full",
   "workflow_status": "blocked",
-  "current_stage": "analyze",
+  "current_stage": "implement",
   "controller_state": "blocked",
   "controller_details": {
     "blocker_count": 3,
@@ -15,10 +15,10 @@
     ]
   },
   "active_run_id": "",
-  "last_trustworthy_completed_stage": "tasks",
-  "last_trustworthy_completed_command": "/gbm.tasks",
-  "blocking_stage": "analyze",
-  "recommended_next_command": "/gbm.analyze",
+  "last_trustworthy_completed_stage": "analyze",
+  "last_trustworthy_completed_command": "/gbm.analyze",
+  "blocking_stage": "implement",
+  "recommended_next_command": "/gbm.implement",
   "contract_native": false,
   "project_setup_status": "clean_pass",
   "effective_persona": {
@@ -75,7 +75,7 @@
     },
     {
       "stage": "analyze",
-      "status": "blocked",
+      "status": "pass_with_warnings",
       "source": "validation/analyze-checker.json",
       "owning_command": "/gbm.analyze",
       "warnings": [
@@ -84,33 +84,23 @@
           "message": "/gbm.analyze exited non-successfully, but canonical artifact validation passed"
         }
       ],
-      "blocking_reasons": [
-        {
-          "code": "error",
-          "message": "slice-consistency-report.json overall_status is fail after /gbm.analyze"
-        },
-        {
-          "code": "error",
-          "message": "slice-consistency-report.json scope_check.status is fail after /gbm.analyze"
-        }
-      ],
+      "blocking_reasons": [],
       "remediation_command": "/gbm.analyze"
     },
     {
       "stage": "implement",
-      "status": "not_applicable",
-      "source": "out_of_sequence",
-      "blocking_reasons": [],
+      "status": "blocked",
+      "source": "validation/implement-checker.json",
+      "blocking_reasons": [
+        {
+          "code": "error",
+          "message": "git working tree still has non-managed implementation changes after /gbm.implement"
+        }
+      ],
       "remediation_command": "/gbm.implement",
       "truth_source": "gobuildme_cli.core.late_stage_truth",
       "effective_action": "block",
-      "owner_command": "/gbm.implement",
-      "warnings": [
-        {
-          "code": "implement_out_of_sequence",
-          "message": "implement evidence exists, but an earlier workflow stage is still incomplete or blocked; excluding it from trustworthy progression"
-        }
-      ]
+      "owner_command": "/gbm.implement"
     },
     {
       "stage": "architecture",
@@ -129,40 +119,40 @@
       "stage": "verify",
       "status": "not_applicable",
       "source": "out_of_sequence",
-      "blocking_reasons": [],
-      "remediation_command": "/gbm.verify",
-      "truth_source": "gobuildme_cli.core.late_stage_truth",
-      "effective_action": "block",
-      "owner_command": "/gbm.verify",
       "warnings": [
         {
           "code": "verify_out_of_sequence",
           "message": "verify evidence exists, but an earlier workflow stage is still incomplete or blocked; excluding it from trustworthy progression"
         }
-      ]
+      ],
+      "remediation_command": "/gbm.verify",
+      "truth_source": "gobuildme_cli.core.late_stage_truth",
+      "effective_action": "warn",
+      "owner_command": "/gbm.verify",
+      "blocking_reasons": []
     },
     {
       "stage": "review",
       "status": "not_applicable",
       "source": "out_of_sequence",
-      "blocking_reasons": [],
-      "remediation_command": "/gbm.review",
-      "truth_source": "gobuildme_cli.core.late_stage_truth",
-      "effective_action": "block",
-      "owner_command": "/gbm.review",
       "warnings": [
         {
           "code": "review_out_of_sequence",
           "message": "review evidence exists, but an earlier workflow stage is still incomplete or blocked; excluding it from trustworthy progression"
         }
-      ]
+      ],
+      "remediation_command": "/gbm.review",
+      "truth_source": "gobuildme_cli.core.late_stage_truth",
+      "effective_action": "warn",
+      "owner_command": "/gbm.review",
+      "blocking_reasons": []
     },
     {
       "stage": "push",
       "status": "not_applicable",
       "source": "out_of_sequence",
       "blocking_reasons": [],
-      "remediation_command": "/gbm.review",
+      "remediation_command": "/gbm.push",
       "truth_source": "gobuildme_cli.core.late_stage_truth",
       "effective_action": "block",
       "owner_command": "/gbm.push",
@@ -177,11 +167,7 @@
   "blocking_reasons": [
     {
       "code": "error",
-      "message": "slice-consistency-report.json overall_status is fail after /gbm.analyze"
-    },
-    {
-      "code": "error",
-      "message": "slice-consistency-report.json scope_check.status is fail after /gbm.analyze"
+      "message": "git working tree still has non-managed implementation changes after /gbm.implement"
     }
   ],
   "warnings": [
@@ -192,10 +178,6 @@
     {
       "code": "command_exit_nonzero_but_artifacts_valid",
       "message": "/gbm.analyze exited non-successfully, but canonical artifact validation passed"
-    },
-    {
-      "code": "implement_out_of_sequence",
-      "message": "implement evidence exists, but an earlier workflow stage is still incomplete or blocked; excluding it from trustworthy progression"
     },
     {
       "code": "architecture_out_of_sequence",
@@ -225,7 +207,7 @@
     "remediation_command": "",
     "blocking_stage": ""
   },
-  "generated_at": "2026-04-28T06:17:23.604618+00:00",
+  "generated_at": "2026-04-28T06:36:30.114091+00:00",
   "source_artifacts": [
     ".gobuildme/validation/project-readiness.json",
     "validation/stage-contract-marker.json",

@@ -1,0 +1,13 @@
+{
+  "feature": "vanguard-ai-website",
+  "timestamp": "2026-04-28T06:34:12Z",
+  "git": {
+    "head_commit": "afd9abf37f57f72de844ff35ce0c8f345094bcea"
+  },
+  "impact": "detected",
+  "freshness_precheck": "UNKNOWN",
+  "documentation_action": "pending_post_implement_refresh",
+  "documentation_paths": [],
+  "surfaces": [],
+  "notes": ""
+}
