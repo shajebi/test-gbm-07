@@ -3,7 +3,7 @@
   "proof_semantics_version": 2,
   "fresh_execution_required": true,
   "git": {
-    "head_commit": "afd9abf37f57f72de844ff35ce0c8f345094bcea"
+    "head_commit": "940713303a12e1286da10a5c901052679af27eec"
   },
   "plan_sha256": "84592870a31c4670201d1b63c85d86c9451b019df6485b9ee3194a8b04138b27",
   "declared_from": {
@@ -34,8 +34,8 @@
       "execution": {
         "command": "npx playwright test tests/e2e/landing.spec.ts -g \"EST-01\"",
         "exit_code": 0,
-        "started_at": "2026-04-28T06:34:19Z",
-        "ended_at": "2026-04-28T06:34:22Z",
+        "started_at": "2026-04-28T06:37:50Z",
+        "ended_at": "2026-04-28T06:37:55Z",
         "cwd": "/Users/shajebi/Code/personal/test-gbm-07"
       },
       "surface_paths": [
@@ -73,8 +73,8 @@
       "execution": {
         "command": "npx playwright test tests/e2e/landing.spec.ts -g \"EST-02\"",
         "exit_code": 0,
-        "started_at": "2026-04-28T06:34:22Z",
-        "ended_at": "2026-04-28T06:34:24Z",
+        "started_at": "2026-04-28T06:37:55Z",
+        "ended_at": "2026-04-28T06:37:56Z",
         "cwd": "/Users/shajebi/Code/personal/test-gbm-07"
       },
       "surface_paths": [
@@ -112,8 +112,8 @@
       "execution": {
         "command": "npx playwright test tests/e2e/blog.spec.ts -g \"EST-03\"",
         "exit_code": 0,
-        "started_at": "2026-04-28T06:34:24Z",
-        "ended_at": "2026-04-28T06:34:27Z",
+        "started_at": "2026-04-28T06:37:56Z",
+        "ended_at": "2026-04-28T06:38:00Z",
         "cwd": "/Users/shajebi/Code/personal/test-gbm-07"
       },
       "surface_paths": [
@@ -177,8 +177,8 @@
       "execution": {
         "command": "npx playwright test tests/e2e/blog.spec.ts -g \"EST-04\"",
         "exit_code": 0,
-        "started_at": "2026-04-28T06:34:27Z",
-        "ended_at": "2026-04-28T06:34:29Z",
+        "started_at": "2026-04-28T06:38:00Z",
+        "ended_at": "2026-04-28T06:38:03Z",
         "cwd": "/Users/shajebi/Code/personal/test-gbm-07"
       },
       "surface_paths": [
@@ -223,8 +223,8 @@
       "execution": {
         "command": "npx playwright test tests/e2e/studio.spec.ts -g \"EST-05\"",
         "exit_code": 0,
-        "started_at": "2026-04-28T06:34:29Z",
-        "ended_at": "2026-04-28T06:34:47Z",
+        "started_at": "2026-04-28T06:38:03Z",
+        "ended_at": "2026-04-28T06:38:18Z",
         "cwd": "/Users/shajebi/Code/personal/test-gbm-07"
       },
       "surface_paths": [
@@ -264,8 +264,8 @@
       "execution": {
         "command": "npx playwright test tests/e2e/studio.spec.ts -g \"EST-06\"",
         "exit_code": 0,
-        "started_at": "2026-04-28T06:34:47Z",
-        "ended_at": "2026-04-28T06:34:50Z",
+        "started_at": "2026-04-28T06:38:18Z",
+        "ended_at": "2026-04-28T06:38:21Z",
         "cwd": "/Users/shajebi/Code/personal/test-gbm-07"
       },
       "surface_paths": [
@@ -303,8 +303,8 @@
       "execution": {
         "command": "npx playwright test tests/e2e/studio.spec.ts -g \"EST-07\"",
         "exit_code": 0,
-        "started_at": "2026-04-28T06:34:50Z",
-        "ended_at": "2026-04-28T06:34:51Z",
+        "started_at": "2026-04-28T06:38:21Z",
+        "ended_at": "2026-04-28T06:38:22Z",
         "cwd": "/Users/shajebi/Code/personal/test-gbm-07"
       },
       "surface_paths": [
@@ -342,8 +342,8 @@
       "execution": {
         "command": "npx playwright test tests/e2e/blog.spec.ts -g \"EST-08\"",
         "exit_code": 0,
-        "started_at": "2026-04-28T06:34:51Z",
-        "ended_at": "2026-04-28T06:34:53Z",
+        "started_at": "2026-04-28T06:38:22Z",
+        "ended_at": "2026-04-28T06:38:24Z",
         "cwd": "/Users/shajebi/Code/personal/test-gbm-07"
       },
       "surface_paths": [

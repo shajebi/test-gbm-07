@@ -17,7 +17,7 @@
   "verdict": "COMPLIANT",
   "active_principles": {
     "schema_version": 1,
-    "generated_at": "2026-04-28T06:35:00.906055+00:00",
+    "generated_at": "2026-04-28T06:38:32.334421+00:00",
     "constitution_path": "/Users/shajebi/Code/personal/test-gbm-07/.gobuildme/policies/constitution.md",
     "constitution_sha256": "1e2991844c7ebfec5ae1c05e24885fce7c21de953378f363b6f1e59c154fdd81",
     "filters": {

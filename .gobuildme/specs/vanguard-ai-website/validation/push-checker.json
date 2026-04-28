@@ -1,0 +1,74 @@
+{
+  "pr_url": "https://github.com/shajebi/test-gbm-07/pull/1",
+  "origin_present": true,
+  "working_tree_clean": true,
+  "staged_scope_status": "not_applicable",
+  "unexpected_staged_files": [],
+  "prepush_validator": ".gobuildme/scripts/bash/ready-to-push.sh",
+  "post_push_ci_status": "not_applicable",
+  "post_push_pr_review_status": "not_applicable",
+  "post_push_security_review_status": "not_applicable",
+  "post_push_comprehensive_review_status": "not_applicable",
+  "post_push_evidence": {
+    "post_push_ci_status": "post_push_ci_status=not_applicable",
+    "post_push_pr_review_status": "post_push_pr_review_status=not_applicable",
+    "post_push_security_review_status": "post_push_security_review_status=not_applicable",
+    "post_push_comprehensive_review_status": "post_push_comprehensive_review_status=not_applicable"
+  },
+  "command": "gbm.push",
+  "status": "passed",
+  "git": {
+    "head_commit": "940713303a12e1286da10a5c901052679af27eec"
+  },
+  "inputs": {
+    "review_checker_sha256": "4457cc5b425c9de4a1ddef96388200aa47e2e872e1e584aa37827572bd2bf152"
+  },
+  "review_decision": "APPROVED",
+  "ready_to_push": "passed",
+  "constitution_clause_status": "passed",
+  "constitution_clause_counts": {
+    "passed": 4,
+    "warnings": 0,
+    "failed": 0,
+    "not_applicable": 0,
+    "pending_manual": 0
+  },
+  "constitution_prose_status": "passed",
+  "constitution_prose_counts": {
+    "passed": 1,
+    "blocking": 0,
+    "warnings": 0,
+    "informational": 0
+  },
+  "end_state_verification_status": "passed",
+  "end_state_verification_counts": {
+    "declared": 8,
+    "required": 8,
+    "passed": 8,
+    "missing": 0,
+    "optional_skipped": 0
+  },
+  "policy_verdict": "COMPLIANT",
+  "policy_json_parsed": true,
+  "locked_decisions_status": "passed",
+  "locked_decisions_semantic_status": "passed",
+  "ai_slop_status": "passed",
+  "oss_licensing_status": "warn",
+  "loc_constraints_status": "not_applicable",
+  "verify_findings_status": "warnings",
+  "governance_status": "passed",
+  "architecture_freshness": "CURRENT:5",
+  "spec_consistency": "not_applicable",
+  "spec_validate": "warn",
+  "phase_outcome": "pass_with_warnings",
+  "truth_source": "gobuildme_cli.core.late_stage_truth",
+  "effective_action": "warn",
+  "owner_command": "gbm.push",
+  "semantic_inputs": {
+    "review_checker_sha256": "4457cc5b425c9de4a1ddef96388200aa47e2e872e1e584aa37827572bd2bf152"
+  },
+  "provenance_metadata": {
+    "generated_at": "",
+    "writer": "gobuildme_cli.core.checker_writers"
+  }
+}

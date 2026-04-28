@@ -74,15 +74,15 @@
     "architecture_freshness_output": "validation/architecture-freshness.json"
   },
   "inputs": {
-    "implement_checker_sha256": "a32a36042bc2539e2a9bd0dd69c8240e869bad2ee5e9e26388a85673495685a7",
+    "implement_checker_sha256": "2ab63a820e696406a3e8be149029b25fe64ae8481493a29b1b659bbf342eff68",
     "verification_matrix_sha256": "8d49afa2acc7c6d79b26ab51149e21d365f532e583827fc080053a10f9c33f89",
     "scope_sha256": "20d0769f0a3f2f8a7521e327001131508a59bfd631ba5e5607f23c11e64ae6eb"
   },
   "command": "gbm.verify",
   "feature": "vanguard-ai-website",
-  "timestamp": "2026-04-28T06:35:20Z",
+  "timestamp": "2026-04-28T06:38:43Z",
   "git": {
-    "head_commit": "afd9abf37f57f72de844ff35ce0c8f345094bcea"
+    "head_commit": "940713303a12e1286da10a5c901052679af27eec"
   },
   "phase_outcome": "pass_with_warnings",
   "status": "passed",
@@ -90,12 +90,12 @@
   "effective_action": "warn",
   "owner_command": "gbm.verify",
   "semantic_inputs": {
-    "implement_checker_sha256": "a32a36042bc2539e2a9bd0dd69c8240e869bad2ee5e9e26388a85673495685a7",
+    "implement_checker_sha256": "2ab63a820e696406a3e8be149029b25fe64ae8481493a29b1b659bbf342eff68",
     "verification_matrix_sha256": "8d49afa2acc7c6d79b26ab51149e21d365f532e583827fc080053a10f9c33f89",
     "scope_sha256": "20d0769f0a3f2f8a7521e327001131508a59bfd631ba5e5607f23c11e64ae6eb"
   },
   "provenance_metadata": {
-    "generated_at": "2026-04-28T06:35:20Z",
+    "generated_at": "2026-04-28T06:38:43Z",
     "writer": "gobuildme_cli.core.checker_writers"
   }
 }

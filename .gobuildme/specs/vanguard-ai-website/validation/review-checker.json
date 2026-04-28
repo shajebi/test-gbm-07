@@ -3,13 +3,13 @@
   "status": "completed",
   "phase_outcome": "pass_with_warnings",
   "git": {
-    "head_commit": "afd9abf37f57f72de844ff35ce0c8f345094bcea"
+    "head_commit": "940713303a12e1286da10a5c901052679af27eec"
   },
   "inputs": {
-    "tests_checker_sha256": "fb2276d20ca974ed9aa8e54fc22fdf8e8ee6e07cdba8f8ac44e21783ba9b9966",
+    "tests_checker_sha256": "6a845d3ebc39587a1feb2131f9e0fe3a6008f5cc5d563115db078f50934fb5a7",
     "spec_sha256": "0e103dfe748bf405bc893812f2c79a9d1770f51f6aad5e659fc55fe0a180cbff",
     "verification_matrix_sha256": "8d49afa2acc7c6d79b26ab51149e21d365f532e583827fc080053a10f9c33f89",
-    "review_summary_inputs_sha256": "91a6c025660144dce517d751e6f612fa4560935683ebe4c485da0f3d09da5092"
+    "review_summary_inputs_sha256": "413db027a0b7f4d0c2ba2d7abff43f4b26da68c944b18bd47baf529b020ec86a"
   },
   "review_decision": "APPROVED",
   "constitution_clause_status": "passed",
@@ -64,10 +64,10 @@
   "effective_action": "warn",
   "owner_command": "gbm.review",
   "semantic_inputs": {
-    "tests_checker_sha256": "fb2276d20ca974ed9aa8e54fc22fdf8e8ee6e07cdba8f8ac44e21783ba9b9966",
+    "tests_checker_sha256": "6a845d3ebc39587a1feb2131f9e0fe3a6008f5cc5d563115db078f50934fb5a7",
     "spec_sha256": "0e103dfe748bf405bc893812f2c79a9d1770f51f6aad5e659fc55fe0a180cbff",
     "verification_matrix_sha256": "8d49afa2acc7c6d79b26ab51149e21d365f532e583827fc080053a10f9c33f89",
-    "review_summary_inputs_sha256": "91a6c025660144dce517d751e6f612fa4560935683ebe4c485da0f3d09da5092"
+    "review_summary_inputs_sha256": "413db027a0b7f4d0c2ba2d7abff43f4b26da68c944b18bd47baf529b020ec86a"
   },
   "provenance_metadata": {
     "generated_at": "",
