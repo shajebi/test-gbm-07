@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "command": "gobuildme harness spec-validate vanguard-ai-website --phase tests",
+  "output": "PASS: spec validate\n",
+  "supersedes_legacy_output": true,
+  "issues": [],
+  "mode": "warn"
+}

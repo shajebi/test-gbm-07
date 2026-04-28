@@ -1,0 +1,76 @@
+{
+  "command": "gbm.review",
+  "status": "completed",
+  "phase_outcome": "pass_with_warnings",
+  "git": {
+    "head_commit": "182b8ae8dab38bb2c208cc8203cafc20250f664c"
+  },
+  "inputs": {
+    "tests_checker_sha256": "f1efbae660508f6960c8b072c7085e838cf1f484e2a5acd2d75b10c15d71b62f",
+    "spec_sha256": "0e103dfe748bf405bc893812f2c79a9d1770f51f6aad5e659fc55fe0a180cbff",
+    "verification_matrix_sha256": "8d49afa2acc7c6d79b26ab51149e21d365f532e583827fc080053a10f9c33f89",
+    "review_summary_inputs_sha256": "6f76ec0088729513b9e380f9d1c7432336a1a98cef1acbe5fe4e4738dcf20fab"
+  },
+  "review_decision": "APPROVED",
+  "constitution_clause_status": "passed",
+  "constitution_clause_counts": {
+    "passed": 4,
+    "warnings": 0,
+    "failed": 0,
+    "not_applicable": 0,
+    "pending_manual": 0
+  },
+  "constitution_prose_status": "passed",
+  "constitution_prose_counts": {
+    "passed": 1,
+    "blocking": 0,
+    "warnings": 0,
+    "informational": 0
+  },
+  "end_state_verification_status": "passed",
+  "end_state_verification_counts": {
+    "declared": 8,
+    "required": 8,
+    "passed": 8,
+    "missing": 0,
+    "optional_skipped": 0
+  },
+  "policy_verdict": "COMPLIANT",
+  "policy_json_parsed": true,
+  "locked_decisions_status": "passed",
+  "locked_decisions_semantic_status": "passed",
+  "ai_slop_status": "passed",
+  "oss_licensing_status": "warn",
+  "loc_constraints_status": "not_applicable",
+  "verify_findings_status": "warnings",
+  "governance_status": "passed",
+  "architecture_freshness": "CURRENT:1:NONSTANDARD_LAYOUT",
+  "spec_consistency": "not_applicable",
+  "spec_validate": "pass",
+  "comprehensive_review_available": false,
+  "comprehensive_review_ran": false,
+  "evidence": {
+    "review_summary": ".gobuildme/review/vanguard-ai-website/review-summary.md",
+    "review_details": ".gobuildme/review/vanguard-ai-website/review-details.md",
+    "review_summary_sha256": "45df498298bcc6f362cedfd6414bf46cb34c99013acf56850ffc9a5abee6f1db",
+    "review_details_sha256": "47b954356b21eb16c8bdae6e88d72bd389df594322d34ab40b275de8ea66ecc5",
+    "review_skill_receipts": "validation/review-skills.json",
+    "raw_outputs": [
+      "raw/gbm-quality-review.md",
+      "raw/gbm-security-review.md"
+    ]
+  },
+  "truth_source": "gobuildme_cli.core.late_stage_truth",
+  "effective_action": "warn",
+  "owner_command": "gbm.review",
+  "semantic_inputs": {
+    "tests_checker_sha256": "f1efbae660508f6960c8b072c7085e838cf1f484e2a5acd2d75b10c15d71b62f",
+    "spec_sha256": "0e103dfe748bf405bc893812f2c79a9d1770f51f6aad5e659fc55fe0a180cbff",
+    "verification_matrix_sha256": "8d49afa2acc7c6d79b26ab51149e21d365f532e583827fc080053a10f9c33f89",
+    "review_summary_inputs_sha256": "6f76ec0088729513b9e380f9d1c7432336a1a98cef1acbe5fe4e4738dcf20fab"
+  },
+  "provenance_metadata": {
+    "generated_at": "",
+    "writer": "gobuildme_cli.core.checker_writers"
+  }
+}

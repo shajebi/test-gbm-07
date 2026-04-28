@@ -1,0 +1,246 @@
+{
+  "mode": "full",
+  "active": true,
+  "constitution": "/Users/shajebi/Code/personal/test-gbm-07/.gobuildme/policies/constitution.md",
+  "feature_dir": "/Users/shajebi/Code/personal/test-gbm-07/.gobuildme/specs/vanguard-ai-website",
+  "filters": {
+    "layer": null,
+    "area": null,
+    "stage": "code"
+  },
+  "principles_total": 4,
+  "principles_applicable": 4,
+  "pass": 4,
+  "warn": 0,
+  "fail": 0,
+  "skip": 0,
+  "verdict": "COMPLIANT",
+  "active_principles": {
+    "schema_version": 1,
+    "generated_at": "2026-04-28T05:43:11.181282+00:00",
+    "constitution_path": "/Users/shajebi/Code/personal/test-gbm-07/.gobuildme/policies/constitution.md",
+    "constitution_sha256": "1e2991844c7ebfec5ae1c05e24885fce7c21de953378f363b6f1e59c154fdd81",
+    "filters": {
+      "mode": "full",
+      "layer": null,
+      "area": null,
+      "stage": "code"
+    },
+    "principles": [
+      {
+        "id": "simplicity-first",
+        "heading": "Simplicity First",
+        "layer": "project",
+        "area": "general",
+        "enforcement": "warn",
+        "applies_to": "all",
+        "evidence_required": false
+      },
+      {
+        "id": "evidence-before-claims",
+        "heading": "Evidence Before Claims",
+        "layer": "project",
+        "area": "general",
+        "enforcement": "warn",
+        "applies_to": "all",
+        "evidence_required": false
+      },
+      {
+        "id": "reuse-first",
+        "heading": "Reuse-First Principle (NON-NEGOTIABLE)",
+        "layer": "project",
+        "area": "general",
+        "enforcement": "block",
+        "applies_to": "all",
+        "evidence_required": false
+      },
+      {
+        "id": "pr-slicing-rules",
+        "heading": "PR Slicing (ADVISORY)",
+        "layer": "project",
+        "area": "engineering",
+        "enforcement": "inform",
+        "applies_to": "full",
+        "evidence_required": false
+      }
+    ]
+  },
+  "results": [
+    {
+      "id": "simplicity-first",
+      "heading": "Simplicity First",
+      "layer": "project",
+      "area": "general",
+      "enforcement": "warn",
+      "traced": true,
+      "found_in": [
+        {
+          "file": "spec.md",
+          "line": 329,
+          "context": "- **simplicity-first**: Greenfield Next.js App Router site with one Drizzle client, thin server actions, no abstraction ",
+          "rationale": "Greenfield Next.js App Router site with one Drizzle client, thin server actions, no abstraction layers beyond what Next.js provides. No caching, no queuing, no middleware beyond SSRF guard. Simplest possible solution to the stated AC set.",
+          "in_alignment_section": true
+        }
+      ],
+      "evidence": null,
+      "trace_mode": "structured_alignment",
+      "evidence_mode": "not_required",
+      "research_citations": null,
+      "compliance_basis": "alignment_plus_evidence",
+      "status": "PASS",
+      "skip_reason": null,
+      "remediation": [],
+      "diagnostic": {
+        "severity": "INFO",
+        "message": "simplicity-first validated",
+        "artifact": "plan.md / spec.md / tasks.md",
+        "error_path": "## Constitution Alignment",
+        "schema_ref": "",
+        "next_action": "",
+        "reason_code": "policy_validated"
+      },
+      "checklist_item": {
+        "checklist_id": "POL-simplicity-first",
+        "principle_id": "simplicity-first",
+        "category": "general",
+        "enforcement": "warn",
+        "status": "pass",
+        "skip_reason": null,
+        "source_ref": "constitution:simplicity-first",
+        "remediation": []
+      }
+    },
+    {
+      "id": "evidence-before-claims",
+      "heading": "Evidence Before Claims",
+      "layer": "project",
+      "area": "general",
+      "enforcement": "warn",
+      "traced": true,
+      "found_in": [
+        {
+          "file": "spec.md",
+          "line": 330,
+          "context": "- **evidence-before-claims**: All AC claims are backed by Playwright E2E tests (EST-01..EST-08) run against a live Postg",
+          "rationale": "All AC claims are backed by Playwright E2E tests (EST-01..EST-08) run against a live Postgres instance. No mock evidence; test seed provides deterministic test data.",
+          "in_alignment_section": true
+        }
+      ],
+      "evidence": null,
+      "trace_mode": "structured_alignment",
+      "evidence_mode": "not_required",
+      "research_citations": null,
+      "compliance_basis": "alignment_plus_evidence",
+      "status": "PASS",
+      "skip_reason": null,
+      "remediation": [],
+      "diagnostic": {
+        "severity": "INFO",
+        "message": "evidence-before-claims validated",
+        "artifact": "plan.md / spec.md / tasks.md",
+        "error_path": "## Constitution Alignment",
+        "schema_ref": "",
+        "next_action": "",
+        "reason_code": "policy_validated"
+      },
+      "checklist_item": {
+        "checklist_id": "POL-evidence-before-claims",
+        "principle_id": "evidence-before-claims",
+        "category": "general",
+        "enforcement": "warn",
+        "status": "pass",
+        "skip_reason": null,
+        "source_ref": "constitution:evidence-before-claims",
+        "remediation": []
+      }
+    },
+    {
+      "id": "reuse-first",
+      "heading": "Reuse-First Principle (NON-NEGOTIABLE)",
+      "layer": "project",
+      "area": "general",
+      "enforcement": "block",
+      "traced": true,
+      "found_in": [
+        {
+          "file": "spec.md",
+          "line": 331,
+          "context": "- **reuse-first**: All dependencies are established npm packages (Next.js, Drizzle, OpenAI SDK, react-markdown, youtube-",
+          "rationale": "All dependencies are established npm packages (Next.js, Drizzle, OpenAI SDK, react-markdown, youtube-transcript, rehype-sanitize). No custom implementations where a library exists. No duplicated logic across surfaces.",
+          "in_alignment_section": true
+        }
+      ],
+      "evidence": null,
+      "trace_mode": "structured_alignment",
+      "evidence_mode": "not_required",
+      "research_citations": null,
+      "compliance_basis": "alignment_plus_evidence",
+      "status": "PASS",
+      "skip_reason": null,
+      "remediation": [],
+      "diagnostic": {
+        "severity": "INFO",
+        "message": "reuse-first validated",
+        "artifact": "plan.md / spec.md / tasks.md",
+        "error_path": "## Constitution Alignment",
+        "schema_ref": "",
+        "next_action": "",
+        "reason_code": "policy_validated"
+      },
+      "checklist_item": {
+        "checklist_id": "POL-reuse-first",
+        "principle_id": "reuse-first",
+        "category": "general",
+        "enforcement": "block",
+        "status": "pass",
+        "skip_reason": null,
+        "source_ref": "constitution:reuse-first",
+        "remediation": []
+      }
+    },
+    {
+      "id": "pr-slicing-rules",
+      "heading": "PR Slicing (ADVISORY)",
+      "layer": "project",
+      "area": "engineering",
+      "enforcement": "inform",
+      "traced": true,
+      "found_in": [
+        {
+          "file": "spec.md",
+          "line": 332,
+          "context": "- **pr-slicing-rules**: Single PR for greenfield implementation. All 50 tasks represent net-new work with no logical ind",
+          "rationale": "Single PR for greenfield implementation. All 50 tasks represent net-new work with no logical independent slice boundary.",
+          "in_alignment_section": true
+        }
+      ],
+      "evidence": null,
+      "trace_mode": "structured_alignment",
+      "evidence_mode": "not_required",
+      "research_citations": null,
+      "compliance_basis": "alignment_plus_evidence",
+      "status": "PASS",
+      "skip_reason": null,
+      "remediation": [],
+      "diagnostic": {
+        "severity": "INFO",
+        "message": "pr-slicing-rules validated",
+        "artifact": "plan.md / spec.md / tasks.md",
+        "error_path": "## Constitution Alignment",
+        "schema_ref": "",
+        "next_action": "",
+        "reason_code": "policy_validated"
+      },
+      "checklist_item": {
+        "checklist_id": "POL-pr-slicing-rules",
+        "principle_id": "pr-slicing-rules",
+        "category": "engineering",
+        "enforcement": "inform",
+        "status": "pass",
+        "skip_reason": null,
+        "source_ref": "constitution:pr-slicing-rules",
+        "remediation": []
+      }
+    }
+  ]
+}

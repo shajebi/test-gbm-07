@@ -28,6 +28,18 @@ test.describe("EST-03 — Blog comment submission", () => {
     await page.getByRole("button", { name: /post comment/i }).click();
     await expect(page.getByText(/comment posted/i)).toBeVisible({ timeout: 10_000 });
   });
+
+  test("route variants /Blog /Blogs /blogs redirect to /blog", async ({ page }) => {
+    for (const variant of ["/Blog", "/Blogs", "/blogs"]) {
+      await page.goto(variant);
+      await expect(page).toHaveURL("/blog");
+    }
+  });
+
+  test("unknown blog route returns 404", async ({ page }) => {
+    const response = await page.goto("/blog/does-not-exist");
+    expect(response?.status()).toBe(404);
+  });
 });
 
 test.describe("EST-04 — Emoji reaction toggle", () => {

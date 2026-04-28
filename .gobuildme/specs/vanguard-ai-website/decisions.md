@@ -140,3 +140,76 @@ follow_up: none
 revisit_when: never
 constraint: /studio route handler must return X-Robots-Tag: noindex in response headers
 locked_at: "2026-04-27T18:08:00Z"
+
+## Decision: Accept Remaining Next.js 14.x HIGH Vulnerabilities Pending Next 15 Migration
+status: resolved
+decision: accept risk; track Next.js 15 upgrade as follow-up
+rationale: GHSA-h25m-26qc-wcjf and GHSA-q4gf-8mx6-v5v3 (HIGH) require Next.js >=15.0.8 / >=15.5.15 to fix. No patch exists in the 14.x line. Upgrading to Next 15 is a breaking major-version change outside this feature's scope. Original blocking CRITICAL (GHSA-f82v-jwr5-mffw auth bypass) and drizzle-orm HIGH (GHSA-gpj5-g38j-94v9 SQL injection) are resolved. Remaining HIGH DoS-class issues are low exploitability in a self-hosted deployment with App Router.
+owner: agent
+phase: review
+answerability: context_answerable
+options_considered: upgrade to Next 15 now (breaking, out of scope), accept risk and track upgrade, downgrade next (not viable)
+evidence: npm audit output 2026-04-28; GHSA-h25m-26qc-wcjf range >=13.0.0 <15.0.8; GHSA-q4gf-8mx6-v5v3 range >=13.0.0 <15.5.15; no 14.x patch available
+confidence: high
+follow_up: open follow-up task to upgrade to Next.js 15 after this feature ships
+revisit_when: Next.js 15 upgrade is planned; or if DoS exploit is demonstrated in production
+constraint: Next.js 15 upgrade must be tracked and completed before production launch
+locked_at: "2026-04-28T00:00:00Z"
+
+## Decision: Dev-Only eslint/glob HIGH Vulnerability Accepted
+status: resolved
+decision: accept risk; dev-only dependency, not reachable from production runtime
+rationale: GHSA affecting glob via @next/eslint-plugin-next is a CLI command injection exploitable only through command-line invocation of glob. It is a devDependency used exclusively during linting/build. Not reachable from the deployed production application.
+owner: agent
+phase: review
+answerability: context_answerable
+options_considered: upgrade eslint-config-next (ties to Next version), accept, remove eslint (not viable)
+evidence: npm audit output 2026-04-28; vulnerability only exploitable via CLI; devDependency path only
+confidence: high
+follow_up: resolved automatically when Next.js 15 upgrade happens
+revisit_when: if lint infrastructure is exposed externally
+locked_at: "2026-04-28T00:00:00Z"
+
+## Decision: Accept Studio Auth Risk — Security-Through-Obscurity for MVP
+status: resolved
+decision: accept risk; /studio is unlinked and noindex-flagged; no auth gate for MVP
+rationale: PRD specifies a "hidden studio page" — obscurity-based access control is the intentional design. Adding full auth (NextAuth, Clerk, STUDIO_TOKEN) would require a new dependency and auth surface outside this feature's scope. Risk mitigated by: (1) X-Robots-Tag noindex, (2) no navigation link from main site, (3) OpenAI spend protected by environment variable (no key = no spend). Accepted for MVP; production deployment MUST add auth.
+owner: agent
+phase: review
+answerability: context_answerable
+options_considered: STUDIO_TOKEN header check, NextAuth session, Clerk, HTTP basic auth, accept risk
+evidence: PRD spec "hidden studio page"; decisions.md PRD request; security review HIGH-2 finding 2026-04-28
+confidence: high
+follow_up: add auth gate (minimum: STUDIO_TOKEN env var check) before public production launch
+revisit_when: before production traffic launch
+constraint: production deployment must add authentication to /studio before accepting public traffic
+locked_at: "2026-04-28T00:00:00Z"
+
+## Decision: Accept Rate Limiting Gap for MVP
+status: resolved
+decision: accept deferred; no rate limiting on API routes for MVP
+rationale: Rate limiting (Upstash, Redis, in-memory token bucket) was not in the PRD scope and requires a new infrastructure dependency. The app is not publicly launched. Postgres max:1 connection pool is appropriate for single-instance dev. Accepted risk for MVP with required production follow-up.
+owner: agent
+phase: review
+answerability: context_answerable
+options_considered: Upstash ratelimit, in-memory token bucket, edge middleware, accept deferred
+evidence: security review HIGH-3 finding 2026-04-28; PRD scope does not mention rate limiting
+confidence: high
+follow_up: add per-IP and per-route rate limiting before production launch
+revisit_when: before production traffic launch
+constraint: production deployment must add rate limiting to all public API routes
+locked_at: "2026-04-28T00:00:00Z"
+
+## Decision: Accept visitorId Spoofability for MVP
+status: resolved
+decision: accept deferred; visitorId is localStorage-based, not server-signed for MVP
+rationale: Binding visitorId to a server-set httpOnly cookie requires session middleware and adds complexity outside the PRD scope. Reaction de-dup via client-generated ID is acceptable for MVP. No financial or auth impact. Data integrity risk is low for pre-production.
+owner: agent
+phase: review
+answerability: context_answerable
+options_considered: server-signed cookie, NextAuth session, accept deferred
+evidence: security review MEDIUM-5 finding 2026-04-28; PRD scope does not specify session auth
+confidence: high
+follow_up: add server-signed cookie for visitorId before production launch
+revisit_when: before production traffic launch
+locked_at: "2026-04-28T00:00:00Z"

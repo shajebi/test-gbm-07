@@ -1,0 +1,23 @@
+{
+  "feature": "vanguard-ai-website",
+  "status": "warn",
+  "dependency_manifest_paths": [
+    "package.json"
+  ],
+  "dependencies": [
+    {
+      "name": "package.json",
+      "version": "unknown",
+      "license": "unknown",
+      "roadmap": "caution",
+      "usage_context": "internal",
+      "approval_reference": "",
+      "status": "warn",
+      "notes": "Dependency manifest changed (package.json); explicit OSS licensing review is still required."
+    }
+  ],
+  "violations": [],
+  "warnings": [
+    "Dependency manifest changes require explicit OSS licensing review."
+  ]
+}

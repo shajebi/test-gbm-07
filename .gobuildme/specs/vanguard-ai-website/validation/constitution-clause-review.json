@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "command": "/gbm.verify",
+  "feature": "vanguard-ai-website",
+  "timestamp": "2026-04-28T05:43:11Z",
+  "git": {
+    "head_commit": "182b8ae8dab38bb2c208cc8203cafc20250f664c"
+  },
+  "constitution_sha256": "1e2991844c7ebfec5ae1c05e24885fce7c21de953378f363b6f1e59c154fdd81",
+  "clause_artifact_sha256": "6708c0f36a6fd5045b0321d6c7e52baba3665c0cd0f19951fdfe4ca0db17e7a8",
+  "status": "passed",
+  "counts": {
+    "passed": 4,
+    "warnings": 0,
+    "failed": 0,
+    "not_applicable": 0,
+    "pending_manual": 0
+  },
+  "results": [
+    {
+      "clause_id": "simplicity-first",
+      "principle_id": "simplicity-first",
+      "status": "passed",
+      "verification_mode": "deterministic",
+      "enforcement": "warn",
+      "summary": "Policy validation passed for the governing principle.",
+      "evidence": [
+        "validation/policy-validation.json",
+        "spec.md"
+      ],
+      "remediation_phase": "implement"
+    },
+    {
+      "clause_id": "evidence-before-claims",
+      "principle_id": "evidence-before-claims",
+      "status": "passed",
+      "verification_mode": "deterministic",
+      "enforcement": "warn",
+      "summary": "Policy validation passed for the governing principle.",
+      "evidence": [
+        "validation/policy-validation.json",
+        "spec.md"
+      ],
+      "remediation_phase": "implement"
+    },
+    {
+      "clause_id": "reuse-first",
+      "principle_id": "reuse-first",
+      "status": "passed",
+      "verification_mode": "deterministic",
+      "enforcement": "block",
+      "summary": "Policy validation passed for the governing principle.",
+      "evidence": [
+        "validation/policy-validation.json",
+        "spec.md"
+      ],
+      "remediation_phase": "implement"
+    },
+    {
+      "clause_id": "pr-slicing-rules",
+      "principle_id": "pr-slicing-rules",
+      "status": "passed",
+      "verification_mode": "deterministic",
+      "enforcement": "inform",
+      "summary": "Policy validation passed for the governing principle.",
+      "evidence": [
+        "validation/policy-validation.json",
+        "spec.md"
+      ],
+      "remediation_phase": "implement"
+    }
+  ]
+}

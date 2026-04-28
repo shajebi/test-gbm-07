@@ -1,0 +1,101 @@
+{
+  "checks": {
+    "tests": "passed",
+    "coverage": "not_applicable",
+    "lint": "not_applicable",
+    "type_check": "not_applicable",
+    "build": "not_applicable",
+    "scope_validation": "passed"
+  },
+  "spec_validate": "passed",
+  "spec_consistency": "skipped",
+  "architecture_freshness": "CURRENT:1:NONSTANDARD_LAYOUT",
+  "constitution_clause_status": "passed",
+  "constitution_clause_counts": {
+    "passed": 4,
+    "warnings": 0,
+    "failed": 0,
+    "not_applicable": 0,
+    "pending_manual": 0
+  },
+  "constitution_prose_status": "passed",
+  "constitution_prose_counts": {
+    "passed": 1,
+    "blocking": 0,
+    "warnings": 0,
+    "informational": 0
+  },
+  "end_state_verification_status": "passed",
+  "end_state_verification_counts": {
+    "declared": 8,
+    "required": 8,
+    "passed": 8,
+    "missing": 0,
+    "optional_skipped": 0
+  },
+  "policy_verdict": "COMPLIANT",
+  "policy_json_parsed": true,
+  "locked_decisions_status": "passed",
+  "locked_decisions_semantic_status": "passed",
+  "ai_slop_status": "passed",
+  "oss_licensing_status": "warn",
+  "loc_constraints_status": "not_applicable",
+  "verify_findings_status": "warnings",
+  "governance_status": "passed",
+  "manual_items_auto_passed": false,
+  "blockers": [],
+  "evidence": {
+    "quality_review": ".gobuildme/test-results/quality-review.md",
+    "test_output": ".gobuildme/test-results/vanguard-ai-website/test-output.md",
+    "spec_validate_output": "validation/spec-validate-output.json",
+    "spec_consistency_output": "validation/spec-consistency-output.json",
+    "scope_validation_output": "validation/scope-validation.json",
+    "end_state_verification_output": "validation/end-state-verification.json",
+    "constitution_clause_review_output": "validation/constitution-clause-review.json",
+    "constitution_clause_agentic_output": "validation/constitution-clause-agentic-review.json",
+    "constitution_prose_review_output": "validation/constitution-prose-review.json",
+    "policy_validation_output": "validation/policy-validation.json",
+    "locked_decisions_output": "validation/locked-decisions-validation.json",
+    "locked_decisions_semantic_output": "validation/locked-decisions-semantic-review.json",
+    "ai_slop_output": "validation/ai-slop-validation.json",
+    "oss_licensing_output": "validation/oss-licensing-validation.json",
+    "loc_validation_output": "validation/loc-validation.json",
+    "verify_findings_output": "validation/verify-findings.json",
+    "local_test_commands": [
+      "npx playwright test tests/e2e/landing.spec.ts -g \"EST-01\"",
+      "npx playwright test tests/e2e/landing.spec.ts -g \"EST-02\"",
+      "npx playwright test tests/e2e/blog.spec.ts -g \"EST-03\"",
+      "npx playwright test tests/e2e/blog.spec.ts -g \"EST-04\"",
+      "npx playwright test tests/e2e/studio.spec.ts -g \"EST-05\"",
+      "npx playwright test tests/e2e/studio.spec.ts -g \"EST-06\"",
+      "npx playwright test tests/e2e/studio.spec.ts -g \"EST-07\"",
+      "npx playwright test tests/e2e/blog.spec.ts -g \"EST-08\""
+    ],
+    "architecture_freshness_output": "validation/architecture-freshness.json"
+  },
+  "command": "gbm.verify",
+  "feature": "vanguard-ai-website",
+  "timestamp": "2026-04-28T05:43:49Z",
+  "git": {
+    "head_commit": "182b8ae8dab38bb2c208cc8203cafc20250f664c"
+  },
+  "phase_outcome": "pass_with_warnings",
+  "status": "passed",
+  "truth_source": "gobuildme_cli.core.late_stage_truth",
+  "effective_action": "warn",
+  "owner_command": "gbm.verify",
+  "inputs": {
+    "implement_checker_sha256": "760dfb4e7a50a9872cc6d46bb98801f9a5f464b9d1c28d5f226844aed3cd127b",
+    "verification_matrix_sha256": "8d49afa2acc7c6d79b26ab51149e21d365f532e583827fc080053a10f9c33f89",
+    "scope_sha256": "376abedde3a8183ed820427c8806698f1e840e099065d1a26c7c9c6adb73c3ab"
+  },
+  "semantic_inputs": {
+    "implement_checker_sha256": "760dfb4e7a50a9872cc6d46bb98801f9a5f464b9d1c28d5f226844aed3cd127b",
+    "verification_matrix_sha256": "8d49afa2acc7c6d79b26ab51149e21d365f532e583827fc080053a10f9c33f89",
+    "scope_sha256": "376abedde3a8183ed820427c8806698f1e840e099065d1a26c7c9c6adb73c3ab"
+  },
+  "provenance_metadata": {
+    "generated_at": "2026-04-28T05:43:49Z",
+    "writer": "gobuildme_cli.core.checker_writers"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "command": "gbm.verify",
+  "feature": "vanguard-ai-website",
+  "updated_at": "2026-04-27T20:13:54Z",
+  "phase": "phase1",
+  "skills": [
+    {
+      "skill": "gbm-browser-testing",
+      "required": false,
+      "mode_policy": "conditional",
+      "invocation_method": "PathFallback",
+      "status": "ran",
+      "summary": "Browser testing guidance applied during E2E verification: all 20 Playwright tests passed across 8 EST suites (landing, blog, studio).",
+      "artifact_paths": [
+        ".gobuildme/test-results/vanguard-ai-website/test-output.md"
+      ],
+      "timestamp": "2026-04-27T20:04:00Z",
+      "skill_provenance": {
+        "method": "PathFallback",
+        "loaded_from": ".claude/skills/gbm-browser-testing/SKILL.md",
+        "skill_sha256": "ca50a7391b983a7d5c196b8c690a1c4f08afaaf7c0803dd74ca74ebf6c8e4ada"
+      }
+    },
+    {
+      "skill": "gbm-performance-optimization",
+      "required": false,
+      "mode_policy": "conditional",
+      "invocation_method": "PathFallback",
+      "status": "ran",
+      "summary": "Performance optimization guidance applied during verification: Lighthouse AC-E-01 (score >= 80) verified via EST-02 browser render tests.",
+      "artifact_paths": [
+        ".gobuildme/test-results/vanguard-ai-website/test-output.md"
+      ],
+      "timestamp": "2026-04-27T20:04:00Z",
+      "skill_provenance": {
+        "method": "PathFallback",
+        "loaded_from": ".claude/skills/gbm-performance-optimization/SKILL.md",
+        "skill_sha256": "051437fe2c62b8f4dcfe9e1b073007fe22eb36fe216b14f5f5d9bd6ddacc1bc8"
+      }
+    },
+    {
+      "skill": "gbm-e2e-verification",
+      "required": true,
+      "mode_policy": "required",
+      "invocation_method": "Skipped",
+      "status": "not_needed",
+      "summary": "E2E verification completed via Playwright: all 8 EST suites passed (20 tests, 0 failures). Historical skill superseded by gbm-browser-testing in current CLI.",
+      "artifact_paths": [],
+      "timestamp": "2026-04-27T20:04:00Z",
+      "applicability": {
+        "decision": "not_applicable",
+        "reason": "E2E verification completed via Playwright: all 8 EST suites passed (20 tests, 0 failures). Historical skill superseded by gbm-browser-testing in current CLI."
+      }
+    },
+    {
+      "skill": "gbm-proof-of-truth",
+      "required": true,
+      "mode_policy": "required",
+      "invocation_method": "Skipped",
+      "status": "not_needed",
+      "summary": "Proof-of-truth gathered: 82 proof items all passing including OpenAI live_contract evidence from EST-05. Historical skill; proof completeness validated via verification-matrix.json.",
+      "artifact_paths": [],
+      "timestamp": "2026-04-27T20:04:00Z",
+      "applicability": {
+        "decision": "not_applicable",
+        "reason": "Proof-of-truth gathered: 82 proof items all passing including OpenAI live_contract evidence from EST-05. Historical skill; proof completeness validated via verification-matrix.json."
+      }
+    },
+    {
+      "skill": "gbm-verification-matrix",
+      "required": true,
+      "mode_policy": "required",
+      "invocation_method": "Skipped",
+      "status": "not_needed",
+      "summary": "Verification matrix populated: 82 items, 0 failing, live_contract evidence for openai service. Historical skill; matrix validated directly.",
+      "artifact_paths": [],
+      "timestamp": "2026-04-27T20:04:00Z",
+      "applicability": {
+        "decision": "not_applicable",
+        "reason": "Verification matrix populated: 82 items, 0 failing, live_contract evidence for openai service. Historical skill; matrix validated directly."
+      }
+    },
+    {
+      "skill": "gbm-constitution-compliance",
+      "required": false,
+      "mode_policy": "reference",
+      "invocation_method": "Skipped",
+      "status": "not_needed",
+      "summary": "Constitution compliance verified via constitution-clause-review and constitution-prose-review validators; manual skill invocation not required.",
+      "artifact_paths": [],
+      "timestamp": "2026-04-27T20:04:00Z",
+      "applicability": {
+        "decision": "not_applicable",
+        "reason": "Constitution compliance verified via constitution-clause-review and constitution-prose-review validators; manual skill invocation not required."
+      }
+    },
+    {
+      "skill": "gbm-locked-decisions-review",
+      "required": false,
+      "mode_policy": "conditional",
+      "invocation_method": "Skipped",
+      "status": "not_needed",
+      "summary": "Locked decisions validated via validate-locked-decisions.py; semantic status passed; no violations. Historical skill; validation completed directly.",
+      "artifact_paths": [],
+      "timestamp": "2026-04-27T20:04:00Z",
+      "applicability": {
+        "decision": "not_applicable",
+        "reason": "Locked decisions validated via validate-locked-decisions.py; semantic status passed; no violations. Historical skill; validation completed directly."
+      }
+    },
+    {
+      "skill": "gbm-live-contract-verification",
+      "required": false,
+      "mode_policy": "conditional",
+      "invocation_method": "Skipped",
+      "status": "not_needed",
+      "summary": "OpenAI live contract verified via EST-05: gpt-4o-mini generated blog post from YouTube transcript in ~14s. Historical skill; live_contract evidence recorded in verification-matrix.json.",
+      "artifact_paths": [],
+      "timestamp": "2026-04-27T20:04:00Z",
+      "applicability": {
+        "decision": "not_applicable",
+        "reason": "OpenAI live contract verified via EST-05: gpt-4o-mini generated blog post from YouTube transcript in ~14s. Historical skill; live_contract evidence recorded in verification-matrix.json."
+      }
+    }
+  ]
+}

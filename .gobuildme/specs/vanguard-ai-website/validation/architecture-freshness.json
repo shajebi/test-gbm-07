@@ -1,0 +1,10 @@
+{
+  "command": ".gobuildme/scripts/bash/check-architecture-freshness.sh",
+  "feature": "vanguard-ai-website",
+  "timestamp": "2026-04-28T05:43:06Z",
+  "git": {
+    "head_commit": "182b8ae8dab38bb2c208cc8203cafc20250f664c"
+  },
+  "freshness": "CURRENT",
+  "output": "CURRENT:1:nonstandard_layout"
+}

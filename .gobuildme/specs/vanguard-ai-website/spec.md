@@ -324,6 +324,13 @@ The following est-* scenarios define Playwright E2E suites. All must pass before
 - EST-07 — /studio response has X-Robots-Tag: noindex header
 - EST-08 — Open Graph meta tags on blog post contain correct post data
 
+## Constitution Alignment
+
+- **simplicity-first**: Greenfield Next.js App Router site with one Drizzle client, thin server actions, no abstraction layers beyond what Next.js provides. No caching, no queuing, no middleware beyond SSRF guard. Simplest possible solution to the stated AC set.
+- **evidence-before-claims**: All AC claims are backed by Playwright E2E tests (EST-01..EST-08) run against a live Postgres instance. No mock evidence; test seed provides deterministic test data.
+- **reuse-first**: All dependencies are established npm packages (Next.js, Drizzle, OpenAI SDK, react-markdown, youtube-transcript, rehype-sanitize). No custom implementations where a library exists. No duplicated logic across surfaces.
+- **pr-slicing-rules**: Single PR for greenfield implementation. All 50 tasks represent net-new work with no logical independent slice boundary.
+
 ## Relevant Context
 
 - [Context] No feature-specific policy or memory items materially changed this feature.

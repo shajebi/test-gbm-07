@@ -1,0 +1,18 @@
+{
+  "feature": "vanguard-ai-website",
+  "status": "passed",
+  "decision_count": 9,
+  "locked_decisions": [
+    "autonomous",
+    "false",
+    "standalone PR for vanguard-ai-website feature",
+    "Drizzle ORM + drizzle-kit",
+    "youtube-transcript npm package (no API key required)",
+    "gpt-4o-mini configurable via OPENAI_MODEL env var",
+    "Next.js on 6700, Postgres on 6732",
+    "pre-fetch DNS resolution + RFC-1918 IP block via dns.promises.lookup",
+    "X-Robots-Tag: noindex response header on /studio route"
+  ],
+  "checks": [],
+  "violations": []
+}

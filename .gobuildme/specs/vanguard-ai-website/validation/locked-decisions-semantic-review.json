@@ -1,0 +1,164 @@
+{
+  "feature": "vanguard-ai-website",
+  "status": "passed",
+  "decision_count": 9,
+  "locked_decisions": [
+    "autonomous",
+    "false",
+    "standalone PR for vanguard-ai-website feature",
+    "Drizzle ORM + drizzle-kit",
+    "youtube-transcript npm package (no API key required)",
+    "gpt-4o-mini configurable via OPENAI_MODEL env var",
+    "Next.js on 6700, Postgres on 6732",
+    "pre-fetch DNS resolution + RFC-1918 IP block via dns.promises.lookup",
+    "X-Robots-Tag: noindex response header on /studio route"
+  ],
+  "checks": [
+    {
+      "title": "Execution Mode",
+      "summary": "autonomous",
+      "project_level": false,
+      "visual_regression_required": false,
+      "visual_regression_evidence": [],
+      "visual_regression_candidates": [],
+      "visual_regression_approval_state": "missing",
+      "status": "honored",
+      "matched_in": [
+        "plan.md",
+        "tasks.md",
+        "implementation-summary.md"
+      ],
+      "missing_in": []
+    },
+    {
+      "title": "Discovery Opt-In",
+      "summary": "false",
+      "project_level": false,
+      "visual_regression_required": false,
+      "visual_regression_evidence": [],
+      "visual_regression_candidates": [],
+      "visual_regression_approval_state": "missing",
+      "status": "honored",
+      "matched_in": [
+        "implementation-summary.md"
+      ],
+      "missing_in": []
+    },
+    {
+      "title": "PR Scope",
+      "summary": "standalone PR for vanguard-ai-website feature",
+      "project_level": false,
+      "visual_regression_required": false,
+      "visual_regression_evidence": [],
+      "visual_regression_candidates": [],
+      "visual_regression_approval_state": "missing",
+      "status": "honored",
+      "matched_in": [
+        "plan.md",
+        "tasks.md",
+        "implementation-summary.md"
+      ],
+      "missing_in": []
+    },
+    {
+      "title": "ORM",
+      "summary": "Drizzle ORM + drizzle-kit",
+      "project_level": true,
+      "visual_regression_required": false,
+      "visual_regression_evidence": [],
+      "visual_regression_candidates": [],
+      "visual_regression_approval_state": "missing",
+      "status": "honored",
+      "matched_in": [
+        "plan.md",
+        "tasks.md",
+        "implementation-summary.md",
+        "dev-environment.md"
+      ],
+      "missing_in": []
+    },
+    {
+      "title": "YouTube Transcript",
+      "summary": "youtube-transcript npm package (no API key required)",
+      "project_level": true,
+      "visual_regression_required": false,
+      "visual_regression_evidence": [],
+      "visual_regression_candidates": [],
+      "visual_regression_approval_state": "missing",
+      "status": "honored",
+      "matched_in": [
+        "plan.md",
+        "tasks.md",
+        "implementation-summary.md",
+        "dev-environment.md"
+      ],
+      "missing_in": []
+    },
+    {
+      "title": "OpenAI Model",
+      "summary": "gpt-4o-mini configurable via OPENAI_MODEL env var",
+      "project_level": false,
+      "visual_regression_required": false,
+      "visual_regression_evidence": [],
+      "visual_regression_candidates": [],
+      "visual_regression_approval_state": "missing",
+      "status": "honored",
+      "matched_in": [
+        "plan.md",
+        "tasks.md",
+        "implementation-summary.md"
+      ],
+      "missing_in": []
+    },
+    {
+      "title": "Ports",
+      "summary": "Next.js on 6700, Postgres on 6732",
+      "project_level": true,
+      "visual_regression_required": false,
+      "visual_regression_evidence": [],
+      "visual_regression_candidates": [],
+      "visual_regression_approval_state": "missing",
+      "status": "honored",
+      "matched_in": [
+        "plan.md",
+        "tasks.md",
+        "implementation-summary.md",
+        "dev-environment.md"
+      ],
+      "missing_in": []
+    },
+    {
+      "title": "SSRF Protection",
+      "summary": "pre-fetch DNS resolution + RFC-1918 IP block via dns.promises.lookup",
+      "project_level": false,
+      "visual_regression_required": false,
+      "visual_regression_evidence": [],
+      "visual_regression_candidates": [],
+      "visual_regression_approval_state": "missing",
+      "status": "honored",
+      "matched_in": [
+        "plan.md",
+        "tasks.md",
+        "implementation-summary.md"
+      ],
+      "missing_in": []
+    },
+    {
+      "title": "Studio Noindex",
+      "summary": "X-Robots-Tag: noindex response header on /studio route",
+      "project_level": false,
+      "visual_regression_required": false,
+      "visual_regression_evidence": [],
+      "visual_regression_candidates": [],
+      "visual_regression_approval_state": "missing",
+      "status": "honored",
+      "matched_in": [
+        "plan.md",
+        "tasks.md",
+        "implementation-summary.md"
+      ],
+      "missing_in": []
+    }
+  ],
+  "violations": []
+}

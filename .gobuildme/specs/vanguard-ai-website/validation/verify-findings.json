@@ -1,0 +1,26 @@
+{
+  "command": "/gbm.verify",
+  "feature": "vanguard-ai-website",
+  "timestamp": "2026-04-28T05:43:11Z",
+  "git": {
+    "head_commit": "182b8ae8dab38bb2c208cc8203cafc20250f664c"
+  },
+  "status": "warnings",
+  "counts": {
+    "blocking": 0,
+    "warnings": 1
+  },
+  "findings": [
+    {
+      "severity": "MEDIUM",
+      "category": "OSS",
+      "summary": "OSS licensing review is still required for changed dependency manifests.",
+      "blocking": false,
+      "recommended_next_step": "/gbm.implement",
+      "origin": "deterministic",
+      "evidence": [
+        "validation/oss-licensing-validation.json"
+      ]
+    }
+  ]
+}
