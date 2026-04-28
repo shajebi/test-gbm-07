@@ -87,6 +87,12 @@ Resolution: Browser ID via localStorage (no cookies, no auth); unique constraint
 Status: Resolved
 Resolution: Drizzle onConflictDoUpdate targeting email column; returns same row on duplicate
 
+## Epic & PR Slice (Incremental Delivery)
+
+- **Delivery shape**: single PR (full feature, greenfield repo — no existing users, no migration risk)
+- **PR**: https://github.com/shajebi/test-gbm-07/pull/1 — `vanguard-website` → `main`
+- **Slicing rationale**: all three surfaces (landing, blog, studio) are tightly coupled via shared DB schema and actions; splitting into multiple PRs would require partial schema migrations and stub implementations
+
 ## References
 
 - `docs/vanguard-ai-website-prd.md` — source PRD

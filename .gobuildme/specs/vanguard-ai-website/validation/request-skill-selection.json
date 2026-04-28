@@ -1,0 +1,34 @@
+{
+  "stage": "request",
+  "mode": "full",
+  "skills": [
+    {
+      "skill": "gbm-workflow",
+      "classification": "reference",
+      "selected": true,
+      "reason": "reference context available for request stage; load explicitly if consulted",
+      "selection_source": "signal"
+    },
+    {
+      "skill": "gbm-connectors",
+      "classification": "conditional",
+      "selected": false,
+      "reason": "signal 'provider_backed_references' not detected",
+      "selection_source": "signal"
+    },
+    {
+      "skill": "gbm-idea-refine",
+      "classification": "conditional",
+      "selected": false,
+      "reason": "signal 'discovery_requested' not detected",
+      "selection_source": "signal"
+    },
+    {
+      "skill": "gbm-context-probe",
+      "classification": "conditional",
+      "selected": false,
+      "reason": "signal 'discovery_requested' not detected",
+      "selection_source": "signal"
+    }
+  ]
+}
